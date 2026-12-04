@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ify="https://imfromyorkshire.uk.com/ns/events/1.0">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ify="https://imfromyorkshire.uk.com/ns/events/1.0" version="2.0">
 <channel>
 <title>Yorkshire Sport Events</title>
 <link>https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/sport.xml</link>
 <description>Upcoming Yorkshire events in the Sport category.</description>
 <language>en-gb</language>
-<lastBuildDate>Thu, 03 Dec 2026 22:02:02 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 00:59:47 +0000</lastBuildDate>
 <generator>I’m From Yorkshire Events Aggregator</generator>
 <atom:link href="https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/sport.xml" rel="self" type="application/rss+xml" />
 <item>
@@ -70,24 +70,6 @@
 <source url="https://www.visitdoncaster.com/whats-on/sports-and-outdoors/club-and-activity-guide-for-adults">Visit Doncaster</source>
 </item>
 <item>
-<title>Free Events</title>
-<link>https://www.visitdoncaster.com/whats-on/free-events/</link>
-<guid>https://www.visitdoncaster.com/whats-on/free-events/</guid>
-<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
-<pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-05-07T00:00:00</ify:start>
-<ify:end>2026-12-31T00:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
-<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Food &amp; Drink</category>
-<category>Sport</category>
-<category>Family Days Out</category>
-<dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/free-events/">Visit Doncaster</source>
-</item>
-<item>
 <title>Heritage</title>
 <link>https://www.visitdoncaster.com/whats-on/heritage/</link>
 <guid>https://www.visitdoncaster.com/whats-on/heritage/</guid>
@@ -105,6 +87,24 @@
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
 <source url="https://www.visitdoncaster.com/whats-on/heritage/">Visit Doncaster</source>
+</item>
+<item>
+<title>Free Events</title>
+<link>https://www.visitdoncaster.com/whats-on/free-events/</link>
+<guid>https://www.visitdoncaster.com/whats-on/free-events/</guid>
+<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
+<pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-05-07T00:00:00</ify:start>
+<ify:end>2026-12-31T00:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
+<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Food &amp; Drink</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Visit Doncaster</dc:creator>
+<source url="https://www.visitdoncaster.com/whats-on/free-events/">Visit Doncaster</source>
 </item>
 <item>
 <title>Music &amp; Nightlife</title>
@@ -218,8 +218,8 @@
 </item>
 <item>
 <title>What's on in Doncaster</title>
-<link>https://www.visitdoncaster.com/whats-on/2026-12-03/2027-12-03/p2</link>
-<guid>https://www.visitdoncaster.com/whats-on/2026-12-03/2027-12-03/p2</guid>
+<link>https://www.visitdoncaster.com/whats-on/2026-12-04/2027-12-04/p2</link>
+<guid>https://www.visitdoncaster.com/whats-on/2026-12-04/2027-12-04/p2</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 <ify:start>2026-12-04T00:00:00</ify:start>
@@ -232,7 +232,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/2026-12-03/2027-12-03/p2">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/2026-12-04/2027-12-04/p2">Visit Doncaster</source>
 </item>
 <item>
 <title>Pooch Passport Challenge</title>
@@ -320,8 +320,8 @@
 </item>
 <item>
 <title>What's on in Doncaster</title>
-<link>https://www.visitdoncaster.com/whats-on/2026-12-03/2027-12-03/p3</link>
-<guid>https://www.visitdoncaster.com/whats-on/2026-12-03/2027-12-03/p3</guid>
+<link>https://www.visitdoncaster.com/whats-on/2026-12-04/2027-12-04/p3</link>
+<guid>https://www.visitdoncaster.com/whats-on/2026-12-04/2027-12-04/p3</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
 <ify:start>2026-12-05T00:00:00</ify:start>
@@ -334,12 +334,12 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/2026-12-03/2027-12-03/p3">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/2026-12-04/2027-12-04/p3">Visit Doncaster</source>
 </item>
 <item>
 <title>Family Friendly</title>
-<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-03/2027-12-03/p2</link>
-<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-03/2027-12-03/p2</guid>
+<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-04/2027-12-04/p2</link>
+<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-04/2027-12-04/p2</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
 <ify:start>2026-12-05T00:00:00</ify:start>
@@ -352,7 +352,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-03/2027-12-03/p2">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-04/2027-12-04/p2">Visit Doncaster</source>
 </item>
 <item>
 <title>Christmas Carols at Rievaulx Terrace</title>
@@ -371,9 +371,55 @@
 <source url="https://www.english-heritage.org.uk/visit/whats-on/rievaulx-terrace-christmas-carols-sun-6-dec/">English Heritage Yorkshire</source>
 </item>
 <item>
+<title>The Kingdom Come - Ten Year Anniversary</title>
+<link>https://www.ourfaveplaces.co.uk/whats-on/the-kingdom-come-ten-year-anniversary/</link>
+<guid>https://www.ourfaveplaces.co.uk/whats-on/the-kingdom-come-ten-year-anniversary/</guid>
+<description>Andro and Eve are having a right royal celebration. Marking ten years of The Kingdom Come drag king cabaret – one of the longest running platforms for drag king talent in the UK!</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-10</ify:start>
+<ify:end>2026-12-10</ify:end>
+<ify:allDay>true</ify:allDay>
+<location>FORGE Warehouse, 148 Effingham Road, S4 7YS</location>
+<ify:location>FORGE Warehouse, 148 Effingham Road, S4 7YS</ify:location>
+<category>Comedy</category>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<dc:creator>Our Favourite Places</dc:creator>
+<source url="https://www.ourfaveplaces.co.uk/whats-on/the-kingdom-come-ten-year-anniversary/">Our Favourite Places</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
 <title>Family Friendly</title>
-<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-03/2027-12-03/p3</link>
-<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-03/2027-12-03/p3</guid>
+<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-04/2027-12-04/p3</link>
+<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-04/2027-12-04/p3</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
 <ify:start>2026-12-12T00:00:00</ify:start>
@@ -386,12 +432,12 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-03/2027-12-03/p3">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-04/2027-12-04/p3">Visit Doncaster</source>
 </item>
 <item>
 <title>Sports &amp; Outdoors</title>
-<link>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-03/2027-12-03/p2</link>
-<guid>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-03/2027-12-03/p2</guid>
+<link>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-04/2027-12-04/p2</link>
+<guid>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-04/2027-12-04/p2</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
 <ify:start>2026-12-12T00:00:00</ify:start>
@@ -404,7 +450,192 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-03/2027-12-03/p2">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-04/2027-12-04/p2">Visit Doncaster</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Toddle Into Christmas at The Web Adventure Park</title>
+<link>https://little-vikings.co.uk/events/toddle-into-christmas-at-the-web-adventure-park/</link>
+<guid>https://little-vikings.co.uk/events/toddle-into-christmas-at-the-web-adventure-park/</guid>
+<description>Toddle Into Christmas Join us for the return of our Toddle into Christmas event! Perfect for little ones who want to embrace the festive spirit before the school holidays begin, this magical Christmas experience is available on selected dates throughout December. With children's rides, festive crafts, a special visit t</description>
+<pubDate>Fri, 18 Dec 2026 09:30:00 +0000</pubDate>
+<ify:start>2026-12-18T09:30:00</ify:start>
+<ify:end>2026-12-18T18:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>The Web Adventure Park, Cliftongate business park, Wigginton Rd, York YO32 2RH</location>
+<ify:location>The Web Adventure Park, Cliftongate business park, Wigginton Rd, York YO32 2RH</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<category>Food &amp; Drink</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<category>Seasonal</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/toddle-into-christmas-at-the-web-adventure-park/">Little Vikings</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Toddle Into Christmas at The Web Adventure Park</title>
+<link>https://little-vikings.co.uk/events/toddle-into-christmas-at-the-web-adventure-park/</link>
+<guid>https://little-vikings.co.uk/events/toddle-into-christmas-at-the-web-adventure-park/</guid>
+<description>Toddle Into Christmas Join us for the return of our Toddle into Christmas event! Perfect for little ones who want to embrace the festive spirit before the school holidays begin, this magical Christmas experience is available on selected dates throughout December. With children's rides, festive crafts, a special visit t</description>
+<pubDate>Fri, 18 Dec 2026 09:30:00 +0000</pubDate>
+<ify:start>2026-12-18T09:30:00</ify:start>
+<ify:end>2026-12-18T18:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>The Web Adventure Park, Cliftongate business park, Wigginton Rd, York YO32 2RH</location>
+<ify:location>The Web Adventure Park, Cliftongate business park, Wigginton Rd, York YO32 2RH</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<category>Food &amp; Drink</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<category>Seasonal</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/toddle-into-christmas-at-the-web-adventure-park/">Little Vikings</source>
 </item>
 <item>
 <title>Winter Solstice Flow &amp; Restore Yoga Evening</title>
@@ -420,6 +651,479 @@
 <category>Seasonal</category>
 <dc:creator>Forestry England Yorkshire</dc:creator>
 <source url="https://www.forestryengland.uk/forest-event/events-dalby-forest/winter-solstice-flow-restore-yoga-evening">Forestry England Yorkshire</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Toddle Into Christmas at The Web Adventure Park</title>
+<link>https://little-vikings.co.uk/events/toddle-into-christmas-at-the-web-adventure-park/</link>
+<guid>https://little-vikings.co.uk/events/toddle-into-christmas-at-the-web-adventure-park/</guid>
+<description>Toddle Into Christmas Join us for the return of our Toddle into Christmas event! Perfect for little ones who want to embrace the festive spirit before the school holidays begin, this magical Christmas experience is available on selected dates throughout December. With children's rides, festive crafts, a special visit t</description>
+<pubDate>Fri, 18 Dec 2026 09:30:00 +0000</pubDate>
+<ify:start>2026-12-18T09:30:00</ify:start>
+<ify:end>2026-12-18T18:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>The Web Adventure Park, Cliftongate business park, Wigginton Rd, York YO32 2RH</location>
+<ify:location>The Web Adventure Park, Cliftongate business park, Wigginton Rd, York YO32 2RH</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<category>Food &amp; Drink</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<category>Seasonal</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/toddle-into-christmas-at-the-web-adventure-park/">Little Vikings</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Tokyo Godfathers</title>
+<link>https://www.ourfaveplaces.co.uk/whats-on/tokyo-godfathers/</link>
+<guid>https://www.ourfaveplaces.co.uk/whats-on/tokyo-godfathers/</guid>
+<description>Three homeless people – a former bicycle racer, a trans woman who used to work as a drag queen, and a runaway young girl – live together in Tokyo. On Christmas Eve, they find a baby in a rubbish dump and care for her as they track down her family.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-23</ify:start>
+<ify:end>2026-12-23</ify:end>
+<ify:allDay>true</ify:allDay>
+<location>Wed. 23 December 2026</location>
+<ify:location>Wed. 23 December 2026</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<category>Seasonal</category>
+<dc:creator>Our Favourite Places</dc:creator>
+<source url="https://www.ourfaveplaces.co.uk/whats-on/tokyo-godfathers/">Our Favourite Places</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
 </item>
 <item>
 <title>Run For Wildlife – Night 5k</title>
@@ -439,9 +1143,38 @@
 <source url="https://www.yorkshirewildlifepark.com/whats-on/special-events/run-for-wildlife-night-5k/">Yorkshire Wildlife Park</source>
 </item>
 <item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
+</item>
+<item>
 <title>Sports &amp; Outdoors</title>
-<link>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-03/2027-12-03/p3</link>
-<guid>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-03/2027-12-03/p3</guid>
+<link>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-04/2027-12-04/p3</link>
+<guid>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-04/2027-12-04/p3</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Sat, 20 Feb 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-02-20T00:00:00</ify:start>
@@ -454,12 +1187,41 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-03/2027-12-03/p3">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-04/2027-12-04/p3">Visit Doncaster</source>
+</item>
+<item>
+<title>Classes in York for babies, toddlers and older children</title>
+<link>https://little-vikings.co.uk/events/baby-kids-classes-york/</link>
+<guid>https://little-vikings.co.uk/events/baby-kids-classes-york/</guid>
+<description>Whether you're looking for swimming lessons, drama classes, art classes, forest schools or any other class in York for your children, you'll find our pick of the best in the Classes in York area of our website. You'll find options for every day of the week and for all ages and interests. Click here to take a look at ou</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/baby-kids-classes-york/">Little Vikings</source>
+</item>
+<item>
+<title>Active fun and games in York</title>
+<link>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</link>
+<guid>https://little-vikings.co.uk/events/active-fun-and-games-in-york/</guid>
+<description>Time to run off some energy? There are loads of great places in York for active fun and games, from ninja warrior courses to trampoline parks, golf ranges and clip'n'climb. Take a look at our pick of the best and you're almost guaranteed an uninterrupted night's sleep! Click here to see our guide to the best places for</description>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-01</ify:start>
+<ify:end>2027-03-01</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Little Vikings</dc:creator>
+<source url="https://little-vikings.co.uk/events/active-fun-and-games-in-york/">Little Vikings</source>
 </item>
 <item>
 <title>Family Friendly</title>
-<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-03/2027-12-03/p8</link>
-<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-03/2027-12-03/p8</guid>
+<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-04/2027-12-04/p8</link>
+<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-04/2027-12-04/p8</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Tue, 13 Apr 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-04-13T00:00:00</ify:start>
@@ -472,7 +1234,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-03/2027-12-03/p8">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-04/2027-12-04/p8">Visit Doncaster</source>
 </item>
 <item>
 <title>Run For Wildlife – Spring 10k</title>
@@ -493,8 +1255,8 @@
 </item>
 <item>
 <title>What's on in Doncaster</title>
-<link>https://www.visitdoncaster.com/whats-on/2026-12-03/2027-12-03/p20</link>
-<guid>https://www.visitdoncaster.com/whats-on/2026-12-03/2027-12-03/p20</guid>
+<link>https://www.visitdoncaster.com/whats-on/2026-12-04/2027-12-04/p20</link>
+<guid>https://www.visitdoncaster.com/whats-on/2026-12-04/2027-12-04/p20</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Sun, 11 Jul 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-07-11T00:00:00</ify:start>
@@ -507,7 +1269,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/2026-12-03/2027-12-03/p20">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/2026-12-04/2027-12-04/p20">Visit Doncaster</source>
 </item>
 </channel>
 </rss>
