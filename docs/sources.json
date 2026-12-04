@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "generated_at": "2026-12-04T00:59:47.014564+00:00",
+  "generated_at": "2026-12-04T11:29:45.215120+00:00",
   "master_feed": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml",
-  "active_source_count": 19,
+  "active_source_count": 17,
   "registered_source_count": 61,
-  "event_count": 675,
+  "event_count": 380,
   "active_feeds": [
     {
       "name": "English Heritage Yorkshire",
@@ -36,11 +36,11 @@
       "item_count": 24,
       "category_counts": {
         "Experiences": 24,
-        "Food & Drink": 4,
-        "Theatre & Arts": 7,
-        "Family Days Out": 5,
-        "Seasonal": 8,
-        "Festivals": 1
+        "Theatre & Arts": 5,
+        "Family Days Out": 4,
+        "Seasonal": 9,
+        "Food & Drink": 1,
+        "Sport": 1
       },
       "status": "active"
     },
@@ -69,24 +69,6 @@
       "status": "active"
     },
     {
-      "name": "Little Vikings",
-      "slug": "little-vikings",
-      "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/little-vikings.xml",
-      "item_count": 304,
-      "category_counts": {
-        "Theatre & Arts": 98,
-        "Sport": 49,
-        "Family Days Out": 304,
-        "Festivals": 23,
-        "Experiences": 153,
-        "Seasonal": 163,
-        "Food & Drink": 24,
-        "Clubs": 13,
-        "Comedy": 13
-      },
-      "status": "active"
-    },
-    {
       "name": "National Trust Yorkshire",
       "slug": "national-trust-yorkshire",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/national-trust-yorkshire.xml",
@@ -106,17 +88,17 @@
       "name": "Our Favourite Places",
       "slug": "our-favourite-places",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/our-favourite-places.xml",
-      "item_count": 95,
+      "item_count": 103,
       "category_counts": {
-        "Gigs": 51,
+        "Gigs": 55,
         "Seasonal": 34,
-        "Theatre & Arts": 64,
-        "Experiences": 24,
+        "Theatre & Arts": 67,
+        "Experiences": 27,
         "Family Days Out": 8,
         "Food & Drink": 18,
         "Clubs": 3,
-        "Festivals": 13,
-        "Comedy": 7,
+        "Festivals": 14,
+        "Comedy": 8,
         "Sport": 2
       },
       "status": "active"
@@ -178,12 +160,12 @@
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-bradford.xml",
       "item_count": 60,
       "category_counts": {
-        "Theatre & Arts": 24,
+        "Theatre & Arts": 23,
         "Experiences": 15,
         "Gigs": 10,
         "Family Days Out": 4,
-        "Seasonal": 25,
-        "Food & Drink": 18,
+        "Seasonal": 24,
+        "Food & Drink": 19,
         "Clubs": 1,
         "Comedy": 4
       },
@@ -199,7 +181,7 @@
         "Sport": 26,
         "Theatre & Arts": 29,
         "Food & Drink": 13,
-        "Experiences": 8,
+        "Experiences": 9,
         "Clubs": 1,
         "Seasonal": 17,
         "Gigs": 1,
@@ -211,21 +193,11 @@
       "name": "Visit Leeds",
       "slug": "visit-leeds",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-leeds.xml",
-      "item_count": 26,
+      "item_count": 28,
       "category_counts": {
-        "Experiences": 17,
+        "Experiences": 19,
         "Food & Drink": 6,
         "Theatre & Arts": 6
-      },
-      "status": "active"
-    },
-    {
-      "name": "Visit York",
-      "slug": "visit-york",
-      "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-york.xml",
-      "item_count": 1,
-      "category_counts": {
-        "Seasonal": 1
       },
       "status": "active"
     },
@@ -484,11 +456,11 @@
     {
       "name": "Little Vikings",
       "domain": "little-vikings.co.uk",
-      "status": "active",
+      "status": "empty",
       "notes": "Handled by dedicated family source adapter",
-      "item_count": 304,
+      "item_count": 0,
       "slug": "little-vikings",
-      "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/little-vikings.xml"
+      "feed_url": ""
     },
     {
       "name": "Meetup",
@@ -549,7 +521,7 @@
       "domain": "ourfaveplaces.co.uk",
       "status": "active",
       "notes": "Handled by dedicated expansion source adapter",
-      "item_count": 95,
+      "item_count": 103,
       "slug": "our-favourite-places",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/our-favourite-places.xml"
     },
@@ -684,7 +656,7 @@
       "domain": "visitleeds.co.uk",
       "status": "active",
       "notes": "Handled by source-specific listing adapter",
-      "item_count": 26,
+      "item_count": 28,
       "slug": "visit-leeds",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-leeds.xml"
     },
@@ -709,11 +681,11 @@
     {
       "name": "Visit York",
       "domain": "visityork.org",
-      "status": "active",
+      "status": "empty",
       "notes": "",
-      "item_count": 1,
+      "item_count": 0,
       "slug": "visit-york",
-      "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-york.xml"
+      "feed_url": ""
     },
     {
       "name": "Web Adventure Park",
@@ -829,61 +801,61 @@
       "name": "Clubs",
       "slug": "clubs",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/clubs.xml",
-      "item_count": 18
+      "item_count": 5
     },
     {
       "name": "Gigs",
       "slug": "gigs",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/gigs.xml",
-      "item_count": 67
+      "item_count": 71
     },
     {
       "name": "Festivals",
       "slug": "festivals",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/festivals.xml",
-      "item_count": 40
+      "item_count": 17
     },
     {
       "name": "Comedy",
       "slug": "comedy",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/comedy.xml",
-      "item_count": 25
+      "item_count": 13
     },
     {
       "name": "Theatre & Arts",
       "slug": "theatre-arts",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/theatre-arts.xml",
-      "item_count": 298
+      "item_count": 200
     },
     {
       "name": "Experiences",
       "slug": "experiences",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/experiences.xml",
-      "item_count": 304
+      "item_count": 157
     },
     {
       "name": "Food & Drink",
       "slug": "food-drink",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/food-drink.xml",
-      "item_count": 96
+      "item_count": 70
     },
     {
       "name": "Sport",
       "slug": "sport",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/sport.xml",
-      "item_count": 83
+      "item_count": 35
     },
     {
       "name": "Family Days Out",
       "slug": "family-days-out",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/family-days-out.xml",
-      "item_count": 371
+      "item_count": 66
     },
     {
       "name": "Seasonal",
       "slug": "seasonal",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/seasonal.xml",
-      "item_count": 292
+      "item_count": 128
     }
   ]
 }
