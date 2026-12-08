@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-07T19:00:02.995145+00:00",
+  "generated_at": "2026-12-08T08:04:10.311729+00:00",
   "master_feed": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml",
   "active_source_count": 18,
   "registered_source_count": 61,
@@ -84,14 +84,14 @@
       "name": "Our Favourite Places",
       "slug": "our-favourite-places",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/our-favourite-places.xml",
-      "item_count": 97,
+      "item_count": 96,
       "category_counts": {
-        "Theatre & Arts": 64,
-        "Family Days Out": 9,
-        "Seasonal": 27,
+        "Theatre & Arts": 63,
+        "Family Days Out": 8,
         "Gigs": 50,
         "Comedy": 8,
         "Sport": 2,
+        "Seasonal": 26,
         "Experiences": 25,
         "Food & Drink": 17,
         "Clubs": 2,
@@ -155,14 +155,14 @@
       "name": "Visit Bradford",
       "slug": "visit-bradford",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-bradford.xml",
-      "item_count": 59,
+      "item_count": 60,
       "category_counts": {
-        "Theatre & Arts": 24,
+        "Theatre & Arts": 25,
         "Experiences": 13,
         "Gigs": 11,
-        "Family Days Out": 3,
-        "Seasonal": 27,
-        "Food & Drink": 20,
+        "Family Days Out": 4,
+        "Seasonal": 28,
+        "Food & Drink": 19,
         "Comedy": 4,
         "Festivals": 1
       },
@@ -526,7 +526,7 @@
       "domain": "ourfaveplaces.co.uk",
       "status": "active",
       "notes": "Handled by dedicated expansion source adapter",
-      "item_count": 97,
+      "item_count": 96,
       "slug": "our-favourite-places",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/our-favourite-places.xml"
     },
@@ -607,7 +607,7 @@
       "domain": "visitbradford.com",
       "status": "active",
       "notes": "Handled by source-specific listing adapter",
-      "item_count": 59,
+      "item_count": 60,
       "slug": "visit-bradford",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-bradford.xml"
     },
@@ -842,7 +842,7 @@
       "name": "Food & Drink",
       "slug": "food-drink",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/food-drink.xml",
-      "item_count": 68
+      "item_count": 67
     },
     {
       "name": "Sport",
