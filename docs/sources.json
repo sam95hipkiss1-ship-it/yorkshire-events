@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "generated_at": "2026-12-09T07:32:00.387756+00:00",
+  "generated_at": "2026-12-09T11:08:49.524709+00:00",
   "master_feed": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml",
   "active_source_count": 18,
   "registered_source_count": 61,
-  "event_count": 371,
+  "event_count": 348,
   "active_feeds": [
     {
       "name": "English Heritage Yorkshire",
@@ -21,10 +21,10 @@
       "name": "Eureka! Science + Discovery",
       "slug": "eureka-science-discovery",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/eureka-science-discovery.xml",
-      "item_count": 3,
+      "item_count": 4,
       "category_counts": {
-        "Family Days Out": 3,
-        "Seasonal": 2
+        "Family Days Out": 4,
+        "Seasonal": 1
       },
       "status": "active"
     },
@@ -36,9 +36,9 @@
       "category_counts": {
         "Experiences": 24,
         "Food & Drink": 2,
-        "Theatre & Arts": 6,
-        "Family Days Out": 3,
-        "Seasonal": 7,
+        "Theatre & Arts": 7,
+        "Family Days Out": 2,
+        "Seasonal": 6,
         "Festivals": 1
       },
       "status": "active"
@@ -157,16 +157,15 @@
       "name": "Visit Bradford",
       "slug": "visit-bradford",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-bradford.xml",
-      "item_count": 60,
+      "item_count": 39,
       "category_counts": {
-        "Theatre & Arts": 25,
-        "Experiences": 13,
-        "Gigs": 11,
-        "Family Days Out": 4,
-        "Seasonal": 28,
-        "Food & Drink": 19,
-        "Comedy": 4,
-        "Festivals": 1
+        "Theatre & Arts": 15,
+        "Experiences": 8,
+        "Gigs": 4,
+        "Family Days Out": 3,
+        "Seasonal": 15,
+        "Food & Drink": 11,
+        "Comedy": 3
       },
       "status": "active"
     },
@@ -237,13 +236,12 @@
       "name": "Yorkshire Wildlife Park",
       "slug": "yorkshire-wildlife-park",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/yorkshire-wildlife-park.xml",
-      "item_count": 13,
+      "item_count": 10,
       "category_counts": {
-        "Theatre & Arts": 3,
-        "Experiences": 13,
-        "Food & Drink": 6,
-        "Family Days Out": 13,
-        "Seasonal": 9,
+        "Experiences": 10,
+        "Family Days Out": 10,
+        "Seasonal": 6,
+        "Food & Drink": 3,
         "Gigs": 1,
         "Sport": 2,
         "Comedy": 1,
@@ -339,7 +337,7 @@
       "domain": "",
       "status": "active",
       "notes": "dedicated family source adapter",
-      "item_count": 3,
+      "item_count": 4,
       "slug": "eureka-science-discovery",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/eureka-science-discovery.xml"
     },
@@ -609,7 +607,7 @@
       "domain": "visitbradford.com",
       "status": "active",
       "notes": "Handled by source-specific listing adapter",
-      "item_count": 60,
+      "item_count": 39,
       "slug": "visit-bradford",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-bradford.xml"
     },
@@ -780,7 +778,7 @@
       "domain": "yorkshirewildlifepark.com",
       "status": "active",
       "notes": "Handled by dedicated family source adapter",
-      "item_count": 13,
+      "item_count": 10,
       "slug": "yorkshire-wildlife-park",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/yorkshire-wildlife-park.xml"
     },
@@ -814,37 +812,37 @@
       "name": "Gigs",
       "slug": "gigs",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/gigs.xml",
-      "item_count": 66
+      "item_count": 59
     },
     {
       "name": "Festivals",
       "slug": "festivals",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/festivals.xml",
-      "item_count": 17
+      "item_count": 16
     },
     {
       "name": "Comedy",
       "slug": "comedy",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/comedy.xml",
-      "item_count": 13
+      "item_count": 12
     },
     {
       "name": "Theatre & Arts",
       "slug": "theatre-arts",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/theatre-arts.xml",
-      "item_count": 201
+      "item_count": 189
     },
     {
       "name": "Experiences",
       "slug": "experiences",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/experiences.xml",
-      "item_count": 146
+      "item_count": 138
     },
     {
       "name": "Food & Drink",
       "slug": "food-drink",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/food-drink.xml",
-      "item_count": 69
+      "item_count": 58
     },
     {
       "name": "Sport",
@@ -856,13 +854,13 @@
       "name": "Family Days Out",
       "slug": "family-days-out",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/family-days-out.xml",
-      "item_count": 63
+      "item_count": 59
     },
     {
       "name": "Seasonal",
       "slug": "seasonal",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/seasonal.xml",
-      "item_count": 124
+      "item_count": 106
     }
   ]
 }
