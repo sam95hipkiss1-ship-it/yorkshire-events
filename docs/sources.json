@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-10T11:08:52.333162+00:00",
+  "generated_at": "2026-12-10T14:19:59.091018+00:00",
   "master_feed": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml",
   "active_source_count": 18,
   "registered_source_count": 61,
@@ -35,11 +35,11 @@
       "item_count": 24,
       "category_counts": {
         "Experiences": 24,
-        "Food & Drink": 3,
-        "Theatre & Arts": 8,
-        "Family Days Out": 2,
-        "Seasonal": 7,
-        "Festivals": 1
+        "Food & Drink": 2,
+        "Theatre & Arts": 4,
+        "Family Days Out": 3,
+        "Seasonal": 8,
+        "Sport": 1
       },
       "status": "active"
     },
@@ -818,7 +818,7 @@
       "name": "Festivals",
       "slug": "festivals",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/festivals.xml",
-      "item_count": 16
+      "item_count": 15
     },
     {
       "name": "Comedy",
@@ -830,7 +830,7 @@
       "name": "Theatre & Arts",
       "slug": "theatre-arts",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/theatre-arts.xml",
-      "item_count": 196
+      "item_count": 192
     },
     {
       "name": "Experiences",
@@ -842,25 +842,25 @@
       "name": "Food & Drink",
       "slug": "food-drink",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/food-drink.xml",
-      "item_count": 67
+      "item_count": 66
     },
     {
       "name": "Sport",
       "slug": "sport",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/sport.xml",
-      "item_count": 33
+      "item_count": 34
     },
     {
       "name": "Family Days Out",
       "slug": "family-days-out",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/family-days-out.xml",
-      "item_count": 59
+      "item_count": 60
     },
     {
       "name": "Seasonal",
       "slug": "seasonal",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/seasonal.xml",
-      "item_count": 118
+      "item_count": 119
     }
   ]
 }
