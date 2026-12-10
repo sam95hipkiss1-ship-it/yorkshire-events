@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "generated_at": "2026-12-10T14:19:59.091018+00:00",
+  "generated_at": "2026-12-10T22:19:56.066796+00:00",
   "master_feed": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml",
   "active_source_count": 18,
   "registered_source_count": 61,
-  "event_count": 364,
+  "event_count": 362,
   "active_feeds": [
     {
       "name": "English Heritage Yorkshire",
@@ -32,14 +32,14 @@
       "name": "Experience Wakefield",
       "slug": "experience-wakefield",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/experience-wakefield.xml",
-      "item_count": 24,
+      "item_count": 22,
       "category_counts": {
-        "Experiences": 24,
+        "Experiences": 22,
         "Food & Drink": 2,
-        "Theatre & Arts": 4,
-        "Family Days Out": 3,
-        "Seasonal": 8,
-        "Sport": 1
+        "Theatre & Arts": 6,
+        "Family Days Out": 2,
+        "Seasonal": 5,
+        "Festivals": 1
       },
       "status": "active"
     },
@@ -75,10 +75,10 @@
       "item_count": 8,
       "category_counts": {
         "Sport": 2,
+        "Theatre & Arts": 2,
         "Experiences": 5,
-        "Seasonal": 5,
-        "Theatre & Arts": 1,
-        "Food & Drink": 2
+        "Food & Drink": 2,
+        "Seasonal": 3
       },
       "status": "active"
     },
@@ -159,13 +159,14 @@
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-bradford.xml",
       "item_count": 59,
       "category_counts": {
-        "Theatre & Arts": 26,
-        "Experiences": 15,
-        "Gigs": 11,
+        "Theatre & Arts": 25,
+        "Experiences": 14,
+        "Gigs": 12,
         "Family Days Out": 4,
         "Seasonal": 26,
-        "Food & Drink": 19,
-        "Comedy": 4
+        "Food & Drink": 20,
+        "Comedy": 4,
+        "Festivals": 1
       },
       "status": "active"
     },
@@ -355,7 +356,7 @@
       "domain": "experiencewakefield.co.uk",
       "status": "active",
       "notes": "Handled by source-specific listing adapter",
-      "item_count": 24,
+      "item_count": 22,
       "slug": "experience-wakefield",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/experience-wakefield.xml"
     },
@@ -812,13 +813,13 @@
       "name": "Gigs",
       "slug": "gigs",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/gigs.xml",
-      "item_count": 64
+      "item_count": 65
     },
     {
       "name": "Festivals",
       "slug": "festivals",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/festivals.xml",
-      "item_count": 15
+      "item_count": 17
     },
     {
       "name": "Comedy",
@@ -830,37 +831,37 @@
       "name": "Theatre & Arts",
       "slug": "theatre-arts",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/theatre-arts.xml",
-      "item_count": 192
+      "item_count": 194
     },
     {
       "name": "Experiences",
       "slug": "experiences",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/experiences.xml",
-      "item_count": 148
+      "item_count": 145
     },
     {
       "name": "Food & Drink",
       "slug": "food-drink",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/food-drink.xml",
-      "item_count": 66
+      "item_count": 67
     },
     {
       "name": "Sport",
       "slug": "sport",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/sport.xml",
-      "item_count": 34
+      "item_count": 33
     },
     {
       "name": "Family Days Out",
       "slug": "family-days-out",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/family-days-out.xml",
-      "item_count": 60
+      "item_count": 59
     },
     {
       "name": "Seasonal",
       "slug": "seasonal",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/seasonal.xml",
-      "item_count": 119
+      "item_count": 114
     }
   ]
 }
