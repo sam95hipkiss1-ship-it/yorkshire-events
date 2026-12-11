@@ -5,7 +5,7 @@
 <link>https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml</link>
 <description>Live Yorkshire events aggregated from approved sources.</description>
 <language>en-gb</language>
-<lastBuildDate>Fri, 11 Dec 2026 11:57:16 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 14:56:27 +0000</lastBuildDate>
 <generator>I’m From Yorkshire Events Aggregator</generator>
 <atom:link href="https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml" rel="self" type="application/rss+xml" />
 <item>
@@ -84,18 +84,6 @@
 <source url="https://www.visitbradford.com/whats-on/bd-walls-p2224851">Visit Bradford</source>
 </item>
 <item>
-<title>Leeds Waterfront Heritage Tour</title>
-<link>https://www.visitleeds.co.uk/whats-on/all-events/the-leeds-waterfront-heritage-tour/</link>
-<guid>https://www.visitleeds.co.uk/whats-on/all-events/the-leeds-waterfront-heritage-tour/</guid>
-<pubDate>Mon, 12 Jan 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-01-12</ify:start>
-<ify:end>2026-12-18</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Experiences</category>
-<dc:creator>Visit Leeds</dc:creator>
-<source url="https://www.visitleeds.co.uk/whats-on/all-events/the-leeds-waterfront-heritage-tour/">Visit Leeds</source>
-</item>
-<item>
 <title>Leeds City Centre Guided Tour</title>
 <link>https://www.visitleeds.co.uk/whats-on/all-events/the-essential-leeds-city-centre-tour/</link>
 <guid>https://www.visitleeds.co.uk/whats-on/all-events/the-essential-leeds-city-centre-tour/</guid>
@@ -106,6 +94,18 @@
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/the-essential-leeds-city-centre-tour/">Visit Leeds</source>
+</item>
+<item>
+<title>Leeds Waterfront Heritage Tour</title>
+<link>https://www.visitleeds.co.uk/whats-on/all-events/the-leeds-waterfront-heritage-tour/</link>
+<guid>https://www.visitleeds.co.uk/whats-on/all-events/the-leeds-waterfront-heritage-tour/</guid>
+<pubDate>Mon, 12 Jan 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-01-12</ify:start>
+<ify:end>2026-12-18</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Experiences</category>
+<dc:creator>Visit Leeds</dc:creator>
+<source url="https://www.visitleeds.co.uk/whats-on/all-events/the-leeds-waterfront-heritage-tour/">Visit Leeds</source>
 </item>
 <item>
 <title>Christmas Parties at The Piece Hall</title>
@@ -241,21 +241,6 @@
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/afrikan-market-leeds/">Visit Leeds</source>
 </item>
 <item>
-<title>Pre-Raphaelites Reframed</title>
-<link>https://www.visitbradford.com/whats-on/pre-raphaelites-reframed-p2544301</link>
-<guid>https://www.visitbradford.com/whats-on/pre-raphaelites-reframed-p2544301</guid>
-<description>Cartwright Hall Art Gallery presents a selection of works from Bradford District Museums &amp; Galleries’ Pre‑Raphaelite collection.</description>
-<pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-03-28</ify:start>
-<ify:end>2027-09-30</ify:end>
-<ify:allDay>true</ify:allDay>
-<location>Cartwright Hall, Lister Park, Bradford, West Yorkshire, BD9 4NS</location>
-<ify:location>Cartwright Hall, Lister Park, Bradford, West Yorkshire, BD9 4NS</ify:location>
-<category>Theatre &amp; Arts</category>
-<dc:creator>Visit Bradford</dc:creator>
-<source url="https://www.visitbradford.com/whats-on/pre-raphaelites-reframed-p2544301">Visit Bradford</source>
-</item>
-<item>
 <title>Global Perspectives and Islamic Calligraphy</title>
 <link>https://www.visitbradford.com/whats-on/global-perspectives-and-islamic-calligraphy-p2544321</link>
 <guid>https://www.visitbradford.com/whats-on/global-perspectives-and-islamic-calligraphy-p2544321</guid>
@@ -269,6 +254,21 @@
 <category>Theatre &amp; Arts</category>
 <dc:creator>Visit Bradford</dc:creator>
 <source url="https://www.visitbradford.com/whats-on/global-perspectives-and-islamic-calligraphy-p2544321">Visit Bradford</source>
+</item>
+<item>
+<title>Pre-Raphaelites Reframed</title>
+<link>https://www.visitbradford.com/whats-on/pre-raphaelites-reframed-p2544301</link>
+<guid>https://www.visitbradford.com/whats-on/pre-raphaelites-reframed-p2544301</guid>
+<description>Cartwright Hall Art Gallery presents a selection of works from Bradford District Museums &amp; Galleries’ Pre‑Raphaelite collection.</description>
+<pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-03-28</ify:start>
+<ify:end>2027-09-30</ify:end>
+<ify:allDay>true</ify:allDay>
+<location>Cartwright Hall, Lister Park, Bradford, West Yorkshire, BD9 4NS</location>
+<ify:location>Cartwright Hall, Lister Park, Bradford, West Yorkshire, BD9 4NS</ify:location>
+<category>Theatre &amp; Arts</category>
+<dc:creator>Visit Bradford</dc:creator>
+<source url="https://www.visitbradford.com/whats-on/pre-raphaelites-reframed-p2544301">Visit Bradford</source>
 </item>
 <item>
 <title>The Big Picture</title>
@@ -413,24 +413,6 @@
 <source url="https://www.visitdoncaster.com/whats-on/sports-and-outdoors/club-and-activity-guide-for-adults">Visit Doncaster</source>
 </item>
 <item>
-<title>Free Events</title>
-<link>https://www.visitdoncaster.com/whats-on/free-events/</link>
-<guid>https://www.visitdoncaster.com/whats-on/free-events/</guid>
-<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
-<pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-05-07T00:00:00</ify:start>
-<ify:end>2026-12-31T00:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
-<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Food &amp; Drink</category>
-<category>Sport</category>
-<category>Family Days Out</category>
-<dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/free-events/">Visit Doncaster</source>
-</item>
-<item>
 <title>Music &amp; Nightlife</title>
 <link>https://www.visitdoncaster.com/whats-on/music-and-nightlife/</link>
 <guid>https://www.visitdoncaster.com/whats-on/music-and-nightlife/</guid>
@@ -448,6 +430,24 @@
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
 <source url="https://www.visitdoncaster.com/whats-on/music-and-nightlife/">Visit Doncaster</source>
+</item>
+<item>
+<title>Free Events</title>
+<link>https://www.visitdoncaster.com/whats-on/free-events/</link>
+<guid>https://www.visitdoncaster.com/whats-on/free-events/</guid>
+<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
+<pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-05-07T00:00:00</ify:start>
+<ify:end>2026-12-31T00:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
+<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Food &amp; Drink</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Visit Doncaster</dc:creator>
+<source url="https://www.visitdoncaster.com/whats-on/free-events/">Visit Doncaster</source>
 </item>
 <item>
 <title>Heritage</title>
@@ -1275,42 +1275,31 @@
 <source url="https://museumsandgalleries.leeds.gov.uk/whats-on/christmas-on-the-farm-7c48">Leeds Museums and Galleries</source>
 </item>
 <item>
-<title>No cry for help is loud enough!</title>
-<link>https://museumsandgalleries.leeds.gov.uk/whats-on/no-cry-for-help-is-loud-enough-fnwq</link>
-<guid>https://museumsandgalleries.leeds.gov.uk/whats-on/no-cry-for-help-is-loud-enough-fnwq</guid>
+<title>Included in Admission</title>
+<link>https://museumsandgalleries.leeds.gov.uk/whats-on/a-very-pom-pom-christmas-q3yt</link>
+<guid>https://museumsandgalleries.leeds.gov.uk/whats-on/a-very-pom-pom-christmas-q3yt</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <ify:start>2026-12-01</ify:start>
-<ify:end>2026-12-13</ify:end>
+<ify:end>2027-01-03</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds Art Gallery</location>
-<ify:location>Leeds Art Gallery</ify:location>
 <category>Theatre &amp; Arts</category>
 <dc:creator>Leeds Museums and Galleries</dc:creator>
-<source url="https://museumsandgalleries.leeds.gov.uk/whats-on/no-cry-for-help-is-loud-enough-fnwq">Leeds Museums and Galleries</source>
+<source url="https://museumsandgalleries.leeds.gov.uk/whats-on/a-very-pom-pom-christmas-q3yt">Leeds Museums and Galleries</source>
 </item>
 <item>
-<title>Give What You Can</title>
-<link>https://museumsandgalleries.leeds.gov.uk/whats-on/no-cry-for-help-is-loud-enough-fnwq</link>
-<guid>https://museumsandgalleries.leeds.gov.uk/whats-on/no-cry-for-help-is-loud-enough-fnwq</guid>
+<title>A Very Pom Pom Christmas</title>
+<link>https://museumsandgalleries.leeds.gov.uk/whats-on/a-very-pom-pom-christmas-q3yt</link>
+<guid>https://museumsandgalleries.leeds.gov.uk/whats-on/a-very-pom-pom-christmas-q3yt</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <ify:start>2026-12-01</ify:start>
-<ify:end>2026-12-13</ify:end>
+<ify:end>2027-01-03</ify:end>
 <ify:allDay>true</ify:allDay>
+<location>Leeds Industrial Museum</location>
+<ify:location>Leeds Industrial Museum</ify:location>
 <category>Theatre &amp; Arts</category>
+<category>Seasonal</category>
 <dc:creator>Leeds Museums and Galleries</dc:creator>
-<source url="https://museumsandgalleries.leeds.gov.uk/whats-on/no-cry-for-help-is-loud-enough-fnwq">Leeds Museums and Galleries</source>
-</item>
-<item>
-<title>Give What You Can</title>
-<link>https://museumsandgalleries.leeds.gov.uk/whats-on/elf-trail-9tf5</link>
-<guid>https://museumsandgalleries.leeds.gov.uk/whats-on/elf-trail-9tf5</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-01</ify:start>
-<ify:end>2026-12-31</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Theatre &amp; Arts</category>
-<dc:creator>Leeds Museums and Galleries</dc:creator>
-<source url="https://museumsandgalleries.leeds.gov.uk/whats-on/elf-trail-9tf5">Leeds Museums and Galleries</source>
+<source url="https://museumsandgalleries.leeds.gov.uk/whats-on/a-very-pom-pom-christmas-q3yt">Leeds Museums and Galleries</source>
 </item>
 <item>
 <title>Elf Trail</title>
@@ -1326,6 +1315,44 @@
 <category>Experiences</category>
 <dc:creator>Leeds Museums and Galleries</dc:creator>
 <source url="https://museumsandgalleries.leeds.gov.uk/whats-on/elf-trail-9tf5">Leeds Museums and Galleries</source>
+</item>
+<item>
+<title>Give What You Can</title>
+<link>https://museumsandgalleries.leeds.gov.uk/whats-on/no-cry-for-help-is-loud-enough-fnwq</link>
+<guid>https://museumsandgalleries.leeds.gov.uk/whats-on/no-cry-for-help-is-loud-enough-fnwq</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-01</ify:start>
+<ify:end>2026-12-13</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<dc:creator>Leeds Museums and Galleries</dc:creator>
+<source url="https://museumsandgalleries.leeds.gov.uk/whats-on/no-cry-for-help-is-loud-enough-fnwq">Leeds Museums and Galleries</source>
+</item>
+<item>
+<title>Give What You Can</title>
+<link>https://museumsandgalleries.leeds.gov.uk/whats-on/elf-trail-9tf5</link>
+<guid>https://museumsandgalleries.leeds.gov.uk/whats-on/elf-trail-9tf5</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-01</ify:start>
+<ify:end>2026-12-31</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<dc:creator>Leeds Museums and Galleries</dc:creator>
+<source url="https://museumsandgalleries.leeds.gov.uk/whats-on/elf-trail-9tf5">Leeds Museums and Galleries</source>
+</item>
+<item>
+<title>No cry for help is loud enough!</title>
+<link>https://museumsandgalleries.leeds.gov.uk/whats-on/no-cry-for-help-is-loud-enough-fnwq</link>
+<guid>https://museumsandgalleries.leeds.gov.uk/whats-on/no-cry-for-help-is-loud-enough-fnwq</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-01</ify:start>
+<ify:end>2026-12-13</ify:end>
+<ify:allDay>true</ify:allDay>
+<location>Leeds Art Gallery</location>
+<ify:location>Leeds Art Gallery</ify:location>
+<category>Theatre &amp; Arts</category>
+<dc:creator>Leeds Museums and Galleries</dc:creator>
+<source url="https://museumsandgalleries.leeds.gov.uk/whats-on/no-cry-for-help-is-loud-enough-fnwq">Leeds Museums and Galleries</source>
 </item>
 <item>
 <title>Home Educator Afternoons</title>
@@ -1849,6 +1876,33 @@
 <source url="https://www.ourfaveplaces.co.uk/whats-on/its-a-wonderful-life/">Our Favourite Places</source>
 </item>
 <item>
+<title>THE POLAR EXPRESS™ Train Ride Wensleydale – 11 December 2026</title>
+<link>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</link>
+<guid>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-11</ify:start>
+<ify:end>2026-12-11</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Experiences</category>
+<dc:creator>What's On in Yorkshire</dc:creator>
+<source url="https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/">What's On in Yorkshire</source>
+</item>
+<item>
+<title>Andy Welland: IMAGINED TERRITORIES</title>
+<link>https://experiencewakefield.co.uk/event/andy-welland-imagined-territories/</link>
+<guid>https://experiencewakefield.co.uk/event/andy-welland-imagined-territories/</guid>
+<pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+<ify:start>2026-12-11T09:00:00</ify:start>
+<ify:end>2027-06-20T16:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Sun 20 Jun 2027 09:00 - 16:00 The Art House</location>
+<ify:location>Now - Sun 20 Jun 2027 09:00 - 16:00 The Art House</ify:location>
+<category>Experiences</category>
+<category>Food &amp; Drink</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/andy-welland-imagined-territories/">Experience Wakefield</source>
+</item>
+<item>
 <title>Pooch Passport Challenge</title>
 <link>https://www.nationaltrust.org.uk/visit/yorkshire/nostell/events/5c82e4ee-e744-4a72-8c60-43104c223f9c</link>
 <guid>https://www.nationaltrust.org.uk/visit/yorkshire/nostell/events/5c82e4ee-e744-4a72-8c60-43104c223f9c</guid>
@@ -1862,6 +1916,68 @@
 <category>Sport</category>
 <dc:creator>National Trust Yorkshire</dc:creator>
 <source url="https://www.nationaltrust.org.uk/visit/yorkshire/nostell/events/5c82e4ee-e744-4a72-8c60-43104c223f9c">National Trust Yorkshire</source>
+</item>
+<item>
+<title>Makers Wonderland</title>
+<link>https://experiencewakefield.co.uk/event/makers-wonderland/</link>
+<guid>https://experiencewakefield.co.uk/event/makers-wonderland/</guid>
+<pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
+<ify:start>2026-12-11T10:00:00</ify:start>
+<ify:end>2026-12-23T16:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Wed 23 Dec 2026 10:00 - 16:00 The Art House</location>
+<ify:location>Now - Wed 23 Dec 2026 10:00 - 16:00 The Art House</ify:location>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/makers-wonderland/">Experience Wakefield</source>
+</item>
+<item>
+<title>Santa’s Magic Workshop</title>
+<link>https://experiencewakefield.co.uk/event/santas-magic-workshop/</link>
+<guid>https://experiencewakefield.co.uk/event/santas-magic-workshop/</guid>
+<description>Activity Christmas Craft Families Performance Workshop</description>
+<pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
+<ify:start>2026-12-11T10:00:00</ify:start>
+<ify:end>2026-12-24T16:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Thu 24 Dec 2026 10:00 - 16:00 National Coal Mining Museum</location>
+<ify:location>Now - Thu 24 Dec 2026 10:00 - 16:00 National Coal Mining Museum</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<category>Family Days Out</category>
+<category>Seasonal</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/santas-magic-workshop/">Experience Wakefield</source>
+</item>
+<item>
+<title>Modern Art and Modern Life: Highlights from Wakefield’s 20th Century Collection</title>
+<link>https://experiencewakefield.co.uk/event/modern-art-and-modern-life-highlights-from-wakefields-20th-century-collection/</link>
+<guid>https://experiencewakefield.co.uk/event/modern-art-and-modern-life-highlights-from-wakefields-20th-century-collection/</guid>
+<pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
+<ify:start>2026-12-11T10:00:00</ify:start>
+<ify:end>2027-03-31T17:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Wed 31 Mar 2027 10:00 - 17:00 The Hepworth Wakefield</location>
+<ify:location>Now - Wed 31 Mar 2027 10:00 - 17:00 The Hepworth Wakefield</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/modern-art-and-modern-life-highlights-from-wakefields-20th-century-collection/">Experience Wakefield</source>
+</item>
+<item>
+<title>Rhythm, Dance and Everything: The Body and Performance from Hepworth to Now</title>
+<link>https://experiencewakefield.co.uk/event/rhythm-dance-and-everything/</link>
+<guid>https://experiencewakefield.co.uk/event/rhythm-dance-and-everything/</guid>
+<pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
+<ify:start>2026-12-11T10:00:00</ify:start>
+<ify:end>2027-03-31T17:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Wed 31 Mar 2027 10:00 - 17:00 The Hepworth Wakefield</location>
+<ify:location>Now - Wed 31 Mar 2027 10:00 - 17:00 The Hepworth Wakefield</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/rhythm-dance-and-everything/">Experience Wakefield</source>
 </item>
 <item>
 <title>Winter Wonders Advent Trail</title>
@@ -1974,6 +2090,49 @@
 <source url="https://visityork.org/events/christmas-in-york">Visit York</source>
 </item>
 <item>
+<title>Pontefract Castle Dungeon Tour</title>
+<link>https://experiencewakefield.co.uk/event/pontefract-castle-dungeon-tour/</link>
+<guid>https://experiencewakefield.co.uk/event/pontefract-castle-dungeon-tour/</guid>
+<pubDate>Fri, 11 Dec 2026 10:45:00 +0000</pubDate>
+<ify:start>2026-12-11T10:45:00</ify:start>
+<ify:end>2026-12-20T11:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Sun 20 Dec 2026 10:45 - 11:30 Pontefract Castle</location>
+<ify:location>Now - Sun 20 Dec 2026 10:45 - 11:30 Pontefract Castle</ify:location>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/pontefract-castle-dungeon-tour/">Experience Wakefield</source>
+</item>
+<item>
+<title>Christmas at Nostell</title>
+<link>https://experiencewakefield.co.uk/event/christmas-at-nostell/</link>
+<guid>https://experiencewakefield.co.uk/event/christmas-at-nostell/</guid>
+<pubDate>Fri, 11 Dec 2026 11:00:00 +0000</pubDate>
+<ify:start>2026-12-11T11:00:00</ify:start>
+<ify:end>2027-01-03T17:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Sun 03 Jan 2027 11:00 - 17:00 Nostell, National Trust</location>
+<ify:location>Now - Sun 03 Jan 2027 11:00 - 17:00 Nostell, National Trust</ify:location>
+<category>Experiences</category>
+<category>Seasonal</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/christmas-at-nostell/">Experience Wakefield</source>
+</item>
+<item>
+<title>Olivia Bax: Double Take</title>
+<link>https://experiencewakefield.co.uk/event/olivia-bax-double-take/</link>
+<guid>https://experiencewakefield.co.uk/event/olivia-bax-double-take/</guid>
+<pubDate>Fri, 11 Dec 2026 11:00:00 +0000</pubDate>
+<ify:start>2026-12-11T11:00:00</ify:start>
+<ify:end>2027-03-14T16:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Sun 14 Mar 2027 11:00 - 16:00 Yorkshire Sculpture Park</location>
+<ify:location>Now - Sun 14 Mar 2027 11:00 - 16:00 Yorkshire Sculpture Park</ify:location>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/olivia-bax-double-take/">Experience Wakefield</source>
+</item>
+<item>
 <title>Pre-loved Book Fair</title>
 <link>https://www.nationaltrust.org.uk/visit/yorkshire/nostell/events/0a7e1e7b-28b5-4b99-a4a7-0bcc2ba8aa8d</link>
 <guid>https://www.nationaltrust.org.uk/visit/yorkshire/nostell/events/0a7e1e7b-28b5-4b99-a4a7-0bcc2ba8aa8d</guid>
@@ -1989,6 +2148,38 @@
 <source url="https://www.nationaltrust.org.uk/visit/yorkshire/nostell/events/0a7e1e7b-28b5-4b99-a4a7-0bcc2ba8aa8d">National Trust Yorkshire</source>
 </item>
 <item>
+<title>Festive Afternoon Tea</title>
+<link>https://experiencewakefield.co.uk/event/festive-afternoon-tea-hepworth/</link>
+<guid>https://experiencewakefield.co.uk/event/festive-afternoon-tea-hepworth/</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+<ify:start>2026-12-11T12:00:00</ify:start>
+<ify:end>2026-12-19T16:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Sat 19 Dec 2026 12:00 - 16:00 The Hepworth Wakefield</location>
+<ify:location>Now - Sat 19 Dec 2026 12:00 - 16:00 The Hepworth Wakefield</ify:location>
+<category>Experiences</category>
+<category>Food &amp; Drink</category>
+<category>Seasonal</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/festive-afternoon-tea-hepworth/">Experience Wakefield</source>
+</item>
+<item>
+<title>Pontefract Castle Explorer Tours</title>
+<link>https://experiencewakefield.co.uk/event/pontefract-castle-explorer-tours/</link>
+<guid>https://experiencewakefield.co.uk/event/pontefract-castle-explorer-tours/</guid>
+<description>Families Heritage Outdoor Tour</description>
+<pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
+<ify:start>2026-12-11T13:00:00</ify:start>
+<ify:end>2026-12-20T13:45:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Sun 20 Dec 2026 13:00 - 13:45 Pontefract Castle</location>
+<ify:location>Now - Sun 20 Dec 2026 13:00 - 13:45 Pontefract Castle</ify:location>
+<category>Experiences</category>
+<category>Family Days Out</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/pontefract-castle-explorer-tours/">Experience Wakefield</source>
+</item>
+<item>
 <title>Meet &amp; Make</title>
 <link>https://museumsandgalleries.leeds.gov.uk/whats-on/meet-and-make-5pnz</link>
 <guid>https://museumsandgalleries.leeds.gov.uk/whats-on/meet-and-make-5pnz</guid>
@@ -2001,6 +2192,21 @@
 <category>Theatre &amp; Arts</category>
 <dc:creator>Leeds Museums and Galleries</dc:creator>
 <source url="https://museumsandgalleries.leeds.gov.uk/whats-on/meet-and-make-5pnz">Leeds Museums and Galleries</source>
+</item>
+<item>
+<title>Pugneys Light Railway Christmas Wonder Ride</title>
+<link>https://experiencewakefield.co.uk/event/pugneys-light-railway-christmas-wonder-ride/</link>
+<guid>https://experiencewakefield.co.uk/event/pugneys-light-railway-christmas-wonder-ride/</guid>
+<pubDate>Fri, 11 Dec 2026 16:00:00 +0000</pubDate>
+<ify:start>2026-12-11T16:00:00</ify:start>
+<ify:end>2026-12-20T19:15:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Sun 20 Dec 2026 16:00 - 19:15 Pugneys Light Railway</location>
+<ify:location>Now - Sun 20 Dec 2026 16:00 - 19:15 Pugneys Light Railway</ify:location>
+<category>Experiences</category>
+<category>Seasonal</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/pugneys-light-railway-christmas-wonder-ride/">Experience Wakefield</source>
 </item>
 <item>
 <title>Carols at Darley Street Market</title>
@@ -2034,6 +2240,20 @@
 <source url="https://www.visitbradford.com/whats-on/christmas-at-the-musicals-p2556981">Visit Bradford</source>
 </item>
 <item>
+<title>Beauty and the Beast</title>
+<link>https://experiencewakefield.co.uk/event/beauty-and-the-beast/</link>
+<guid>https://experiencewakefield.co.uk/event/beauty-and-the-beast/</guid>
+<pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
+<ify:start>2026-12-11T19:00:00</ify:start>
+<ify:end>2027-01-03T17:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Sun 03 Jan 2027 19:00 - 17:00 Theatre Royal Wakefield</location>
+<ify:location>Now - Sun 03 Jan 2027 19:00 - 17:00 Theatre Royal Wakefield</ify:location>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/beauty-and-the-beast/">Experience Wakefield</source>
+</item>
+<item>
 <title>Michael Starring Ben</title>
 <link>https://www.visitbradford.com/whats-on/michael-starring-ben-p2475351</link>
 <guid>https://www.visitbradford.com/whats-on/michael-starring-ben-p2475351</guid>
@@ -2065,6 +2285,21 @@
 <source url="https://www.visitbradford.com/whats-on/xmas-fun-bingo-p2654461">Visit Bradford</source>
 </item>
 <item>
+<title>Breakfast with Santa at The Broadway</title>
+<link>https://www.visitbradford.com/whats-on/breakfast-with-santa-at-the-broadway-p2705741</link>
+<guid>https://www.visitbradford.com/whats-on/breakfast-with-santa-at-the-broadway-p2705741</guid>
+<description>customer.services@broadwaybradford.com</description>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-12</ify:start>
+<ify:end>2026-12-12</ify:end>
+<ify:allDay>true</ify:allDay>
+<location>The Broadway Food Court | Broadway Bradford, Hall Ings, Bradford, West Yorkshire, BD1 1JR</location>
+<ify:location>The Broadway Food Court | Broadway Bradford, Hall Ings, Bradford, West Yorkshire, BD1 1JR</ify:location>
+<category>Seasonal</category>
+<dc:creator>Visit Bradford</dc:creator>
+<source url="https://www.visitbradford.com/whats-on/breakfast-with-santa-at-the-broadway-p2705741">Visit Bradford</source>
+</item>
+<item>
 <title>Fatiha El-Ghorri: Cockney Stacking Doll</title>
 <link>https://www.visitbradford.com/whats-on/fatiha-el-ghorri-cockney-stacking-doll-p2577881</link>
 <guid>https://www.visitbradford.com/whats-on/fatiha-el-ghorri-cockney-stacking-doll-p2577881</guid>
@@ -2080,21 +2315,6 @@
 <category>Experiences</category>
 <dc:creator>Visit Bradford</dc:creator>
 <source url="https://www.visitbradford.com/whats-on/fatiha-el-ghorri-cockney-stacking-doll-p2577881">Visit Bradford</source>
-</item>
-<item>
-<title>Breakfast with Santa at The Broadway</title>
-<link>https://www.visitbradford.com/whats-on/breakfast-with-santa-at-the-broadway-p2705741</link>
-<guid>https://www.visitbradford.com/whats-on/breakfast-with-santa-at-the-broadway-p2705741</guid>
-<description>customer.services@broadwaybradford.com</description>
-<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-12</ify:start>
-<ify:end>2026-12-12</ify:end>
-<ify:allDay>true</ify:allDay>
-<location>The Broadway Food Court | Broadway Bradford, Hall Ings, Bradford, West Yorkshire, BD1 1JR</location>
-<ify:location>The Broadway Food Court | Broadway Bradford, Hall Ings, Bradford, West Yorkshire, BD1 1JR</ify:location>
-<category>Seasonal</category>
-<dc:creator>Visit Bradford</dc:creator>
-<source url="https://www.visitbradford.com/whats-on/breakfast-with-santa-at-the-broadway-p2705741">Visit Bradford</source>
 </item>
 <item>
 <title>Bradford: Our Memories, Our Home</title>
@@ -2402,21 +2622,6 @@
 <source url="https://museumsandgalleries.leeds.gov.uk/whats-on/christmas-tree-trail-j6ry">Leeds Museums and Galleries</source>
 </item>
 <item>
-<title>The Wallaby Experience</title>
-<link>https://museumsandgalleries.leeds.gov.uk/whats-on/the-wallaby-experience-58bn</link>
-<guid>https://museumsandgalleries.leeds.gov.uk/whats-on/the-wallaby-experience-58bn</guid>
-<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-12</ify:start>
-<ify:end>2027-02-28</ify:end>
-<ify:allDay>true</ify:allDay>
-<location>Lotherton</location>
-<ify:location>Lotherton</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Experiences</category>
-<dc:creator>Leeds Museums and Galleries</dc:creator>
-<source url="https://museumsandgalleries.leeds.gov.uk/whats-on/the-wallaby-experience-58bn">Leeds Museums and Galleries</source>
-</item>
-<item>
 <title>The Elf Academy</title>
 <link>https://museumsandgalleries.leeds.gov.uk/whats-on/the-elf-academy-rtr7</link>
 <guid>https://museumsandgalleries.leeds.gov.uk/whats-on/the-elf-academy-rtr7</guid>
@@ -2431,19 +2636,19 @@
 <source url="https://museumsandgalleries.leeds.gov.uk/whats-on/the-elf-academy-rtr7">Leeds Museums and Galleries</source>
 </item>
 <item>
-<title>Stick Man in concert</title>
-<link>https://museumsandgalleries.leeds.gov.uk/whats-on/stick-man-in-concert-qndt</link>
-<guid>https://museumsandgalleries.leeds.gov.uk/whats-on/stick-man-in-concert-qndt</guid>
+<title>The Wallaby Experience</title>
+<link>https://museumsandgalleries.leeds.gov.uk/whats-on/the-wallaby-experience-58bn</link>
+<guid>https://museumsandgalleries.leeds.gov.uk/whats-on/the-wallaby-experience-58bn</guid>
 <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
 <ify:start>2026-12-12</ify:start>
-<ify:end>2026-12-12</ify:end>
+<ify:end>2027-02-28</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds City Museum</location>
-<ify:location>Leeds City Museum</ify:location>
-<category>Gigs</category>
+<location>Lotherton</location>
+<ify:location>Lotherton</ify:location>
 <category>Theatre &amp; Arts</category>
+<category>Experiences</category>
 <dc:creator>Leeds Museums and Galleries</dc:creator>
-<source url="https://museumsandgalleries.leeds.gov.uk/whats-on/stick-man-in-concert-qndt">Leeds Museums and Galleries</source>
+<source url="https://museumsandgalleries.leeds.gov.uk/whats-on/the-wallaby-experience-58bn">Leeds Museums and Galleries</source>
 </item>
 <item>
 <title>Rory’s Saturday Club</title>
@@ -2470,6 +2675,21 @@
 <category>Theatre &amp; Arts</category>
 <dc:creator>Leeds Museums and Galleries</dc:creator>
 <source url="https://museumsandgalleries.leeds.gov.uk/whats-on/rory-s-saturday-club-4ww3">Leeds Museums and Galleries</source>
+</item>
+<item>
+<title>Stick Man in concert</title>
+<link>https://museumsandgalleries.leeds.gov.uk/whats-on/stick-man-in-concert-qndt</link>
+<guid>https://museumsandgalleries.leeds.gov.uk/whats-on/stick-man-in-concert-qndt</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-12</ify:start>
+<ify:end>2026-12-12</ify:end>
+<ify:allDay>true</ify:allDay>
+<location>Leeds City Museum</location>
+<ify:location>Leeds City Museum</ify:location>
+<category>Gigs</category>
+<category>Theatre &amp; Arts</category>
+<dc:creator>Leeds Museums and Galleries</dc:creator>
+<source url="https://museumsandgalleries.leeds.gov.uk/whats-on/stick-man-in-concert-qndt">Leeds Museums and Galleries</source>
 </item>
 <item>
 <title>Santa at the Museum</title>
@@ -2656,6 +2876,18 @@
 <source url="https://www.ourfaveplaces.co.uk/whats-on/the-muppet-christmas-carol/">Our Favourite Places</source>
 </item>
 <item>
+<title>THE POLAR EXPRESS™ Train Ride Wensleydale – 12 December 2026</title>
+<link>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</link>
+<guid>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-12</ify:start>
+<ify:end>2026-12-12</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Experiences</category>
+<dc:creator>What's On in Yorkshire</dc:creator>
+<source url="https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/">What's On in Yorkshire</source>
+</item>
+<item>
 <title>Free things to do in York with kids</title>
 <link>https://little-vikings.co.uk/events/free-things-to-do-york/</link>
 <guid>https://little-vikings.co.uk/events/free-things-to-do-york/</guid>
@@ -2829,20 +3061,23 @@
 <source url="https://www.visitbradford.com/whats-on/santa-and-his-shire-horses-p2715901">Visit Bradford</source>
 </item>
 <item>
-<title>Live Music: Bradford Brass</title>
-<link>https://www.visitbradford.com/whats-on/live-music-bradford-brass-p2721561</link>
-<guid>https://www.visitbradford.com/whats-on/live-music-bradford-brass-p2721561</guid>
-<description>bradford.markets@bradford.gov.uk</description>
-<pubDate>Sat, 12 Dec 2026 15:00:00 +0000</pubDate>
-<ify:start>2026-12-12T15:00:00</ify:start>
-<ify:end>2026-12-12T17:00:00</ify:end>
+<title>Wakefield Craft Brew Festival</title>
+<link>https://experiencewakefield.co.uk/event/wakefield-craft-brew-festival/</link>
+<guid>https://experiencewakefield.co.uk/event/wakefield-craft-brew-festival/</guid>
+<description>Christmas Food and Drink Music</description>
+<pubDate>Sat, 12 Dec 2026 13:00:00 +0000</pubDate>
+<ify:start>2026-12-12T13:00:00</ify:start>
+<ify:end>2026-12-12T18:00:00</ify:end>
 <ify:allDay>false</ify:allDay>
-<location>16 - 24 Darley Street Kitchen, Bradford, West Yorkshire, BD1 3HH</location>
-<ify:location>16 - 24 Darley Street Kitchen, Bradford, West Yorkshire, BD1 3HH</ify:location>
-<category>Gigs</category>
+<location>Sat 12 Dec - Sat 12 Dec 2026 13:00 - 18:00 Tileyard North</location>
+<ify:location>Sat 12 Dec - Sat 12 Dec 2026 13:00 - 18:00 Tileyard North</ify:location>
+<category>Festivals</category>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
 <category>Food &amp; Drink</category>
-<dc:creator>Visit Bradford</dc:creator>
-<source url="https://www.visitbradford.com/whats-on/live-music-bradford-brass-p2721561">Visit Bradford</source>
+<category>Seasonal</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/wakefield-craft-brew-festival/">Experience Wakefield</source>
 </item>
 <item>
 <title>Live Music: Shipley Community Youth Choir</title>
@@ -3272,6 +3507,18 @@
 <category>Seasonal</category>
 <dc:creator>Our Favourite Places</dc:creator>
 <source url="https://www.ourfaveplaces.co.uk/whats-on/home-alone/">Our Favourite Places</source>
+</item>
+<item>
+<title>THE POLAR EXPRESS™ Train Ride Wensleydale – 13 December 2026</title>
+<link>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</link>
+<guid>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-13</ify:start>
+<ify:end>2026-12-13</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Experiences</category>
+<dc:creator>What's On in Yorkshire</dc:creator>
+<source url="https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/">What's On in Yorkshire</source>
 </item>
 <item>
 <title>Free things to do in York with kids</title>
@@ -5020,6 +5267,18 @@
 <source url="https://www.ourfaveplaces.co.uk/whats-on/cat-video-fest/">Our Favourite Places</source>
 </item>
 <item>
+<title>THE POLAR EXPRESS™ Train Ride Wensleydale – 18 December 2026</title>
+<link>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</link>
+<guid>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-18</ify:start>
+<ify:end>2026-12-18</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Experiences</category>
+<dc:creator>What's On in Yorkshire</dc:creator>
+<source url="https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/">What's On in Yorkshire</source>
+</item>
+<item>
 <title>Free things to do in York with kids</title>
 <link>https://little-vikings.co.uk/events/free-things-to-do-york/</link>
 <guid>https://little-vikings.co.uk/events/free-things-to-do-york/</guid>
@@ -5120,19 +5379,36 @@
 <source url="https://www.visitbradford.com/whats-on/festive-family-activities-at-national-science-and-media-museum-p2714801">Visit Bradford</source>
 </item>
 <item>
-<title>Scrooge! Cirque Extravaganza</title>
-<link>https://www.visitbradford.com/whats-on/scrooge-cirque-extravaganza-p2569111</link>
-<guid>https://www.visitbradford.com/whats-on/scrooge-cirque-extravaganza-p2569111</guid>
-<description>From the Producers of last year’s ELF – THE MUSICAL comes a cirque style twist on the classic tale at Bradford Live.</description>
+<title>Meet The Hatter</title>
+<link>https://www.visitbradford.com/whats-on/meet-the-hatter-p2698551</link>
+<guid>https://www.visitbradford.com/whats-on/meet-the-hatter-p2698551</guid>
+<description>A magical, cinematic dance and multimedia family show which is an epic retelling of the iconic Hatter from Lewis Caroll’s Alice’s Adventures in Wonderland at the Loading Bay!</description>
 <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
 <ify:start>2026-12-19</ify:start>
-<ify:end>2026-12-21</ify:end>
+<ify:end>2026-12-20</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Bradford Live, 1 Thornton Road, Bradford, West Yorkshire, BD1 2EP</location>
-<ify:location>Bradford Live, 1 Thornton Road, Bradford, West Yorkshire, BD1 2EP</ify:location>
+<location>Loading Bay, 1 Duke Street, Bradford, West Yorkshire, BD1 3QR</location>
+<ify:location>Loading Bay, 1 Duke Street, Bradford, West Yorkshire, BD1 3QR</ify:location>
 <category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<category>Family Days Out</category>
 <dc:creator>Visit Bradford</dc:creator>
-<source url="https://www.visitbradford.com/whats-on/scrooge-cirque-extravaganza-p2569111">Visit Bradford</source>
+<source url="https://www.visitbradford.com/whats-on/meet-the-hatter-p2698551">Visit Bradford</source>
+</item>
+<item>
+<title>The Chicago Blues Brothers</title>
+<link>https://www.visitbradford.com/whats-on/the-chicago-blues-brothers-p2458301</link>
+<guid>https://www.visitbradford.com/whats-on/the-chicago-blues-brothers-p2458301</guid>
+<description>The Chicago Blues Brothers are back at St. George's Hall – and they’re bringing the house down at the Country Bunker!</description>
+<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-19</ify:start>
+<ify:end>2026-12-19</ify:end>
+<ify:allDay>true</ify:allDay>
+<location>St Georges Hall, Bridge Street, Bradford, West Yorkshire, BD1 1JT</location>
+<ify:location>St Georges Hall, Bridge Street, Bradford, West Yorkshire, BD1 1JT</ify:location>
+<category>Food &amp; Drink</category>
+<dc:creator>Visit Bradford</dc:creator>
+<source url="https://www.visitbradford.com/whats-on/the-chicago-blues-brothers-p2458301">Visit Bradford</source>
 </item>
 <item>
 <title>Classes in York for babies, toddlers and older children</title>
@@ -5366,33 +5642,6 @@
 <source url="https://little-vikings.co.uk/events/santa-express-at-the-nymr/">Little Vikings</source>
 </item>
 <item>
-<title>Festive Mystery Matinees</title>
-<link>https://museumsandgalleries.leeds.gov.uk/whats-on/festive-mystery-matinees-zpj4</link>
-<guid>https://museumsandgalleries.leeds.gov.uk/whats-on/festive-mystery-matinees-zpj4</guid>
-<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-19</ify:start>
-<ify:end>2027-01-03</ify:end>
-<ify:allDay>true</ify:allDay>
-<location>Leeds Industrial Museum</location>
-<ify:location>Leeds Industrial Museum</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Seasonal</category>
-<dc:creator>Leeds Museums and Galleries</dc:creator>
-<source url="https://museumsandgalleries.leeds.gov.uk/whats-on/festive-mystery-matinees-zpj4">Leeds Museums and Galleries</source>
-</item>
-<item>
-<title>Included in Admission</title>
-<link>https://museumsandgalleries.leeds.gov.uk/whats-on/festive-mystery-matinees-zpj4</link>
-<guid>https://museumsandgalleries.leeds.gov.uk/whats-on/festive-mystery-matinees-zpj4</guid>
-<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-19</ify:start>
-<ify:end>2027-01-03</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Theatre &amp; Arts</category>
-<dc:creator>Leeds Museums and Galleries</dc:creator>
-<source url="https://museumsandgalleries.leeds.gov.uk/whats-on/festive-mystery-matinees-zpj4">Leeds Museums and Galleries</source>
-</item>
-<item>
 <title>Belle and Sebastian</title>
 <link>https://www.ourfaveplaces.co.uk/whats-on/belle-and-sebastian/</link>
 <guid>https://www.ourfaveplaces.co.uk/whats-on/belle-and-sebastian/</guid>
@@ -5452,6 +5701,18 @@
 <category>Seasonal</category>
 <dc:creator>Our Favourite Places</dc:creator>
 <source url="https://www.ourfaveplaces.co.uk/whats-on/father-christmas/">Our Favourite Places</source>
+</item>
+<item>
+<title>THE POLAR EXPRESS™ Train Ride Wensleydale – 19 December 2026</title>
+<link>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</link>
+<guid>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</guid>
+<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-19</ify:start>
+<ify:end>2026-12-19</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Experiences</category>
+<dc:creator>What's On in Yorkshire</dc:creator>
+<source url="https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/">What's On in Yorkshire</source>
 </item>
 <item>
 <title>Free things to do in York with kids</title>
@@ -5811,6 +6072,18 @@
 <source url="https://www.english-heritage.org.uk/visit/whats-on/brodsworth-hall-father-christmas-5-to-20-dec-2026/">English Heritage Yorkshire</source>
 </item>
 <item>
+<title>THE POLAR EXPRESS™ Train Ride Wensleydale – 20 December 2026</title>
+<link>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</link>
+<guid>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</guid>
+<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-20</ify:start>
+<ify:end>2026-12-20</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Experiences</category>
+<dc:creator>What's On in Yorkshire</dc:creator>
+<source url="https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/">What's On in Yorkshire</source>
+</item>
+<item>
 <title>Free things to do in York with kids</title>
 <link>https://little-vikings.co.uk/events/free-things-to-do-york/</link>
 <guid>https://little-vikings.co.uk/events/free-things-to-do-york/</guid>
@@ -5822,6 +6095,24 @@
 <category>Family Days Out</category>
 <dc:creator>Little Vikings</dc:creator>
 <source url="https://little-vikings.co.uk/events/free-things-to-do-york/">Little Vikings</source>
+</item>
+<item>
+<title>Brunch with Santa</title>
+<link>https://experiencewakefield.co.uk/event/brunch-with-santa/</link>
+<guid>https://experiencewakefield.co.uk/event/brunch-with-santa/</guid>
+<description>Christmas Families Food and Drink</description>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<ify:start>2026-12-20T09:00:00</ify:start>
+<ify:end>2026-12-20T10:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Sun 20 Dec - Sun 20 Dec 2026 09:00 - 10:00 The Hepworth Wakefield</location>
+<ify:location>Sun 20 Dec - Sun 20 Dec 2026 09:00 - 10:00 The Hepworth Wakefield</ify:location>
+<category>Experiences</category>
+<category>Food &amp; Drink</category>
+<category>Family Days Out</category>
+<category>Seasonal</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/brunch-with-santa/">Experience Wakefield</source>
 </item>
 <item>
 <title>The Father Christmas Experience at The Web Adventure Park</title>
@@ -6104,6 +6395,18 @@
 <source url="https://www.ourfaveplaces.co.uk/whats-on/scrooge-live-to-film/">Our Favourite Places</source>
 </item>
 <item>
+<title>THE POLAR EXPRESS™ Train Ride Wensleydale – 21 December 2026</title>
+<link>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</link>
+<guid>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-21</ify:start>
+<ify:end>2026-12-21</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Experiences</category>
+<dc:creator>What's On in Yorkshire</dc:creator>
+<source url="https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/">What's On in Yorkshire</source>
+</item>
+<item>
 <title>Free things to do in York with kids</title>
 <link>https://little-vikings.co.uk/events/free-things-to-do-york/</link>
 <guid>https://little-vikings.co.uk/events/free-things-to-do-york/</guid>
@@ -6381,6 +6684,18 @@
 <category>Seasonal</category>
 <dc:creator>Our Favourite Places</dc:creator>
 <source url="https://www.ourfaveplaces.co.uk/whats-on/the-little-christmas-tree/">Our Favourite Places</source>
+</item>
+<item>
+<title>THE POLAR EXPRESS™ Train Ride Wensleydale – 22 December 2026</title>
+<link>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</link>
+<guid>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-22</ify:start>
+<ify:end>2026-12-22</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Experiences</category>
+<dc:creator>What's On in Yorkshire</dc:creator>
+<source url="https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/">What's On in Yorkshire</source>
 </item>
 <item>
 <title>Free things to do in York with kids</title>
@@ -6676,6 +6991,18 @@
 <category>Seasonal</category>
 <dc:creator>Our Favourite Places</dc:creator>
 <source url="https://www.ourfaveplaces.co.uk/whats-on/joe-carnall-jnr-and-friends-xvi/">Our Favourite Places</source>
+</item>
+<item>
+<title>THE POLAR EXPRESS™ Train Ride Wensleydale – 23 December 2026</title>
+<link>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</link>
+<guid>https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-23</ify:start>
+<ify:end>2026-12-23</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Experiences</category>
+<dc:creator>What's On in Yorkshire</dc:creator>
+<source url="https://whatsoninyorkshire.co.uk/events/the-polar-express-train-ride-wensleydale/">What's On in Yorkshire</source>
 </item>
 <item>
 <title>Free things to do in York with kids</title>
@@ -7594,6 +7921,21 @@
 <category>Seasonal</category>
 <dc:creator>Little Vikings</dc:creator>
 <source url="https://little-vikings.co.uk/events/nymr-winter-services/">Little Vikings</source>
+</item>
+<item>
+<title>The BIG end of year RETRO PARTY</title>
+<link>https://experiencewakefield.co.uk/event/the-big-end-of-year-retro-party/</link>
+<guid>https://experiencewakefield.co.uk/event/the-big-end-of-year-retro-party/</guid>
+<pubDate>Sun, 27 Dec 2026 17:00:00 +0000</pubDate>
+<ify:start>2026-12-27T17:00:00</ify:start>
+<ify:end>2026-12-27T23:59:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Sun 27 Dec - Sun 27 Dec 2026 17:00 - 23:59 Tileyard North</location>
+<ify:location>Sun 27 Dec - Sun 27 Dec 2026 17:00 - 23:59 Tileyard North</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/the-big-end-of-year-retro-party/">Experience Wakefield</source>
 </item>
 <item>
 <title>Classes in York for babies, toddlers and older children</title>
@@ -8550,6 +8892,20 @@
 <source url="https://www.ourfaveplaces.co.uk/whats-on/pitchblack-playback-david-bowie-low/">Our Favourite Places</source>
 </item>
 <item>
+<title>Pontefract Ghost Walk</title>
+<link>https://experiencewakefield.co.uk/event/pontefract-ghost-walk/</link>
+<guid>https://experiencewakefield.co.uk/event/pontefract-ghost-walk/</guid>
+<pubDate>Thu, 07 Jan 2027 18:00:00 +0000</pubDate>
+<ify:start>2027-01-07T18:00:00</ify:start>
+<ify:end>2027-01-21T20:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Thu 07 Jan - Thu 21 Jan 2027 18:00 - 20:00 The Counting House Pontefract</location>
+<ify:location>Thu 07 Jan - Thu 21 Jan 2027 18:00 - 20:00 The Counting House Pontefract</ify:location>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/pontefract-ghost-walk/">Experience Wakefield</source>
+</item>
+<item>
 <title>January Weekends: All about Robots! 🤖</title>
 <link>https://discover.eureka.org.uk/event/january-weekends-all-about-robots-%f0%9f%a4%96/</link>
 <guid>https://discover.eureka.org.uk/event/january-weekends-all-about-robots-%f0%9f%a4%96/</guid>
@@ -8617,6 +8973,20 @@
 <source url="https://www.ourfaveplaces.co.uk/whats-on/clown-college/">Our Favourite Places</source>
 </item>
 <item>
+<title>Wakefield Ghost Walk</title>
+<link>https://experiencewakefield.co.uk/event/wakefield-ghost-walk/</link>
+<guid>https://experiencewakefield.co.uk/event/wakefield-ghost-walk/</guid>
+<pubDate>Thu, 14 Jan 2027 18:30:00 +0000</pubDate>
+<ify:start>2027-01-14T18:30:00</ify:start>
+<ify:end>2027-01-28T20:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Thu 14 Jan - Thu 28 Jan 2027 18:30 - 20:30 The Black Horse</location>
+<ify:location>Thu 14 Jan - Thu 28 Jan 2027 18:30 - 20:30 The Black Horse</ify:location>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/wakefield-ghost-walk/">Experience Wakefield</source>
+</item>
+<item>
 <title>Exhibition on Screen: Renoir &amp; Love</title>
 <link>https://www.ourfaveplaces.co.uk/whats-on/exhibition-on-screen-renoir-love/</link>
 <guid>https://www.ourfaveplaces.co.uk/whats-on/exhibition-on-screen-renoir-love/</guid>
@@ -8630,6 +9000,20 @@
 <category>Theatre &amp; Arts</category>
 <dc:creator>Our Favourite Places</dc:creator>
 <source url="https://www.ourfaveplaces.co.uk/whats-on/exhibition-on-screen-renoir-love/">Our Favourite Places</source>
+</item>
+<item>
+<title>Behind the Curtain History Tours</title>
+<link>https://experiencewakefield.co.uk/event/behind-the-curtain-history-tours/</link>
+<guid>https://experiencewakefield.co.uk/event/behind-the-curtain-history-tours/</guid>
+<pubDate>Tue, 19 Jan 2027 18:00:00 +0000</pubDate>
+<ify:start>2027-01-19T18:00:00</ify:start>
+<ify:end>2027-01-19T21:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Tue 19 Jan - Tue 19 Jan 2027 18:00 - 21:30 Theatre Royal Wakefield</location>
+<ify:location>Tue 19 Jan - Tue 19 Jan 2027 18:00 - 21:30 Theatre Royal Wakefield</ify:location>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/behind-the-curtain-history-tours/">Experience Wakefield</source>
 </item>
 <item>
 <title>Film Studies - Wong Kar-wai: Love, Time and the City</title>
@@ -8873,6 +9257,20 @@
 <category>Seasonal</category>
 <dc:creator>Little Vikings</dc:creator>
 <source url="https://little-vikings.co.uk/events/nymr-winter-services/">Little Vikings</source>
+</item>
+<item>
+<title>The Picture of Dorian Gray</title>
+<link>https://experiencewakefield.co.uk/event/the-picture-of-dorian-gray/</link>
+<guid>https://experiencewakefield.co.uk/event/the-picture-of-dorian-gray/</guid>
+<pubDate>Tue, 02 Feb 2027 19:30:00 +0000</pubDate>
+<ify:start>2027-02-02T19:30:00</ify:start>
+<ify:end>2027-02-03T22:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Tue 02 Feb - Wed 03 Feb 2027 19:30 - 22:30 Theatre Royal Wakefield</location>
+<ify:location>Tue 02 Feb - Wed 03 Feb 2027 19:30 - 22:30 Theatre Royal Wakefield</ify:location>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/the-picture-of-dorian-gray/">Experience Wakefield</source>
 </item>
 <item>
 <title>Love to be... Sheffield</title>
@@ -9285,6 +9683,20 @@
 <source url="https://www.ourfaveplaces.co.uk/whats-on/wild-traditions-fay-hield/">Our Favourite Places</source>
 </item>
 <item>
+<title>Sofia Sacco</title>
+<link>https://experiencewakefield.co.uk/event/sofia-sacco/</link>
+<guid>https://experiencewakefield.co.uk/event/sofia-sacco/</guid>
+<pubDate>Sat, 06 Mar 2027 19:00:00 +0000</pubDate>
+<ify:start>2027-03-06T19:00:00</ify:start>
+<ify:end>2027-03-06T22:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Sat 06 Mar - Sat 06 Mar 2027 19:00 - 22:00 Queen Elizabeth Grammar School</location>
+<ify:location>Sat 06 Mar - Sat 06 Mar 2027 19:00 - 22:00 Queen Elizabeth Grammar School</ify:location>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/sofia-sacco/">Experience Wakefield</source>
+</item>
+<item>
 <title>Classics: Metropolis [100th Anniversary + Live Score]</title>
 <link>https://www.ourfaveplaces.co.uk/whats-on/classics-metropolis-100th-anniversary-live-score/</link>
 <guid>https://www.ourfaveplaces.co.uk/whats-on/classics-metropolis-100th-anniversary-live-score/</guid>
@@ -9533,6 +9945,21 @@
 <source url="https://www.ourfaveplaces.co.uk/whats-on/the-illegal-eagles/">Our Favourite Places</source>
 </item>
 <item>
+<title>String Quartet</title>
+<link>https://experiencewakefield.co.uk/event/string-quartet/</link>
+<guid>https://experiencewakefield.co.uk/event/string-quartet/</guid>
+<pubDate>Sat, 10 Apr 2027 15:00:00 +0000</pubDate>
+<ify:start>2027-04-10T15:00:00</ify:start>
+<ify:end>2027-04-10T17:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Sat 10 Apr - Sat 10 Apr 2027 15:00 - 17:00 West Wakefield Methodist Church</location>
+<ify:location>Sat 10 Apr - Sat 10 Apr 2027 15:00 - 17:00 West Wakefield Methodist Church</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/string-quartet/">Experience Wakefield</source>
+</item>
+<item>
 <title>Sheffield Ceramics Festival</title>
 <link>https://www.ourfaveplaces.co.uk/whats-on/sheffield-ceramics-festival/</link>
 <guid>https://www.ourfaveplaces.co.uk/whats-on/sheffield-ceramics-festival/</guid>
@@ -9663,6 +10090,20 @@
 <category>Festivals</category>
 <dc:creator>Our Favourite Places</dc:creator>
 <source url="https://www.ourfaveplaces.co.uk/whats-on/get-together/">Our Favourite Places</source>
+</item>
+<item>
+<title>The Hodge Podge: Jarvis Cocker &amp; Kim Sion curate The Hepworth Wakefield</title>
+<link>https://experiencewakefield.co.uk/event/the-hodge-podge-jarvis-cocker-kim-sion-curate-the-hepworth-wakefield/</link>
+<guid>https://experiencewakefield.co.uk/event/the-hodge-podge-jarvis-cocker-kim-sion-curate-the-hepworth-wakefield/</guid>
+<pubDate>Sat, 22 May 2027 10:00:00 +0000</pubDate>
+<ify:start>2027-05-22T10:00:00</ify:start>
+<ify:end>2027-10-31T17:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Sat 22 May - Sun 31 Oct 2027 10:00 - 17:00 The Hepworth Wakefield</location>
+<ify:location>Sat 22 May - Sun 31 Oct 2027 10:00 - 17:00 The Hepworth Wakefield</ify:location>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/the-hodge-podge-jarvis-cocker-kim-sion-curate-the-hepworth-wakefield/">Experience Wakefield</source>
 </item>
 <item>
 <title>Rick Astley</title>
@@ -9810,6 +10251,34 @@
 <source url="https://www.ourfaveplaces.co.uk/whats-on/tramlines/">Our Favourite Places</source>
 </item>
 <item>
+<title>Live at Tileyard North: The Cribs</title>
+<link>https://experiencewakefield.co.uk/event/live-at-tileyard-north-the-cribs/</link>
+<guid>https://experiencewakefield.co.uk/event/live-at-tileyard-north-the-cribs/</guid>
+<pubDate>Fri, 20 Aug 2027 17:30:00 +0000</pubDate>
+<ify:start>2027-08-20T17:30:00</ify:start>
+<ify:end>2027-08-21T23:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Fri 20 Aug - Sat 21 Aug 2027 17:30 - 23:30 Tileyard North</location>
+<ify:location>Fri 20 Aug - Sat 21 Aug 2027 17:30 - 23:30 Tileyard North</ify:location>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/live-at-tileyard-north-the-cribs/">Experience Wakefield</source>
+</item>
+<item>
+<title>Live at Tileyard North: Levellers</title>
+<link>https://experiencewakefield.co.uk/event/live-at-tileyard-north-levellers/</link>
+<guid>https://experiencewakefield.co.uk/event/live-at-tileyard-north-levellers/</guid>
+<pubDate>Sat, 28 Aug 2027 17:30:00 +0000</pubDate>
+<ify:start>2027-08-28T17:30:00</ify:start>
+<ify:end>2027-08-28T23:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Sat 28 Aug - Sat 28 Aug 2027 17:30 - 23:30 Tileyard North</location>
+<ify:location>Sat 28 Aug - Sat 28 Aug 2027 17:30 - 23:30 Tileyard North</ify:location>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/live-at-tileyard-north-levellers/">Experience Wakefield</source>
+</item>
+<item>
 <title>Sensoria</title>
 <link>https://www.ourfaveplaces.co.uk/whats-on/sensoria/</link>
 <guid>https://www.ourfaveplaces.co.uk/whats-on/sensoria/</guid>
@@ -9852,6 +10321,19 @@
 <category>Comedy</category>
 <dc:creator>Our Favourite Places</dc:creator>
 <source url="https://www.ourfaveplaces.co.uk/whats-on/terry-pratchett-saved-my-life/">Our Favourite Places</source>
+</item>
+<item>
+<title>Sheffield Food Festival</title>
+<link>https://whatsoninyorkshire.co.uk/events/sheffield-food-festival/</link>
+<guid>https://whatsoninyorkshire.co.uk/events/sheffield-food-festival/</guid>
+<pubDate>Fri, 05 Nov 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-11-05T00:00:00</ify:start>
+<ify:end>2028-01-05T00:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<category>Festivals</category>
+<category>Food &amp; Drink</category>
+<dc:creator>What's On in Yorkshire</dc:creator>
+<source url="https://whatsoninyorkshire.co.uk/events/sheffield-food-festival/">What's On in Yorkshire</source>
 </item>
 </channel>
 </rss>
