@@ -5,9 +5,24 @@
 <link>https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/stockeld-park.xml</link>
 <description>Upcoming Yorkshire events from Stockeld Park.</description>
 <language>en-gb</language>
-<lastBuildDate>Thu, 17 Dec 2026 05:42:01 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 12:46:44 +0000</lastBuildDate>
 <generator>I’m From Yorkshire Events Aggregator</generator>
 <atom:link href="https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/stockeld-park.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Seasonal Events</title>
+<link>https://stockeldpark.co.uk/activities/season/?p=1</link>
+<guid>https://stockeldpark.co.uk/activities/season/?p=1</guid>
+<description>Stockeld Park opens its gates every weekend and throughout local school holidays, inviting families into a world of magic all year round.</description>
+<pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-11-21T00:00:00</ify:start>
+<ify:end>2026-12-24T00:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Stockeld Park, Wetherby</location>
+<ify:location>Stockeld Park, Wetherby</ify:location>
+<category>Family Days Out</category>
+<dc:creator>Stockeld Park</dc:creator>
+<source url="https://stockeldpark.co.uk/activities/season/?p=1">Stockeld Park</source>
+</item>
 <item>
 <title>The Christmas Adventure</title>
 <link>https://stockeldpark.co.uk/activities/season/christmas/</link>
@@ -46,17 +61,53 @@
 <title>February Half Term at Stockeld</title>
 <link>https://stockeldpark.co.uk/activities/season/february/</link>
 <guid>https://stockeldpark.co.uk/activities/season/february/</guid>
-<description>Join us this February Half Term for a Stockeld adventure!</description>
+<description>Join us this half term for visit jam-packed with winter fun! Go ice skating, explore 6 adventure playgrounds plus epic indoor play at the Playhive! Plus, discover interactive play around every corner in the Enchanted Forest and Magical Maze.</description>
 <pubDate>Sun, 21 Feb 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-02-21</ify:start>
 <ify:end>2027-02-21</ify:end>
 <ify:allDay>true</ify:allDay>
 <location>Stockeld Park, Wetherby</location>
 <ify:location>Stockeld Park, Wetherby</ify:location>
+<category>Theatre &amp; Arts</category>
 <category>Experiences</category>
 <category>Family Days Out</category>
+<category>Seasonal</category>
 <dc:creator>Stockeld Park</dc:creator>
 <source url="https://stockeldpark.co.uk/activities/season/february/">Stockeld Park</source>
+</item>
+<item>
+<title>Easter at Stockeld</title>
+<link>https://stockeldpark.co.uk/activities/season/easter-activities/</link>
+<guid>https://stockeldpark.co.uk/activities/season/easter-activities/</guid>
+<description>It's time to get egg-cited, our Easter event is back! Enjoy all our usual activities plus our giant inflatables, go karts and boats! Do all this and meet the Easter Bunny, hunt for giant eggs, complete the trail with the Hop Squad from the 24 March until 4 April!</description>
+<pubDate>Wed, 24 Mar 2027 09:30:00 +0000</pubDate>
+<ify:start>2027-03-24T09:30:00</ify:start>
+<ify:end>2027-04-13T05:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Stockeld Park, Wetherby</location>
+<ify:location>Stockeld Park, Wetherby</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<category>Family Days Out</category>
+<category>Seasonal</category>
+<dc:creator>Stockeld Park</dc:creator>
+<source url="https://stockeldpark.co.uk/activities/season/easter-activities/">Stockeld Park</source>
+</item>
+<item>
+<title>May Half Term at Stockeld</title>
+<link>https://stockeldpark.co.uk/activities/season/spring/</link>
+<guid>https://stockeldpark.co.uk/activities/season/spring/</guid>
+<description>Spring has spring at Stockeld! Join us this half-term for fun-filled activities in the fresh air. Explore the Enchanted Forest and find interactive elements and playgrounds around every corner (our beautiful bluebells will also be in bloom this time of year!), get lost in the Magical Maze, play in the Playhive and enjoy giant inflatables, go-karts, boats and</description>
+<pubDate>Sat, 29 May 2027 09:30:00 +0000</pubDate>
+<ify:start>2027-05-29T09:30:00</ify:start>
+<ify:end>2027-06-06T17:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Stockeld Park, Wetherby</location>
+<ify:location>Stockeld Park, Wetherby</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Family Days Out</category>
+<dc:creator>Stockeld Park</dc:creator>
+<source url="https://stockeldpark.co.uk/activities/season/spring/">Stockeld Park</source>
 </item>
 </channel>
 </rss>
