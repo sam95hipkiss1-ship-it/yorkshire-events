@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "generated_at": "2026-12-21T05:22:25.244065+00:00",
+  "generated_at": "2026-12-21T14:49:45.653305+00:00",
   "master_feed": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml",
   "active_source_count": 17,
   "registered_source_count": 61,
-  "event_count": 507,
+  "event_count": 512,
   "active_feeds": [
     {
       "name": "English Heritage Yorkshire",
@@ -35,10 +35,11 @@
       "item_count": 24,
       "category_counts": {
         "Experiences": 24,
-        "Food & Drink": 1,
-        "Theatre & Arts": 6,
-        "Family Days Out": 1,
-        "Seasonal": 2
+        "Theatre & Arts": 7,
+        "Family Days Out": 2,
+        "Seasonal": 3,
+        "Festivals": 1,
+        "Food & Drink": 1
       },
       "status": "active"
     },
@@ -92,9 +93,9 @@
       "name": "Our Favourite Places",
       "slug": "our-favourite-places",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/our-favourite-places.xml",
-      "item_count": 86,
+      "item_count": 87,
       "category_counts": {
-        "Theatre & Arts": 60,
+        "Theatre & Arts": 61,
         "Seasonal": 10,
         "Gigs": 40,
         "Food & Drink": 15,
@@ -150,14 +151,14 @@
       "name": "Visit Bradford",
       "slug": "visit-bradford",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-bradford.xml",
-      "item_count": 60,
+      "item_count": 58,
       "category_counts": {
         "Theatre & Arts": 25,
         "Experiences": 11,
-        "Gigs": 19,
-        "Family Days Out": 6,
+        "Gigs": 18,
+        "Family Days Out": 5,
         "Seasonal": 17,
-        "Food & Drink": 21
+        "Food & Drink": 19
       },
       "status": "active"
     },
@@ -181,12 +182,12 @@
       "name": "Visit Leeds",
       "slug": "visit-leeds",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-leeds.xml",
-      "item_count": 25,
+      "item_count": 31,
       "category_counts": {
-        "Experiences": 17,
+        "Experiences": 21,
         "Food & Drink": 3,
-        "Theatre & Arts": 5,
-        "Seasonal": 2
+        "Theatre & Arts": 6,
+        "Seasonal": 3
       },
       "status": "active"
     },
@@ -518,7 +519,7 @@
       "domain": "ourfaveplaces.co.uk",
       "status": "active",
       "notes": "Handled by dedicated expansion source adapter",
-      "item_count": 86,
+      "item_count": 87,
       "slug": "our-favourite-places",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/our-favourite-places.xml"
     },
@@ -599,7 +600,7 @@
       "domain": "visitbradford.com",
       "status": "active",
       "notes": "Handled by source-specific listing adapter",
-      "item_count": 60,
+      "item_count": 58,
       "slug": "visit-bradford",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-bradford.xml"
     },
@@ -653,7 +654,7 @@
       "domain": "visitleeds.co.uk",
       "status": "active",
       "notes": "Handled by source-specific listing adapter",
-      "item_count": 25,
+      "item_count": 31,
       "slug": "visit-leeds",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-leeds.xml"
     },
@@ -804,13 +805,13 @@
       "name": "Gigs",
       "slug": "gigs",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/gigs.xml",
-      "item_count": 64
+      "item_count": 63
     },
     {
       "name": "Festivals",
       "slug": "festivals",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/festivals.xml",
-      "item_count": 38
+      "item_count": 39
     },
     {
       "name": "Comedy",
@@ -822,19 +823,19 @@
       "name": "Theatre & Arts",
       "slug": "theatre-arts",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/theatre-arts.xml",
-      "item_count": 222
+      "item_count": 225
     },
     {
       "name": "Experiences",
       "slug": "experiences",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/experiences.xml",
-      "item_count": 222
+      "item_count": 226
     },
     {
       "name": "Food & Drink",
       "slug": "food-drink",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/food-drink.xml",
-      "item_count": 71
+      "item_count": 69
     },
     {
       "name": "Sport",
@@ -852,7 +853,7 @@
       "name": "Seasonal",
       "slug": "seasonal",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/seasonal.xml",
-      "item_count": 155
+      "item_count": 157
     }
   ]
 }
