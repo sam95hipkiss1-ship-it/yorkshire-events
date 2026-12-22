@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "generated_at": "2026-12-22T06:36:12.629892+00:00",
+  "generated_at": "2026-12-22T13:49:29.758220+00:00",
   "master_feed": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml",
-  "active_source_count": 16,
+  "active_source_count": 14,
   "registered_source_count": 61,
-  "event_count": 332,
+  "event_count": 303,
   "active_feeds": [
     {
       "name": "English Heritage Yorkshire",
@@ -21,25 +21,10 @@
       "name": "Eureka! Science + Discovery",
       "slug": "eureka-science-discovery",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/eureka-science-discovery.xml",
-      "item_count": 5,
+      "item_count": 6,
       "category_counts": {
-        "Family Days Out": 5,
-        "Seasonal": 2
-      },
-      "status": "active"
-    },
-    {
-      "name": "Experience Wakefield",
-      "slug": "experience-wakefield",
-      "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/experience-wakefield.xml",
-      "item_count": 24,
-      "category_counts": {
-        "Experiences": 24,
-        "Food & Drink": 2,
-        "Theatre & Arts": 6,
-        "Family Days Out": 2,
-        "Seasonal": 3,
-        "Festivals": 1
+        "Family Days Out": 6,
+        "Seasonal": 3
       },
       "status": "active"
     },
@@ -75,18 +60,18 @@
       "name": "Our Favourite Places",
       "slug": "our-favourite-places",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/our-favourite-places.xml",
-      "item_count": 85,
+      "item_count": 87,
       "category_counts": {
-        "Gigs": 39,
-        "Theatre & Arts": 59,
-        "Food & Drink": 15,
+        "Gigs": 41,
+        "Theatre & Arts": 61,
+        "Food & Drink": 16,
         "Seasonal": 8,
         "Sport": 1,
-        "Family Days Out": 9,
-        "Experiences": 27,
-        "Comedy": 12,
-        "Clubs": 3,
-        "Festivals": 22
+        "Family Days Out": 10,
+        "Experiences": 28,
+        "Comedy": 13,
+        "Clubs": 4,
+        "Festivals": 24
       },
       "status": "active"
     },
@@ -169,7 +154,7 @@
         "Experiences": 21,
         "Food & Drink": 3,
         "Theatre & Arts": 6,
-        "Seasonal": 3
+        "Seasonal": 4
       },
       "status": "active"
     },
@@ -180,18 +165,6 @@
       "item_count": 1,
       "category_counts": {
         "Seasonal": 1
-      },
-      "status": "active"
-    },
-    {
-      "name": "What's On in Yorkshire",
-      "slug": "what-s-on-in-yorkshire",
-      "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/what-s-on-in-yorkshire.xml",
-      "item_count": 8,
-      "category_counts": {
-        "Experiences": 7,
-        "Festivals": 1,
-        "Food & Drink": 1
       },
       "status": "active"
     },
@@ -313,7 +286,7 @@
       "domain": "",
       "status": "active",
       "notes": "dedicated family source adapter",
-      "item_count": 5,
+      "item_count": 6,
       "slug": "eureka-science-discovery",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/eureka-science-discovery.xml"
     },
@@ -329,11 +302,11 @@
     {
       "name": "Experience Wakefield",
       "domain": "experiencewakefield.co.uk",
-      "status": "active",
+      "status": "empty",
       "notes": "Handled by source-specific listing adapter",
-      "item_count": 24,
+      "item_count": 0,
       "slug": "experience-wakefield",
-      "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/experience-wakefield.xml"
+      "feed_url": ""
     },
     {
       "name": "Facebook Events",
@@ -502,7 +475,7 @@
       "domain": "ourfaveplaces.co.uk",
       "status": "active",
       "notes": "Handled by dedicated expansion source adapter",
-      "item_count": 85,
+      "item_count": 87,
       "slug": "our-favourite-places",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/our-favourite-places.xml"
     },
@@ -680,11 +653,11 @@
     {
       "name": "What's On in Yorkshire",
       "domain": "whatsoninyorkshire.co.uk",
-      "status": "active",
+      "status": "empty",
       "notes": "Handled by dedicated expansion source adapter",
-      "item_count": 8,
+      "item_count": 0,
       "slug": "what-s-on-in-yorkshire",
-      "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/what-s-on-in-yorkshire.xml"
+      "feed_url": ""
     },
     {
       "name": "WhereCanWeGo",
@@ -782,13 +755,13 @@
       "name": "Clubs",
       "slug": "clubs",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/clubs.xml",
-      "item_count": 4
+      "item_count": 5
     },
     {
       "name": "Gigs",
       "slug": "gigs",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/gigs.xml",
-      "item_count": 63
+      "item_count": 65
     },
     {
       "name": "Festivals",
@@ -800,25 +773,25 @@
       "name": "Comedy",
       "slug": "comedy",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/comedy.xml",
-      "item_count": 13
+      "item_count": 14
     },
     {
       "name": "Theatre & Arts",
       "slug": "theatre-arts",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/theatre-arts.xml",
-      "item_count": 167
+      "item_count": 163
     },
     {
       "name": "Experiences",
       "slug": "experiences",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/experiences.xml",
-      "item_count": 137
+      "item_count": 107
     },
     {
       "name": "Food & Drink",
       "slug": "food-drink",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/food-drink.xml",
-      "item_count": 58
+      "item_count": 56
     },
     {
       "name": "Sport",
@@ -836,7 +809,7 @@
       "name": "Seasonal",
       "slug": "seasonal",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/seasonal.xml",
-      "item_count": 74
+      "item_count": 73
     }
   ]
 }
