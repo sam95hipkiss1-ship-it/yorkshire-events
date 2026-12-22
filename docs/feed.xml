@@ -5,7 +5,7 @@
 <link>https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml</link>
 <description>Live Yorkshire events aggregated from approved sources.</description>
 <language>en-gb</language>
-<lastBuildDate>Tue, 22 Dec 2026 03:44:40 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 06:36:12 +0000</lastBuildDate>
 <generator>I’m From Yorkshire Events Aggregator</generator>
 <atom:link href="https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml" rel="self" type="application/rss+xml" />
 <item>
@@ -28,8 +28,6 @@
 <ify:start>2025-01-10</ify:start>
 <ify:end>2027-01-03</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/leeds-ghost-tour/">Visit Leeds</source>
@@ -250,8 +248,6 @@
 <ify:start>2026-04-22</ify:start>
 <ify:end>2027-04-22</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/leeds-self-guided-city-walk-interactive-exploration-game/">Visit Leeds</source>
@@ -281,6 +277,24 @@
 <category>Sport</category>
 <dc:creator>Visit Doncaster</dc:creator>
 <source url="https://www.visitdoncaster.com/whats-on/sports-and-outdoors/club-and-activity-guide-for-adults">Visit Doncaster</source>
+</item>
+<item>
+<title>Free Events</title>
+<link>https://www.visitdoncaster.com/whats-on/free-events/</link>
+<guid>https://www.visitdoncaster.com/whats-on/free-events/</guid>
+<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
+<pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-05-07T00:00:00</ify:start>
+<ify:end>2026-12-31T00:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
+<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Food &amp; Drink</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Visit Doncaster</dc:creator>
+<source url="https://www.visitdoncaster.com/whats-on/free-events/">Visit Doncaster</source>
 </item>
 <item>
 <title>Music &amp; Nightlife</title>
@@ -319,24 +333,6 @@
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
 <source url="https://www.visitdoncaster.com/whats-on/heritage/">Visit Doncaster</source>
-</item>
-<item>
-<title>Free Events</title>
-<link>https://www.visitdoncaster.com/whats-on/free-events/</link>
-<guid>https://www.visitdoncaster.com/whats-on/free-events/</guid>
-<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
-<pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-05-07T00:00:00</ify:start>
-<ify:end>2026-12-31T00:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
-<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Food &amp; Drink</category>
-<category>Sport</category>
-<category>Family Days Out</category>
-<dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/free-events/">Visit Doncaster</source>
 </item>
 <item>
 <title>Setting The Stage: 70 Years Of The Eurovision Song Contest</title>
@@ -391,6 +387,8 @@
 <ify:start>2026-06-25</ify:start>
 <ify:end>2026-12-31</ify:end>
 <ify:allDay>true</ify:allDay>
+<location>Leeds LS7 2QU</location>
+<ify:location>Leeds LS7 2QU</ify:location>
 <category>Food &amp; Drink</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/open-mic-night-at-the-northern-market/">Visit Leeds</source>
@@ -403,8 +401,6 @@
 <ify:start>2026-06-25</ify:start>
 <ify:end>2027-08-28</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Theatre &amp; Arts</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/dinner-party-with-matthew-smith-jacob-epstein-olivia-bax-2026-06-26/">Visit Leeds</source>
@@ -468,8 +464,6 @@
 <ify:start>2026-08-15</ify:start>
 <ify:end>2027-08-07</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/northern-monk-brewery-tours-at-refectory-leeds/">Visit Leeds</source>
@@ -948,18 +942,6 @@
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/dr-seusss-how-the-grinch-stole-christmas-the-musical-2026-11-19/">Visit Leeds</source>
 </item>
 <item>
-<title>Housemates</title>
-<link>https://www.visitleeds.co.uk/whats-on/all-events/housemates-2026-11-20/</link>
-<guid>https://www.visitleeds.co.uk/whats-on/all-events/housemates-2026-11-20/</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-11-20</ify:start>
-<ify:end>2027-05-22</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Experiences</category>
-<dc:creator>Visit Leeds</dc:creator>
-<source url="https://www.visitleeds.co.uk/whats-on/all-events/housemates-2026-11-20/">Visit Leeds</source>
-</item>
-<item>
 <title>Jack and the Beanstalk</title>
 <link>https://www.visitleeds.co.uk/whats-on/all-events/jack-and-the-beanstalk/</link>
 <guid>https://www.visitleeds.co.uk/whats-on/all-events/jack-and-the-beanstalk/</guid>
@@ -970,6 +952,18 @@
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/jack-and-the-beanstalk/">Visit Leeds</source>
+</item>
+<item>
+<title>Housemates</title>
+<link>https://www.visitleeds.co.uk/whats-on/all-events/housemates-2026-11-20/</link>
+<guid>https://www.visitleeds.co.uk/whats-on/all-events/housemates-2026-11-20/</guid>
+<pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-11-20</ify:start>
+<ify:end>2027-05-22</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Experiences</category>
+<dc:creator>Visit Leeds</dc:creator>
+<source url="https://www.visitleeds.co.uk/whats-on/all-events/housemates-2026-11-20/">Visit Leeds</source>
 </item>
 <item>
 <title>Seasonal Events</title>
@@ -1160,28 +1154,28 @@
 <source url="https://yorkmuseumstrust.org.uk/whats-on/events/object-encounter-ice-skates/">York Museums Trust</source>
 </item>
 <item>
-<title>Elf Trail</title>
-<link>https://www.visitleeds.co.uk/whats-on/all-events/elf-trail-2026-12-01/</link>
-<guid>https://www.visitleeds.co.uk/whats-on/all-events/elf-trail-2026-12-01/</guid>
+<title>Christmas on the Farm</title>
+<link>https://www.visitleeds.co.uk/whats-on/all-events/christmas-on-the-farm/</link>
+<guid>https://www.visitleeds.co.uk/whats-on/all-events/christmas-on-the-farm/</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <ify:start>2026-12-01</ify:start>
-<ify:end>2026-12-31</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Experiences</category>
-<dc:creator>Visit Leeds</dc:creator>
-<source url="https://www.visitleeds.co.uk/whats-on/all-events/elf-trail-2026-12-01/">Visit Leeds</source>
-</item>
-<item>
-<title>A very pom pom Christmas</title>
-<link>https://www.visitleeds.co.uk/whats-on/all-events/a-very-pom-pom-christmas-2026-12-01/</link>
-<guid>https://www.visitleeds.co.uk/whats-on/all-events/a-very-pom-pom-christmas-2026-12-01/</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-01</ify:start>
-<ify:end>2027-01-03</ify:end>
+<ify:end>2026-12-24</ify:end>
 <ify:allDay>true</ify:allDay>
 <category>Seasonal</category>
 <dc:creator>Visit Leeds</dc:creator>
-<source url="https://www.visitleeds.co.uk/whats-on/all-events/a-very-pom-pom-christmas-2026-12-01/">Visit Leeds</source>
+<source url="https://www.visitleeds.co.uk/whats-on/all-events/christmas-on-the-farm/">Visit Leeds</source>
+</item>
+<item>
+<title>People of Leeds</title>
+<link>https://www.visitleeds.co.uk/whats-on/all-events/people-of-leeds-2026-12-01/</link>
+<guid>https://www.visitleeds.co.uk/whats-on/all-events/people-of-leeds-2026-12-01/</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-01</ify:start>
+<ify:end>2027-04-18</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Experiences</category>
+<dc:creator>Visit Leeds</dc:creator>
+<source url="https://www.visitleeds.co.uk/whats-on/all-events/people-of-leeds-2026-12-01/">Visit Leeds</source>
 </item>
 <item>
 <title>Festive Afternoon Tea</title>
@@ -1876,6 +1870,20 @@
 <source url="https://experiencewakefield.co.uk/event/andy-welland-imagined-territories/">Experience Wakefield</source>
 </item>
 <item>
+<title>Plastic Fantastic?</title>
+<link>https://experiencewakefield.co.uk/event/plastic-fantastic/</link>
+<guid>https://experiencewakefield.co.uk/event/plastic-fantastic/</guid>
+<pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+<ify:start>2026-12-22T09:00:00</ify:start>
+<ify:end>2027-06-27T16:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Sun 27 Jun 2027 09:00 - 16:00 Wakefield Museum</location>
+<ify:location>Now - Sun 27 Jun 2027 09:00 - 16:00 Wakefield Museum</ify:location>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/plastic-fantastic/">Experience Wakefield</source>
+</item>
+<item>
 <title>Pooch Passport Challenge</title>
 <link>https://www.nationaltrust.org.uk/visit/yorkshire/nostell/events/5c82e4ee-e744-4a72-8c60-43104c223f9c</link>
 <guid>https://www.nationaltrust.org.uk/visit/yorkshire/nostell/events/5c82e4ee-e744-4a72-8c60-43104c223f9c</guid>
@@ -1956,21 +1964,6 @@
 <source url="https://experiencewakefield.co.uk/event/santas-magic-workshop/">Experience Wakefield</source>
 </item>
 <item>
-<title>Modern Art and Modern Life: Highlights from Wakefield’s 20th Century Collection</title>
-<link>https://experiencewakefield.co.uk/event/modern-art-and-modern-life-highlights-from-wakefields-20th-century-collection/</link>
-<guid>https://experiencewakefield.co.uk/event/modern-art-and-modern-life-highlights-from-wakefields-20th-century-collection/</guid>
-<pubDate>Tue, 22 Dec 2026 10:00:00 +0000</pubDate>
-<ify:start>2026-12-22T10:00:00</ify:start>
-<ify:end>2027-03-31T17:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Now - Wed 31 Mar 2027 10:00 - 17:00 The Hepworth Wakefield</location>
-<ify:location>Now - Wed 31 Mar 2027 10:00 - 17:00 The Hepworth Wakefield</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Experiences</category>
-<dc:creator>Experience Wakefield</dc:creator>
-<source url="https://experiencewakefield.co.uk/event/modern-art-and-modern-life-highlights-from-wakefields-20th-century-collection/">Experience Wakefield</source>
-</item>
-<item>
 <title>Rhythm, Dance and Everything: The Body and Performance from Hepworth to Now</title>
 <link>https://experiencewakefield.co.uk/event/rhythm-dance-and-everything/</link>
 <guid>https://experiencewakefield.co.uk/event/rhythm-dance-and-everything/</guid>
@@ -1984,20 +1977,6 @@
 <category>Experiences</category>
 <dc:creator>Experience Wakefield</dc:creator>
 <source url="https://experiencewakefield.co.uk/event/rhythm-dance-and-everything/">Experience Wakefield</source>
-</item>
-<item>
-<title>Villagers: Sculpting the Community</title>
-<link>https://experiencewakefield.co.uk/event/villagers-sculpting-the-community/</link>
-<guid>https://experiencewakefield.co.uk/event/villagers-sculpting-the-community/</guid>
-<pubDate>Tue, 22 Dec 2026 10:00:00 +0000</pubDate>
-<ify:start>2026-12-22T10:00:00</ify:start>
-<ify:end>2027-01-24T16:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Now - Sun 24 Jan 2027 10:00 - 16:00 National Coal Mining Museum</location>
-<ify:location>Now - Sun 24 Jan 2027 10:00 - 16:00 National Coal Mining Museum</ify:location>
-<category>Experiences</category>
-<dc:creator>Experience Wakefield</dc:creator>
-<source url="https://experiencewakefield.co.uk/event/villagers-sculpting-the-community/">Experience Wakefield</source>
 </item>
 <item>
 <title>Christmas at Caphouse</title>
@@ -3008,6 +2987,22 @@
 <category>Sport</category>
 <dc:creator>Visit Doncaster</dc:creator>
 <source url="https://www.visitdoncaster.com/whats-on/sports-and-outdoors/american-wrestling">Visit Doncaster</source>
+</item>
+<item>
+<title>Have a Dabble Masterclass: Willow Weaving</title>
+<link>https://experiencewakefield.co.uk/event/have-a-dabble-masterclass-willow-weaving/</link>
+<guid>https://experiencewakefield.co.uk/event/have-a-dabble-masterclass-willow-weaving/</guid>
+<description>Activity Craft Heritage Workshop</description>
+<pubDate>Sat, 16 Jan 2027 10:00:00 +0000</pubDate>
+<ify:start>2027-01-16T10:00:00</ify:start>
+<ify:end>2027-01-16T15:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Sat 16 Jan - Sat 16 Jan 2027 10:00 - 15:00 Pontefract Castle</location>
+<ify:location>Sat 16 Jan - Sat 16 Jan 2027 10:00 - 15:00 Pontefract Castle</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/have-a-dabble-masterclass-willow-weaving/">Experience Wakefield</source>
 </item>
 <item>
 <title>Live Music: Eli Oldcorn</title>
