@@ -5,7 +5,7 @@
 <link>https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/family-days-out.xml</link>
 <description>Upcoming Yorkshire events in the Family Days Out category.</description>
 <language>en-gb</language>
-<lastBuildDate>Tue, 22 Dec 2026 13:49:29 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 03:09:51 +0000</lastBuildDate>
 <generator>I’m From Yorkshire Events Aggregator</generator>
 <atom:link href="https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/family-days-out.xml" rel="self" type="application/rss+xml" />
 <item>
@@ -57,24 +57,6 @@
 <source url="https://www.visitdoncaster.com/whats-on/sports-and-outdoors/">Visit Doncaster</source>
 </item>
 <item>
-<title>Free Events</title>
-<link>https://www.visitdoncaster.com/whats-on/free-events/</link>
-<guid>https://www.visitdoncaster.com/whats-on/free-events/</guid>
-<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
-<pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-05-07T00:00:00</ify:start>
-<ify:end>2026-12-31T00:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
-<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Food &amp; Drink</category>
-<category>Sport</category>
-<category>Family Days Out</category>
-<dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/free-events/">Visit Doncaster</source>
-</item>
-<item>
 <title>Heritage</title>
 <link>https://www.visitdoncaster.com/whats-on/heritage/</link>
 <guid>https://www.visitdoncaster.com/whats-on/heritage/</guid>
@@ -111,6 +93,24 @@
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
 <source url="https://www.visitdoncaster.com/whats-on/music-and-nightlife/">Visit Doncaster</source>
+</item>
+<item>
+<title>Free Events</title>
+<link>https://www.visitdoncaster.com/whats-on/free-events/</link>
+<guid>https://www.visitdoncaster.com/whats-on/free-events/</guid>
+<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
+<pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-05-07T00:00:00</ify:start>
+<ify:end>2026-12-31T00:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
+<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Food &amp; Drink</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Visit Doncaster</dc:creator>
+<source url="https://www.visitdoncaster.com/whats-on/free-events/">Visit Doncaster</source>
 </item>
 <item>
 <title>5 Sep 2026 - 23 Jan 2027 Doncaster Knights 2026/27 Fixtures Find out more</title>
@@ -273,9 +273,9 @@
 <link>https://discover.eureka.org.uk/event/christmas-at-eureka/</link>
 <guid>https://discover.eureka.org.uk/event/christmas-at-eureka/</guid>
 <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-11-28T00:00:00</ify:start>
-<ify:end>2026-12-23T00:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
+<ify:start>2026-11-28</ify:start>
+<ify:end>2026-12-23</ify:end>
+<ify:allDay>true</ify:allDay>
 <location>Eureka! Science + Discovery</location>
 <ify:location>Eureka! Science + Discovery</ify:location>
 <category>Family Days Out</category>
@@ -354,19 +354,6 @@
 <source url="https://www.visitdoncaster.com/whats-on/family-friendly/breakfast-with-santa">Visit Doncaster</source>
 </item>
 <item>
-<title>5 Dec 2026 - 23 Dec 2026 Santa's Grotto at Lakeside Village Find out more</title>
-<link>https://www.visitdoncaster.com/whats-on/family-friendly/santa-s-grotto-at-lakeside-village</link>
-<guid>https://www.visitdoncaster.com/whats-on/family-friendly/santa-s-grotto-at-lakeside-village</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-05T00:00:00</ify:start>
-<ify:end>2026-12-23T00:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/family-friendly/santa-s-grotto-at-lakeside-village">Visit Doncaster</source>
-</item>
-<item>
 <title>5 Dec 2026 - 31 Dec 2026 Beauty And The Beast Find out more</title>
 <link>https://www.visitdoncaster.com/whats-on/family-friendly/beauty-and-the-beast1</link>
 <guid>https://www.visitdoncaster.com/whats-on/family-friendly/beauty-and-the-beast1</guid>
@@ -380,8 +367,8 @@
 </item>
 <item>
 <title>What's on in Doncaster</title>
-<link>https://www.visitdoncaster.com/whats-on/2026-12-22/2027-12-22/p2</link>
-<guid>https://www.visitdoncaster.com/whats-on/2026-12-22/2027-12-22/p2</guid>
+<link>https://www.visitdoncaster.com/whats-on/2026-12-23/2027-12-23/p2</link>
+<guid>https://www.visitdoncaster.com/whats-on/2026-12-23/2027-12-23/p2</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
 <ify:start>2026-12-05T00:00:00</ify:start>
@@ -394,7 +381,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/2026-12-22/2027-12-22/p2">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/2026-12-23/2027-12-23/p2">Visit Doncaster</source>
 </item>
 <item>
 <title>The Wizard of Oz</title>
@@ -446,41 +433,6 @@
 <source url="https://museumsandgalleries.leeds.gov.uk/whats-on/under-5s-events">Leeds Museums and Galleries</source>
 </item>
 <item>
-<title>Family Friendly</title>
-<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-22/2027-12-22/p2</link>
-<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-22/2027-12-22/p2</guid>
-<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-22</ify:start>
-<ify:end>2026-12-22</ify:end>
-<ify:allDay>true</ify:allDay>
-<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
-<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Food &amp; Drink</category>
-<category>Sport</category>
-<category>Family Days Out</category>
-<dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-22/2027-12-22/p2">Visit Doncaster</source>
-</item>
-<item>
-<title>Letters to Father Christmas: a winter nature trail</title>
-<link>https://www.nationaltrust.org.uk/visit/yorkshire/yorkshire-dales/events/83d93f72-ec29-4ebc-9b83-317052b0bd7d</link>
-<guid>https://www.nationaltrust.org.uk/visit/yorkshire/yorkshire-dales/events/83d93f72-ec29-4ebc-9b83-317052b0bd7d</guid>
-<description>Meet the animals of the Malham Tarn Estate and read their letters to find out more about local nature on this fun family walking trail.</description>
-<pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
-<ify:start>2026-12-22T09:00:00</ify:start>
-<ify:end>2027-01-03T16:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Yorkshire Dales, Settle, North Yorkshire</location>
-<ify:location>Yorkshire Dales, Settle, North Yorkshire</ify:location>
-<category>Experiences</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>National Trust Yorkshire</dc:creator>
-<source url="https://www.nationaltrust.org.uk/visit/yorkshire/yorkshire-dales/events/83d93f72-ec29-4ebc-9b83-317052b0bd7d">National Trust Yorkshire</source>
-</item>
-<item>
 <title>Tokyo Godfathers</title>
 <link>https://www.ourfaveplaces.co.uk/whats-on/tokyo-godfathers/</link>
 <guid>https://www.ourfaveplaces.co.uk/whats-on/tokyo-godfathers/</guid>
@@ -497,6 +449,61 @@
 <category>Seasonal</category>
 <dc:creator>Our Favourite Places</dc:creator>
 <source url="https://www.ourfaveplaces.co.uk/whats-on/tokyo-godfathers/">Our Favourite Places</source>
+</item>
+<item>
+<title>Letters to Father Christmas: a winter nature trail</title>
+<link>https://www.nationaltrust.org.uk/visit/yorkshire/yorkshire-dales/events/83d93f72-ec29-4ebc-9b83-317052b0bd7d</link>
+<guid>https://www.nationaltrust.org.uk/visit/yorkshire/yorkshire-dales/events/83d93f72-ec29-4ebc-9b83-317052b0bd7d</guid>
+<description>Meet the animals of the Malham Tarn Estate and read their letters to find out more about local nature on this fun family walking trail.</description>
+<pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+<ify:start>2026-12-23T09:00:00</ify:start>
+<ify:end>2027-01-03T16:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Yorkshire Dales, Settle, North Yorkshire</location>
+<ify:location>Yorkshire Dales, Settle, North Yorkshire</ify:location>
+<category>Experiences</category>
+<category>Family Days Out</category>
+<category>Seasonal</category>
+<dc:creator>National Trust Yorkshire</dc:creator>
+<source url="https://www.nationaltrust.org.uk/visit/yorkshire/yorkshire-dales/events/83d93f72-ec29-4ebc-9b83-317052b0bd7d">National Trust Yorkshire</source>
+</item>
+<item>
+<title>Santa’s Magic Workshop</title>
+<link>https://experiencewakefield.co.uk/event/santas-magic-workshop/</link>
+<guid>https://experiencewakefield.co.uk/event/santas-magic-workshop/</guid>
+<description>Activity Christmas Craft Families Performance Workshop</description>
+<pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
+<ify:start>2026-12-23T10:00:00</ify:start>
+<ify:end>2026-12-24T16:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Thu 24 Dec 2026 10:00 - 16:00 National Coal Mining Museum</location>
+<ify:location>Now - Thu 24 Dec 2026 10:00 - 16:00 National Coal Mining Museum</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<category>Family Days Out</category>
+<category>Seasonal</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/santas-magic-workshop/">Experience Wakefield</source>
+</item>
+<item>
+<title>Christmas at Caphouse</title>
+<link>https://experiencewakefield.co.uk/event/christmas-at-caphouse/</link>
+<guid>https://experiencewakefield.co.uk/event/christmas-at-caphouse/</guid>
+<description>Activity Christmas Families Festival Food and Drink Heritage Performance Theatre Workshop</description>
+<pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
+<ify:start>2026-12-23T10:00:00</ify:start>
+<ify:end>2026-12-24T17:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Thu 24 Dec 2026 10:00 - 17:00 National Coal Mining Museum</location>
+<ify:location>Now - Thu 24 Dec 2026 10:00 - 17:00 National Coal Mining Museum</ify:location>
+<category>Festivals</category>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<category>Food &amp; Drink</category>
+<category>Family Days Out</category>
+<category>Seasonal</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/christmas-at-caphouse/">Experience Wakefield</source>
 </item>
 <item>
 <title>Goldilocks Pantomime</title>
@@ -549,6 +556,24 @@
 <category>Seasonal</category>
 <dc:creator>Yorkshire Wildlife Park</dc:creator>
 <source url="https://www.yorkshirewildlifepark.com/whats-on/special-events/breakfast-with-santa-live-show/">Yorkshire Wildlife Park</source>
+</item>
+<item>
+<title>Family Friendly</title>
+<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-23/2027-12-23/p2</link>
+<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-23/2027-12-23/p2</guid>
+<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-24</ify:start>
+<ify:end>2026-12-24</ify:end>
+<ify:allDay>true</ify:allDay>
+<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
+<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Food &amp; Drink</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Visit Doncaster</dc:creator>
+<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-23/2027-12-23/p2">Visit Doncaster</source>
 </item>
 <item>
 <title>Special Events</title>
@@ -607,9 +632,9 @@
 <link>https://discover.eureka.org.uk/event/twixmas-at-eureka/</link>
 <guid>https://discover.eureka.org.uk/event/twixmas-at-eureka/</guid>
 <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-27</ify:start>
-<ify:end>2026-12-31</ify:end>
-<ify:allDay>true</ify:allDay>
+<ify:start>2026-12-27T00:00:00</ify:start>
+<ify:end>2026-12-31T00:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
 <location>Eureka! Science + Discovery</location>
 <ify:location>Eureka! Science + Discovery</ify:location>
 <category>Family Days Out</category>
@@ -663,8 +688,8 @@
 </item>
 <item>
 <title>What's on in Doncaster</title>
-<link>https://www.visitdoncaster.com/whats-on/2026-12-22/2027-12-22/p3</link>
-<guid>https://www.visitdoncaster.com/whats-on/2026-12-22/2027-12-22/p3</guid>
+<link>https://www.visitdoncaster.com/whats-on/2026-12-23/2027-12-23/p3</link>
+<guid>https://www.visitdoncaster.com/whats-on/2026-12-23/2027-12-23/p3</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Fri, 08 Jan 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-01-08T00:00:00</ify:start>
@@ -677,7 +702,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/2026-12-22/2027-12-22/p3">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/2026-12-23/2027-12-23/p3">Visit Doncaster</source>
 </item>
 <item>
 <title>January Weekends: All about Robots! 🤖</title>
@@ -776,8 +801,8 @@
 </item>
 <item>
 <title>Family Friendly</title>
-<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-22/2027-12-22/p3</link>
-<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-22/2027-12-22/p3</guid>
+<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-23/2027-12-23/p3</link>
+<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-23/2027-12-23/p3</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Sat, 13 Feb 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-02-13T00:00:00</ify:start>
@@ -790,7 +815,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-22/2027-12-22/p3">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-23/2027-12-23/p3">Visit Doncaster</source>
 </item>
 <item>
 <title>Ghosts</title>
@@ -846,8 +871,8 @@
 </item>
 <item>
 <title>Sports &amp; Outdoors</title>
-<link>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-22/2027-12-22/p2</link>
-<guid>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-22/2027-12-22/p2</guid>
+<link>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-23/2027-12-23/p2</link>
+<guid>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-23/2027-12-23/p2</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Wed, 24 Feb 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-02-24</ify:start>
@@ -860,7 +885,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-22/2027-12-22/p2">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-23/2027-12-23/p2">Visit Doncaster</source>
 </item>
 <item>
 <title>WildLife Foundation Creepy Carnival Charity Ball</title>
@@ -1003,42 +1028,6 @@
 <source url="https://www.ourfaveplaces.co.uk/whats-on/kelham-pride/">Our Favourite Places</source>
 </item>
 <item>
-<title>What's on in Doncaster</title>
-<link>https://www.visitdoncaster.com/whats-on/2026-12-22/2027-12-22/p13</link>
-<guid>https://www.visitdoncaster.com/whats-on/2026-12-22/2027-12-22/p13</guid>
-<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
-<pubDate>Sun, 11 Jul 2027 00:00:00 +0000</pubDate>
-<ify:start>2027-07-11T00:00:00</ify:start>
-<ify:end>2027-07-19T00:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
-<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Food &amp; Drink</category>
-<category>Sport</category>
-<category>Family Days Out</category>
-<dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/2026-12-22/2027-12-22/p13">Visit Doncaster</source>
-</item>
-<item>
-<title>Family Friendly</title>
-<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-22/2027-12-22/p6</link>
-<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-22/2027-12-22/p6</guid>
-<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
-<pubDate>Sun, 11 Jul 2027 00:00:00 +0000</pubDate>
-<ify:start>2027-07-11T00:00:00</ify:start>
-<ify:end>2027-07-19T00:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
-<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Food &amp; Drink</category>
-<category>Sport</category>
-<category>Family Days Out</category>
-<dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-22/2027-12-22/p6">Visit Doncaster</source>
-</item>
-<item>
 <title>Graves Park Food Festival</title>
 <link>https://www.ourfaveplaces.co.uk/whats-on/graves-park-food-festival/</link>
 <guid>https://www.ourfaveplaces.co.uk/whats-on/graves-park-food-festival/</guid>
@@ -1057,6 +1046,42 @@
 <category>Family Days Out</category>
 <dc:creator>Our Favourite Places</dc:creator>
 <source url="https://www.ourfaveplaces.co.uk/whats-on/graves-park-food-festival/">Our Favourite Places</source>
+</item>
+<item>
+<title>What's on in Doncaster</title>
+<link>https://www.visitdoncaster.com/whats-on/2026-12-23/2027-12-23/p13</link>
+<guid>https://www.visitdoncaster.com/whats-on/2026-12-23/2027-12-23/p13</guid>
+<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
+<pubDate>Fri, 30 Jul 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-07-30T00:00:00</ify:start>
+<ify:end>2027-07-31T00:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
+<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Food &amp; Drink</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Visit Doncaster</dc:creator>
+<source url="https://www.visitdoncaster.com/whats-on/2026-12-23/2027-12-23/p13">Visit Doncaster</source>
+</item>
+<item>
+<title>Family Friendly</title>
+<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-23/2027-12-23/p6</link>
+<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-23/2027-12-23/p6</guid>
+<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
+<pubDate>Sat, 31 Jul 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-07-31</ify:start>
+<ify:end>2027-07-31</ify:end>
+<ify:allDay>true</ify:allDay>
+<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
+<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Food &amp; Drink</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Visit Doncaster</dc:creator>
+<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-23/2027-12-23/p6">Visit Doncaster</source>
 </item>
 </channel>
 </rss>
