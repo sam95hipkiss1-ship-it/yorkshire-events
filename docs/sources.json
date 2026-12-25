@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "generated_at": "2026-12-25T05:49:10.692817+00:00",
+  "generated_at": "2026-12-25T13:30:05.324853+00:00",
   "master_feed": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml",
   "active_source_count": 17,
   "registered_source_count": 61,
-  "event_count": 435,
+  "event_count": 434,
   "active_feeds": [
     {
       "name": "English Heritage Yorkshire",
@@ -181,12 +181,12 @@
       "name": "Visit Leeds",
       "slug": "visit-leeds",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-leeds.xml",
-      "item_count": 30,
+      "item_count": 29,
       "category_counts": {
         "Experiences": 21,
         "Food & Drink": 2,
         "Theatre & Arts": 6,
-        "Seasonal": 2
+        "Seasonal": 1
       },
       "status": "active"
     },
@@ -653,7 +653,7 @@
       "domain": "visitleeds.co.uk",
       "status": "active",
       "notes": "Handled by source-specific listing adapter",
-      "item_count": 30,
+      "item_count": 29,
       "slug": "visit-leeds",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-leeds.xml"
     },
@@ -852,7 +852,7 @@
       "name": "Seasonal",
       "slug": "seasonal",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/seasonal.xml",
-      "item_count": 87
+      "item_count": 86
     }
   ]
 }
