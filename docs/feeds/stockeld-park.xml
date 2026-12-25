@@ -5,27 +5,9 @@
 <link>https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/stockeld-park.xml</link>
 <description>Upcoming Yorkshire events from Stockeld Park.</description>
 <language>en-gb</language>
-<lastBuildDate>Thu, 24 Dec 2026 13:39:18 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 02:56:32 +0000</lastBuildDate>
 <generator>I’m From Yorkshire Events Aggregator</generator>
 <atom:link href="https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/stockeld-park.xml" rel="self" type="application/rss+xml" />
-<item>
-<title>The Christmas Adventure</title>
-<link>https://stockeldpark.co.uk/activities/season/christmas/</link>
-<guid>https://stockeldpark.co.uk/activities/season/christmas/</guid>
-<description>Explore North Pole Street and hop in the Enchanted Elevator to meet Santa in our immersive Grotto, take a spin on our Ice Rink, explore the Enchanted Forest, playgrounds, maze, and illuminations, and more this Christmas at Stockeld!</description>
-<pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-11-21</ify:start>
-<ify:end>2026-12-24</ify:end>
-<ify:allDay>true</ify:allDay>
-<location>Stockeld Park, Wetherby</location>
-<ify:location>Stockeld Park, Wetherby</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Experiences</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Stockeld Park</dc:creator>
-<source url="https://stockeldpark.co.uk/activities/season/christmas/">Stockeld Park</source>
-</item>
 <item>
 <title>The Enchanted Illuminations</title>
 <link>https://stockeldpark.co.uk/activities/season/winter-illuminations/</link>
@@ -93,6 +75,25 @@
 <category>Family Days Out</category>
 <dc:creator>Stockeld Park</dc:creator>
 <source url="https://stockeldpark.co.uk/activities/season/spring/">Stockeld Park</source>
+</item>
+<item>
+<title>Summer at Stockeld</title>
+<link>https://stockeldpark.co.uk/activities/season/the-summer-adventure/</link>
+<guid>https://stockeldpark.co.uk/activities/season/the-summer-adventure/</guid>
+<description>Join us for fun in the sun with epic festival entertainment all day everyday. See magicians, tribute acts, play games, and dance at the silent disco before heading off enjoy our epic activities - giant inflatables, boats, go-karts, 6 adventure playgrounds, the Enchanted Forest, Magical Maze and more - phew!</description>
+<pubDate>Thu, 22 Jul 2027 09:30:00 +0000</pubDate>
+<ify:start>2027-07-22T09:30:00</ify:start>
+<ify:end>2027-09-06T18:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Stockeld Park, Wetherby</location>
+<ify:location>Stockeld Park, Wetherby</ify:location>
+<category>Gigs</category>
+<category>Festivals</category>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<category>Family Days Out</category>
+<dc:creator>Stockeld Park</dc:creator>
+<source url="https://stockeldpark.co.uk/activities/season/the-summer-adventure/">Stockeld Park</source>
 </item>
 </channel>
 </rss>

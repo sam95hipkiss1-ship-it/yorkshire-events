@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ify="https://imfromyorkshire.uk.com/ns/events/1.0">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ify="https://imfromyorkshire.uk.com/ns/events/1.0" version="2.0">
 <channel>
 <title>Yorkshire Seasonal Events</title>
 <link>https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/seasonal.xml</link>
 <description>Upcoming Yorkshire events in the Seasonal category.</description>
 <language>en-gb</language>
-<lastBuildDate>Thu, 24 Dec 2026 13:39:18 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 02:56:32 +0000</lastBuildDate>
 <generator>I’m From Yorkshire Events Aggregator</generator>
 <atom:link href="https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/seasonal.xml" rel="self" type="application/rss+xml" />
 <item>
@@ -72,30 +72,10 @@
 <ify:start>2026-11-19</ify:start>
 <ify:end>2027-01-16</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Theatre &amp; Arts</category>
 <category>Seasonal</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/dr-seusss-how-the-grinch-stole-christmas-the-musical-2026-11-19/">Visit Leeds</source>
-</item>
-<item>
-<title>The Christmas Adventure</title>
-<link>https://stockeldpark.co.uk/activities/season/christmas/</link>
-<guid>https://stockeldpark.co.uk/activities/season/christmas/</guid>
-<description>Explore North Pole Street and hop in the Enchanted Elevator to meet Santa in our immersive Grotto, take a spin on our Ice Rink, explore the Enchanted Forest, playgrounds, maze, and illuminations, and more this Christmas at Stockeld!</description>
-<pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-11-21</ify:start>
-<ify:end>2026-12-24</ify:end>
-<ify:allDay>true</ify:allDay>
-<location>Stockeld Park, Wetherby</location>
-<ify:location>Stockeld Park, Wetherby</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Experiences</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Stockeld Park</dc:creator>
-<source url="https://stockeldpark.co.uk/activities/season/christmas/">Stockeld Park</source>
 </item>
 <item>
 <title>The Enchanted Illuminations</title>
@@ -130,34 +110,6 @@
 <source url="https://museumsandgalleries.leeds.gov.uk/whats-on/the-christmas-experience-sm82">Leeds Museums and Galleries</source>
 </item>
 <item>
-<title>Festive Film Fun At The Light</title>
-<link>https://www.visitbradford.com/whats-on/festive-film-fun-at-the-light-p2722591</link>
-<guid>https://www.visitbradford.com/whats-on/festive-film-fun-at-the-light-p2722591</guid>
-<description>Enjoy a month of festive favourites at The Light cinema.</description>
-<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-11-27</ify:start>
-<ify:end>2026-12-24</ify:end>
-<ify:allDay>true</ify:allDay>
-<location>The Light Cinema, Hall Ings, Bradford, West Yorkshire, BD1 1JR</location>
-<ify:location>The Light Cinema, Hall Ings, Bradford, West Yorkshire, BD1 1JR</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Seasonal</category>
-<dc:creator>Visit Bradford</dc:creator>
-<source url="https://www.visitbradford.com/whats-on/festive-film-fun-at-the-light-p2722591">Visit Bradford</source>
-</item>
-<item>
-<title>A very pom pom Christmas</title>
-<link>https://www.visitleeds.co.uk/whats-on/all-events/a-very-pom-pom-christmas-2026-12-01/</link>
-<guid>https://www.visitleeds.co.uk/whats-on/all-events/a-very-pom-pom-christmas-2026-12-01/</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-01</ify:start>
-<ify:end>2027-01-03</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Seasonal</category>
-<dc:creator>Visit Leeds</dc:creator>
-<source url="https://www.visitleeds.co.uk/whats-on/all-events/a-very-pom-pom-christmas-2026-12-01/">Visit Leeds</source>
-</item>
-<item>
 <title>A Very Pom Pom Christmas</title>
 <link>https://museumsandgalleries.leeds.gov.uk/whats-on/a-very-pom-pom-christmas-q3yt</link>
 <guid>https://museumsandgalleries.leeds.gov.uk/whats-on/a-very-pom-pom-christmas-q3yt</guid>
@@ -165,8 +117,8 @@
 <ify:start>2026-12-01</ify:start>
 <ify:end>2027-01-03</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds Industrial Museum</location>
-<ify:location>Leeds Industrial Museum</ify:location>
+<location>Leeds Industrial Museum, Leeds Museums and Galleries | Days out and exhibitions</location>
+<ify:location>Leeds Industrial Museum, Leeds Museums and Galleries | Days out and exhibitions</ify:location>
 <category>Theatre &amp; Arts</category>
 <category>Seasonal</category>
 <dc:creator>Leeds Museums and Galleries</dc:creator>
@@ -201,23 +153,6 @@
 <category>Seasonal</category>
 <dc:creator>Visit Barnsley</dc:creator>
 <source url="https://visitbarnsley.co.uk/whats-on/alice-in-wentworth-wonderland">Visit Barnsley</source>
-</item>
-<item>
-<title>Christmas Movie Magic</title>
-<link>https://www.visitbradford.com/whats-on/christmas-movie-magic-p2248901</link>
-<guid>https://www.visitbradford.com/whats-on/christmas-movie-magic-p2248901</guid>
-<description>Enjoy a month of festive favourites on Bradford's IMAX screen and at Pictureville Cinema, with Christmas classics, family films, festive activities throughout December.</description>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-04</ify:start>
-<ify:end>2026-12-24</ify:end>
-<ify:allDay>true</ify:allDay>
-<location>Pictureville Cinema, Bradford, West Yorkshire, BD1 1NQ</location>
-<ify:location>Pictureville Cinema, Bradford, West Yorkshire, BD1 1NQ</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Visit Bradford</dc:creator>
-<source url="https://www.visitbradford.com/whats-on/christmas-movie-magic-p2248901">Visit Bradford</source>
 </item>
 <item>
 <title>4 Dec 2026 - 22 Feb 2027 Barbara &amp; Robert’s Winter Hunt at Cusworth Hall Find out more</title>
@@ -305,117 +240,12 @@
 <source url="https://www.visitbradford.com/whats-on/festive-family-activities-at-national-science-and-media-museum-p2714801">Visit Bradford</source>
 </item>
 <item>
-<title>Breakfast with Santa (Great Victoria Hotel)</title>
-<link>https://www.visitbradford.com/whats-on/breakfast-with-santa-great-victoria-hotel-p2458611</link>
-<guid>https://www.visitbradford.com/whats-on/breakfast-with-santa-great-victoria-hotel-p2458611</guid>
-<description>christmas@victoriabradford.co.uk</description>
-<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-24</ify:start>
-<ify:end>2026-12-24</ify:end>
-<ify:allDay>true</ify:allDay>
-<location>Great Victoria Hotel, Bridge Street, Bradford, West Yorkshire, BD1 1JX</location>
-<ify:location>Great Victoria Hotel, Bridge Street, Bradford, West Yorkshire, BD1 1JX</ify:location>
-<category>Seasonal</category>
-<dc:creator>Visit Bradford</dc:creator>
-<source url="https://www.visitbradford.com/whats-on/breakfast-with-santa-great-victoria-hotel-p2458611">Visit Bradford</source>
-</item>
-<item>
-<title>Annual Lunchtime Carol Recital</title>
-<link>https://www.visitbradford.com/whats-on/annual-lunchtime-carol-recital-p2680331</link>
-<guid>https://www.visitbradford.com/whats-on/annual-lunchtime-carol-recital-p2680331</guid>
-<description>Enjoy Bradford Cathedral's annual Lunchtime Carol Recital, featuring festive music, poetry and much-loved Christmas carols performed by the Cathedral Choir.</description>
-<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-24</ify:start>
-<ify:end>2026-12-24</ify:end>
-<ify:allDay>true</ify:allDay>
-<location>Bradford Cathedral, 1 Stott Hill, BRADFORD, West Yorkshire, BD1 4EH</location>
-<ify:location>Bradford Cathedral, 1 Stott Hill, BRADFORD, West Yorkshire, BD1 4EH</ify:location>
-<category>Gigs</category>
-<category>Theatre &amp; Arts</category>
-<category>Seasonal</category>
-<dc:creator>Visit Bradford</dc:creator>
-<source url="https://www.visitbradford.com/whats-on/annual-lunchtime-carol-recital-p2680331">Visit Bradford</source>
-</item>
-<item>
-<title>Polar Bear Santa's Grotto</title>
-<link>https://www.yorkshirewildlifepark.com/whats-on/special-events/polar-bear-santas-grotto/</link>
-<guid>https://www.yorkshirewildlifepark.com/whats-on/special-events/polar-bear-santas-grotto/</guid>
-<description>It's the most wonderful time of the year and Polar Bear Santa is on his way to The Yorkshire Hive! Joined by his jolly little helpers, Santa Paws will be meeting children from the good list in his Igloo Grotto, grabbing a snowy selfie and gifting each child a small present!</description>
-<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-24</ify:start>
-<ify:end>2026-12-24</ify:end>
-<ify:allDay>true</ify:allDay>
-<location>Yorkshire Wildlife Park, Doncaster</location>
-<ify:location>Yorkshire Wildlife Park, Doncaster</ify:location>
-<category>Experiences</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Yorkshire Wildlife Park</dc:creator>
-<source url="https://www.yorkshirewildlifepark.com/whats-on/special-events/polar-bear-santas-grotto/">Yorkshire Wildlife Park</source>
-</item>
-<item>
-<title>Christmas Eve</title>
-<link>https://www.thepiecehall.co.uk/event/christmas-eve/</link>
-<guid>https://www.thepiecehall.co.uk/event/christmas-eve/</guid>
-<description>Christmas Eve at The Piece Hall Visit us on Christmas Eve and enjoy a festive day at The Piece Hall. Explore three floors of independent shops, bars and cafés and enjoy a ride on the carousel, open throughout the day. The much-loved Halifax Minster Choir will be performing at midday, followed by the Queensbury Brass...</description>
-<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-24T00:00:00</ify:start>
-<ify:end>2026-12-24T23:59:59</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>The Piece Hall, The Piece Hall, Blackledge, Halifax HX1 1RE, Halifax, HX1 1RE</location>
-<ify:location>The Piece Hall, The Piece Hall, Blackledge, Halifax HX1 1RE, Halifax, HX1 1RE</ify:location>
-<category>Gigs</category>
-<category>Seasonal</category>
-<dc:creator>The Piece Hall</dc:creator>
-<source url="https://www.thepiecehall.co.uk/event/christmas-eve/">The Piece Hall</source>
-</item>
-<item>
-<title>24 Dec 2026 Breakfast with Santa at The Mayfair Find out more</title>
-<link>https://www.visitdoncaster.com/whats-on/family-friendly/breakfast-with-santa-mayfair/2026-12-24/2026-12-24</link>
-<guid>https://www.visitdoncaster.com/whats-on/family-friendly/breakfast-with-santa-mayfair/2026-12-24/2026-12-24</guid>
-<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-24</ify:start>
-<ify:end>2026-12-24</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/family-friendly/breakfast-with-santa-mayfair/2026-12-24/2026-12-24">Visit Doncaster</source>
-</item>
-<item>
-<title>24 Dec 2026 Breakfast with Santa at The Mayfair Find out more</title>
-<link>https://www.visitdoncaster.com/whats-on/arts-and-culture/breakfast-with-santa-mayfair/2026-12-24/2026-12-24</link>
-<guid>https://www.visitdoncaster.com/whats-on/arts-and-culture/breakfast-with-santa-mayfair/2026-12-24/2026-12-24</guid>
-<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-24</ify:start>
-<ify:end>2026-12-24</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Theatre &amp; Arts</category>
-<category>Seasonal</category>
-<dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/arts-and-culture/breakfast-with-santa-mayfair/2026-12-24/2026-12-24">Visit Doncaster</source>
-</item>
-<item>
-<title>24 Dec 2026 Candy Cane Christmas Eve Kids Disco Find out more</title>
-<link>https://www.visitdoncaster.com/whats-on/arts-and-culture/candy-cane-christmas-eve-kids-disco</link>
-<guid>https://www.visitdoncaster.com/whats-on/arts-and-culture/candy-cane-christmas-eve-kids-disco</guid>
-<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-24</ify:start>
-<ify:end>2026-12-24</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Theatre &amp; Arts</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/arts-and-culture/candy-cane-christmas-eve-kids-disco">Visit Doncaster</source>
-</item>
-<item>
 <title>Letters to Father Christmas: a winter nature trail</title>
 <link>https://www.nationaltrust.org.uk/visit/yorkshire/yorkshire-dales/events/83d93f72-ec29-4ebc-9b83-317052b0bd7d</link>
 <guid>https://www.nationaltrust.org.uk/visit/yorkshire/yorkshire-dales/events/83d93f72-ec29-4ebc-9b83-317052b0bd7d</guid>
 <description>Meet the animals of the Malham Tarn Estate and read their letters to find out more about local nature on this fun family walking trail.</description>
-<pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-<ify:start>2026-12-24T09:00:00</ify:start>
+<pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+<ify:start>2026-12-25T09:00:00</ify:start>
 <ify:end>2027-01-03T16:00:00</ify:end>
 <ify:allDay>false</ify:allDay>
 <location>Yorkshire Dales, Settle, North Yorkshire</location>
@@ -427,99 +257,11 @@
 <source url="https://www.nationaltrust.org.uk/visit/yorkshire/yorkshire-dales/events/83d93f72-ec29-4ebc-9b83-317052b0bd7d">National Trust Yorkshire</source>
 </item>
 <item>
-<title>Christmas trail</title>
-<link>https://www.nationaltrust.org.uk/visit/yorkshire/fountains-abbey-and-studley-royal-water-garden/events/9d252679-a529-4160-89e2-1d8264d58d81</link>
-<guid>https://www.nationaltrust.org.uk/visit/yorkshire/fountains-abbey-and-studley-royal-water-garden/events/9d252679-a529-4160-89e2-1d8264d58d81</guid>
-<description>Wrap up warm and set off on a festive adventure through the magnificent ruins and water gardens of Fountains Abbey.</description>
-<pubDate>Thu, 24 Dec 2026 09:30:00 +0000</pubDate>
-<ify:start>2026-12-24T09:30:00</ify:start>
-<ify:end>2027-01-03T15:30:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Fountains Abbey and Studley Royal Water Garden, Ripon, North Yorkshire</location>
-<ify:location>Fountains Abbey and Studley Royal Water Garden, Ripon, North Yorkshire</ify:location>
-<category>Experiences</category>
-<category>Seasonal</category>
-<dc:creator>National Trust Yorkshire</dc:creator>
-<source url="https://www.nationaltrust.org.uk/visit/yorkshire/fountains-abbey-and-studley-royal-water-garden/events/9d252679-a529-4160-89e2-1d8264d58d81">National Trust Yorkshire</source>
-</item>
-<item>
-<title>Santa’s Magic Workshop</title>
-<link>https://experiencewakefield.co.uk/event/santas-magic-workshop/</link>
-<guid>https://experiencewakefield.co.uk/event/santas-magic-workshop/</guid>
-<description>Activity Christmas Craft Families Performance Workshop</description>
-<pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
-<ify:start>2026-12-24T10:00:00</ify:start>
-<ify:end>2026-12-24T16:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Now - Thu 24 Dec 2026 10:00 - 16:00 National Coal Mining Museum</location>
-<ify:location>Now - Thu 24 Dec 2026 10:00 - 16:00 National Coal Mining Museum</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Experiences</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Experience Wakefield</dc:creator>
-<source url="https://experiencewakefield.co.uk/event/santas-magic-workshop/">Experience Wakefield</source>
-</item>
-<item>
-<title>Christmas at Caphouse</title>
-<link>https://experiencewakefield.co.uk/event/christmas-at-caphouse/</link>
-<guid>https://experiencewakefield.co.uk/event/christmas-at-caphouse/</guid>
-<description>Activity Christmas Families Festival Food and Drink Heritage Performance Theatre Workshop</description>
-<pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
-<ify:start>2026-12-24T10:00:00</ify:start>
-<ify:end>2026-12-24T17:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Now - Thu 24 Dec 2026 10:00 - 17:00 National Coal Mining Museum</location>
-<ify:location>Now - Thu 24 Dec 2026 10:00 - 17:00 National Coal Mining Museum</ify:location>
-<category>Festivals</category>
-<category>Theatre &amp; Arts</category>
-<category>Experiences</category>
-<category>Food &amp; Drink</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Experience Wakefield</dc:creator>
-<source url="https://experiencewakefield.co.uk/event/christmas-at-caphouse/">Experience Wakefield</source>
-</item>
-<item>
-<title>Winter Wonders Advent Trail</title>
-<link>https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/b137b4b8-a787-4a34-80c1-7e9bc48802cd</link>
-<guid>https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/b137b4b8-a787-4a34-80c1-7e9bc48802cd</guid>
-<description>What does the festive season mean to you? Follow an advent trail through Wentworth Castle Gardens and discover new artwork each week, created by local communities. Explore their reflections on nature, community spirit, and the changing seasons.</description>
-<pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
-<ify:start>2026-12-24T10:00:00</ify:start>
-<ify:end>2027-01-03T15:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Wentworth Castle Gardens, Barnsley, South Yorkshire</location>
-<ify:location>Wentworth Castle Gardens, Barnsley, South Yorkshire</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Experiences</category>
-<category>Food &amp; Drink</category>
-<category>Seasonal</category>
-<dc:creator>National Trust Yorkshire</dc:creator>
-<source url="https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/b137b4b8-a787-4a34-80c1-7e9bc48802cd">National Trust Yorkshire</source>
-</item>
-<item>
-<title>Pooch Passport Explorers</title>
-<link>https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/adbd0a23-7f12-4d7d-b9a9-cc85e9c55898</link>
-<guid>https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/adbd0a23-7f12-4d7d-b9a9-cc85e9c55898</guid>
-<description>Embrace the crunchy leaves and frosty mornings this Autumn and Winter with your pooch pal by your side. Complete your pooch passport with ten stamps to claim your reward. A paw-fect way to enjoy the great outdoors together.</description>
-<pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
-<ify:start>2026-12-24T10:00:00</ify:start>
-<ify:end>2027-02-28T15:30:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Wentworth Castle Gardens, Barnsley, South Yorkshire</location>
-<ify:location>Wentworth Castle Gardens, Barnsley, South Yorkshire</ify:location>
-<category>Sport</category>
-<category>Seasonal</category>
-<dc:creator>National Trust Yorkshire</dc:creator>
-<source url="https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/adbd0a23-7f12-4d7d-b9a9-cc85e9c55898">National Trust Yorkshire</source>
-</item>
-<item>
 <title>Christmas at Nostell</title>
 <link>https://experiencewakefield.co.uk/event/christmas-at-nostell/</link>
 <guid>https://experiencewakefield.co.uk/event/christmas-at-nostell/</guid>
-<pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
-<ify:start>2026-12-24T11:00:00</ify:start>
+<pubDate>Fri, 25 Dec 2026 11:00:00 +0000</pubDate>
+<ify:start>2026-12-25T11:00:00</ify:start>
 <ify:end>2027-01-03T17:00:00</ify:end>
 <ify:allDay>false</ify:allDay>
 <location>Now - Sun 03 Jan 2027 11:00 - 17:00 Nostell, National Trust</location>
@@ -565,6 +307,87 @@
 <source url="https://www.yorkshirewildlifepark.com/whats-on/special-events/winter-illuminations/">Yorkshire Wildlife Park</source>
 </item>
 <item>
+<title>Christmas trail</title>
+<link>https://www.nationaltrust.org.uk/visit/yorkshire/fountains-abbey-and-studley-royal-water-garden/events/9d252679-a529-4160-89e2-1d8264d58d81</link>
+<guid>https://www.nationaltrust.org.uk/visit/yorkshire/fountains-abbey-and-studley-royal-water-garden/events/9d252679-a529-4160-89e2-1d8264d58d81</guid>
+<description>Wrap up warm and set off on a festive adventure through the magnificent ruins and water gardens of Fountains Abbey.</description>
+<pubDate>Sat, 26 Dec 2026 09:30:00 +0000</pubDate>
+<ify:start>2026-12-26T09:30:00</ify:start>
+<ify:end>2027-01-03T15:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Fountains Abbey and Studley Royal Water Garden, Ripon, North Yorkshire</location>
+<ify:location>Fountains Abbey and Studley Royal Water Garden, Ripon, North Yorkshire</ify:location>
+<category>Experiences</category>
+<category>Seasonal</category>
+<dc:creator>National Trust Yorkshire</dc:creator>
+<source url="https://www.nationaltrust.org.uk/visit/yorkshire/fountains-abbey-and-studley-royal-water-garden/events/9d252679-a529-4160-89e2-1d8264d58d81">National Trust Yorkshire</source>
+</item>
+<item>
+<title>Winter Wonders Advent Trail</title>
+<link>https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/b137b4b8-a787-4a34-80c1-7e9bc48802cd</link>
+<guid>https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/b137b4b8-a787-4a34-80c1-7e9bc48802cd</guid>
+<description>What does the festive season mean to you? Follow an advent trail through Wentworth Castle Gardens and discover new artwork each week, created by local communities. Explore their reflections on nature, community spirit, and the changing seasons.</description>
+<pubDate>Sat, 26 Dec 2026 10:00:00 +0000</pubDate>
+<ify:start>2026-12-26T10:00:00</ify:start>
+<ify:end>2027-01-03T15:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Wentworth Castle Gardens, Barnsley, South Yorkshire</location>
+<ify:location>Wentworth Castle Gardens, Barnsley, South Yorkshire</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<category>Food &amp; Drink</category>
+<category>Seasonal</category>
+<dc:creator>National Trust Yorkshire</dc:creator>
+<source url="https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/b137b4b8-a787-4a34-80c1-7e9bc48802cd">National Trust Yorkshire</source>
+</item>
+<item>
+<title>Bah, Humbug! A Christmas Carol at Fountains Hall</title>
+<link>https://www.nationaltrust.org.uk/visit/yorkshire/fountains-abbey-and-studley-royal-water-garden/events/e9ad6fb5-4070-4aa9-a5d6-6b59822a0fdc</link>
+<guid>https://www.nationaltrust.org.uk/visit/yorkshire/fountains-abbey-and-studley-royal-water-garden/events/e9ad6fb5-4070-4aa9-a5d6-6b59822a0fdc</guid>
+<description>Step into the pages of Charles Dickens’ A Christmas Carol as Fountains Hall is transformed into a richly festive Victorian Christmas.</description>
+<pubDate>Sat, 26 Dec 2026 10:00:00 +0000</pubDate>
+<ify:start>2026-12-26T10:00:00</ify:start>
+<ify:end>2027-01-03T15:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Fountains Abbey and Studley Royal Water Garden, Ripon, North Yorkshire</location>
+<ify:location>Fountains Abbey and Studley Royal Water Garden, Ripon, North Yorkshire</ify:location>
+<category>Seasonal</category>
+<dc:creator>National Trust Yorkshire</dc:creator>
+<source url="https://www.nationaltrust.org.uk/visit/yorkshire/fountains-abbey-and-studley-royal-water-garden/events/e9ad6fb5-4070-4aa9-a5d6-6b59822a0fdc">National Trust Yorkshire</source>
+</item>
+<item>
+<title>Pooch Passport Explorers</title>
+<link>https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/adbd0a23-7f12-4d7d-b9a9-cc85e9c55898</link>
+<guid>https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/adbd0a23-7f12-4d7d-b9a9-cc85e9c55898</guid>
+<description>Embrace the crunchy leaves and frosty mornings this Autumn and Winter with your pooch pal by your side. Complete your pooch passport with ten stamps to claim your reward. A paw-fect way to enjoy the great outdoors together.</description>
+<pubDate>Sat, 26 Dec 2026 10:00:00 +0000</pubDate>
+<ify:start>2026-12-26T10:00:00</ify:start>
+<ify:end>2027-02-28T15:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Wentworth Castle Gardens, Barnsley, South Yorkshire</location>
+<ify:location>Wentworth Castle Gardens, Barnsley, South Yorkshire</ify:location>
+<category>Sport</category>
+<category>Seasonal</category>
+<dc:creator>National Trust Yorkshire</dc:creator>
+<source url="https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/adbd0a23-7f12-4d7d-b9a9-cc85e9c55898">National Trust Yorkshire</source>
+</item>
+<item>
+<title>Winter abbey tour</title>
+<link>https://www.nationaltrust.org.uk/visit/yorkshire/fountains-abbey-and-studley-royal-water-garden/events/f52115ca-0822-4e25-8bfc-26b275099c12</link>
+<guid>https://www.nationaltrust.org.uk/visit/yorkshire/fountains-abbey-and-studley-royal-water-garden/events/f52115ca-0822-4e25-8bfc-26b275099c12</guid>
+<description>Join one of our volunteer tour guides to discover more about the largest monastic ruins in the country.</description>
+<pubDate>Sat, 26 Dec 2026 11:00:00 +0000</pubDate>
+<ify:start>2026-12-26T11:00:00</ify:start>
+<ify:end>2027-02-28T12:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Fountains Abbey and Studley Royal Water Garden, Ripon, North Yorkshire</location>
+<ify:location>Fountains Abbey and Studley Royal Water Garden, Ripon, North Yorkshire</ify:location>
+<category>Experiences</category>
+<category>Seasonal</category>
+<dc:creator>National Trust Yorkshire</dc:creator>
+<source url="https://www.nationaltrust.org.uk/visit/yorkshire/fountains-abbey-and-studley-royal-water-garden/events/f52115ca-0822-4e25-8bfc-26b275099c12">National Trust Yorkshire</source>
+</item>
+<item>
 <title>Twixmas at Eureka!</title>
 <link>https://discover.eureka.org.uk/event/twixmas-at-eureka/</link>
 <guid>https://discover.eureka.org.uk/event/twixmas-at-eureka/</guid>
@@ -578,6 +401,35 @@
 <category>Seasonal</category>
 <dc:creator>Eureka! Science + Discovery</dc:creator>
 <source url="https://discover.eureka.org.uk/event/twixmas-at-eureka/">Eureka! Science + Discovery</source>
+</item>
+<item>
+<title>29 Dec 2026 Winter Family Raceday Winter Raceday ft Paddington Find out more</title>
+<link>https://www.visitdoncaster.com/whats-on/family-friendly/winter-family-raceday-winter-raceday-ft-paddington</link>
+<guid>https://www.visitdoncaster.com/whats-on/family-friendly/winter-family-raceday-winter-raceday-ft-paddington</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-29</ify:start>
+<ify:end>2026-12-29</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Sport</category>
+<category>Family Days Out</category>
+<category>Seasonal</category>
+<dc:creator>Visit Doncaster</dc:creator>
+<source url="https://www.visitdoncaster.com/whats-on/family-friendly/winter-family-raceday-winter-raceday-ft-paddington">Visit Doncaster</source>
+</item>
+<item>
+<title>29 Dec 2026 Winter Family Raceday Winter Raceday ft Paddington Find out more</title>
+<link>https://www.visitdoncaster.com/whats-on/arts-and-culture/winter-family-raceday-winter-raceday-ft-paddington</link>
+<guid>https://www.visitdoncaster.com/whats-on/arts-and-culture/winter-family-raceday-winter-raceday-ft-paddington</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-29</ify:start>
+<ify:end>2026-12-29</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<category>Seasonal</category>
+<dc:creator>Visit Doncaster</dc:creator>
+<source url="https://www.visitdoncaster.com/whats-on/arts-and-culture/winter-family-raceday-winter-raceday-ft-paddington">Visit Doncaster</source>
 </item>
 <item>
 <title>29 Dec 2026 Winter Family Raceday Winter Raceday ft Paddington Find out more</title>
