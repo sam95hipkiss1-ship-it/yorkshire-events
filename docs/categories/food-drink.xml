@@ -1,11 +1,11 @@
-<?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ify="https://imfromyorkshire.uk.com/ns/events/1.0" version="2.0">
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ify="https://imfromyorkshire.uk.com/ns/events/1.0">
 <channel>
 <title>Yorkshire Food &amp; Drink Events</title>
 <link>https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/food-drink.xml</link>
 <description>Upcoming Yorkshire events in the Food &amp; Drink category.</description>
 <language>en-gb</language>
-<lastBuildDate>Fri, 25 Dec 2026 13:30:05 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 02:49:30 +0000</lastBuildDate>
 <generator>I’m From Yorkshire Events Aggregator</generator>
 <atom:link href="https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/food-drink.xml" rel="self" type="application/rss+xml" />
 <item>
@@ -57,6 +57,25 @@
 <source url="https://www.visitdoncaster.com/whats-on/sports-and-outdoors/">Visit Doncaster</source>
 </item>
 <item>
+<title>Heritage</title>
+<link>https://www.visitdoncaster.com/whats-on/heritage/</link>
+<guid>https://www.visitdoncaster.com/whats-on/heritage/</guid>
+<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
+<pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-05-07T00:00:00</ify:start>
+<ify:end>2026-12-31T00:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
+<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<category>Food &amp; Drink</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Visit Doncaster</dc:creator>
+<source url="https://www.visitdoncaster.com/whats-on/heritage/">Visit Doncaster</source>
+</item>
+<item>
 <title>Free Events</title>
 <link>https://www.visitdoncaster.com/whats-on/free-events/</link>
 <guid>https://www.visitdoncaster.com/whats-on/free-events/</guid>
@@ -94,25 +113,6 @@
 <source url="https://www.visitdoncaster.com/whats-on/music-and-nightlife/">Visit Doncaster</source>
 </item>
 <item>
-<title>Heritage</title>
-<link>https://www.visitdoncaster.com/whats-on/heritage/</link>
-<guid>https://www.visitdoncaster.com/whats-on/heritage/</guid>
-<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
-<pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-05-07T00:00:00</ify:start>
-<ify:end>2026-12-31T00:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
-<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Experiences</category>
-<category>Food &amp; Drink</category>
-<category>Sport</category>
-<category>Family Days Out</category>
-<dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/heritage/">Visit Doncaster</source>
-</item>
-<item>
 <title>Open Mic Night at the Northern Market</title>
 <link>https://www.visitleeds.co.uk/whats-on/all-events/open-mic-night-at-the-northern-market/</link>
 <guid>https://www.visitleeds.co.uk/whats-on/all-events/open-mic-night-at-the-northern-market/</guid>
@@ -142,53 +142,6 @@
 <source url="https://www.visitbradford.com/whats-on/bradford-our-memories-our-home-p2715851">Visit Bradford</source>
 </item>
 <item>
-<title>Christmas in York 2026 – The best things to do with kids</title>
-<link>https://little-vikings.co.uk/events/christmas-york/</link>
-<guid>https://little-vikings.co.uk/events/christmas-york/</guid>
-<description>Christmas in York is full of family adventures, from magical Santa experiences and festive shows to Christmas markets, ice skating and sparkling days out. Discover the very best things to do in York with kids this Christmas in our hand-picked guide. 👉 Take a look at the Little Vikings guide to the very best things to d</description>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<ify:start>2027-01-01</ify:start>
-<ify:end>2027-01-01</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Experiences</category>
-<category>Food &amp; Drink</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Little Vikings</dc:creator>
-<source url="https://little-vikings.co.uk/events/christmas-york/">Little Vikings</source>
-</item>
-<item>
-<title>Andy Welland: IMAGINED TERRITORIES</title>
-<link>https://experiencewakefield.co.uk/event/andy-welland-imagined-territories/</link>
-<guid>https://experiencewakefield.co.uk/event/andy-welland-imagined-territories/</guid>
-<pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
-<ify:start>2026-12-25T09:00:00</ify:start>
-<ify:end>2027-06-20T16:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Now - Sun 20 Jun 2027 09:00 - 16:00 The Art House</location>
-<ify:location>Now - Sun 20 Jun 2027 09:00 - 16:00 The Art House</ify:location>
-<category>Experiences</category>
-<category>Food &amp; Drink</category>
-<dc:creator>Experience Wakefield</dc:creator>
-<source url="https://experiencewakefield.co.uk/event/andy-welland-imagined-territories/">Experience Wakefield</source>
-</item>
-<item>
-<title>Christmas in York 2026 – The best things to do with kids</title>
-<link>https://little-vikings.co.uk/events/christmas-york/</link>
-<guid>https://little-vikings.co.uk/events/christmas-york/</guid>
-<description>Christmas in York is full of family adventures, from magical Santa experiences and festive shows to Christmas markets, ice skating and sparkling days out. Discover the very best things to do in York with kids this Christmas in our hand-picked guide. 👉 Take a look at the Little Vikings guide to the very best things to d</description>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<ify:start>2027-01-01</ify:start>
-<ify:end>2027-01-01</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Experiences</category>
-<category>Food &amp; Drink</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Little Vikings</dc:creator>
-<source url="https://little-vikings.co.uk/events/christmas-york/">Little Vikings</source>
-</item>
-<item>
 <title>Paper Tiger</title>
 <link>https://www.ourfaveplaces.co.uk/whats-on/paper-tiger/</link>
 <guid>https://www.ourfaveplaces.co.uk/whats-on/paper-tiger/</guid>
@@ -204,6 +157,21 @@
 <category>Family Days Out</category>
 <dc:creator>Our Favourite Places</dc:creator>
 <source url="https://www.ourfaveplaces.co.uk/whats-on/paper-tiger/">Our Favourite Places</source>
+</item>
+<item>
+<title>Andy Welland: IMAGINED TERRITORIES</title>
+<link>https://experiencewakefield.co.uk/event/andy-welland-imagined-territories/</link>
+<guid>https://experiencewakefield.co.uk/event/andy-welland-imagined-territories/</guid>
+<pubDate>Sat, 26 Dec 2026 09:00:00 +0000</pubDate>
+<ify:start>2026-12-26T09:00:00</ify:start>
+<ify:end>2027-06-20T16:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Sun 20 Jun 2027 09:00 - 16:00 The Art House</location>
+<ify:location>Now - Sun 20 Jun 2027 09:00 - 16:00 The Art House</ify:location>
+<category>Experiences</category>
+<category>Food &amp; Drink</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/andy-welland-imagined-territories/">Experience Wakefield</source>
 </item>
 <item>
 <title>Winter Wonders Advent Trail</title>
@@ -240,70 +208,6 @@
 <source url="https://www.visitbradford.com/whats-on/bantams-in-the-kitchen-fanzone-p2731891">Visit Bradford</source>
 </item>
 <item>
-<title>Christmas in York 2026 – The best things to do with kids</title>
-<link>https://little-vikings.co.uk/events/christmas-york/</link>
-<guid>https://little-vikings.co.uk/events/christmas-york/</guid>
-<description>Christmas in York is full of family adventures, from magical Santa experiences and festive shows to Christmas markets, ice skating and sparkling days out. Discover the very best things to do in York with kids this Christmas in our hand-picked guide. 👉 Take a look at the Little Vikings guide to the very best things to d</description>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<ify:start>2027-01-01</ify:start>
-<ify:end>2027-01-01</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Experiences</category>
-<category>Food &amp; Drink</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Little Vikings</dc:creator>
-<source url="https://little-vikings.co.uk/events/christmas-york/">Little Vikings</source>
-</item>
-<item>
-<title>Christmas in York 2026 – The best things to do with kids</title>
-<link>https://little-vikings.co.uk/events/christmas-york/</link>
-<guid>https://little-vikings.co.uk/events/christmas-york/</guid>
-<description>Christmas in York is full of family adventures, from magical Santa experiences and festive shows to Christmas markets, ice skating and sparkling days out. Discover the very best things to do in York with kids this Christmas in our hand-picked guide. 👉 Take a look at the Little Vikings guide to the very best things to d</description>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<ify:start>2027-01-01</ify:start>
-<ify:end>2027-01-01</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Experiences</category>
-<category>Food &amp; Drink</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Little Vikings</dc:creator>
-<source url="https://little-vikings.co.uk/events/christmas-york/">Little Vikings</source>
-</item>
-<item>
-<title>Christmas in York 2026 – The best things to do with kids</title>
-<link>https://little-vikings.co.uk/events/christmas-york/</link>
-<guid>https://little-vikings.co.uk/events/christmas-york/</guid>
-<description>Christmas in York is full of family adventures, from magical Santa experiences and festive shows to Christmas markets, ice skating and sparkling days out. Discover the very best things to do in York with kids this Christmas in our hand-picked guide. 👉 Take a look at the Little Vikings guide to the very best things to d</description>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<ify:start>2027-01-01</ify:start>
-<ify:end>2027-01-01</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Experiences</category>
-<category>Food &amp; Drink</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Little Vikings</dc:creator>
-<source url="https://little-vikings.co.uk/events/christmas-york/">Little Vikings</source>
-</item>
-<item>
-<title>Christmas in York 2026 – The best things to do with kids</title>
-<link>https://little-vikings.co.uk/events/christmas-york/</link>
-<guid>https://little-vikings.co.uk/events/christmas-york/</guid>
-<description>Christmas in York is full of family adventures, from magical Santa experiences and festive shows to Christmas markets, ice skating and sparkling days out. Discover the very best things to do in York with kids this Christmas in our hand-picked guide. 👉 Take a look at the Little Vikings guide to the very best things to d</description>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<ify:start>2027-01-01</ify:start>
-<ify:end>2027-01-01</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Experiences</category>
-<category>Food &amp; Drink</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Little Vikings</dc:creator>
-<source url="https://little-vikings.co.uk/events/christmas-york/">Little Vikings</source>
-</item>
-<item>
 <title>New Year's Eve Party at The Cedar Court Hotel</title>
 <link>https://www.visitbradford.com/whats-on/new-years-eve-party-at-the-cedar-court-hotel-p2071241</link>
 <guid>https://www.visitbradford.com/whats-on/new-years-eve-party-at-the-cedar-court-hotel-p2071241</guid>
@@ -337,41 +241,9 @@
 <source url="https://www.visitbradford.com/whats-on/nye-prosecco-and-popcorn-the-great-gatsby-12a-p2712311">Visit Bradford</source>
 </item>
 <item>
-<title>Christmas in York 2026 – The best things to do with kids</title>
-<link>https://little-vikings.co.uk/events/christmas-york/</link>
-<guid>https://little-vikings.co.uk/events/christmas-york/</guid>
-<description>Christmas in York is full of family adventures, from magical Santa experiences and festive shows to Christmas markets, ice skating and sparkling days out. Discover the very best things to do in York with kids this Christmas in our hand-picked guide. 👉 Take a look at the Little Vikings guide to the very best things to d</description>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<ify:start>2027-01-01</ify:start>
-<ify:end>2027-01-01</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Experiences</category>
-<category>Food &amp; Drink</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Little Vikings</dc:creator>
-<source url="https://little-vikings.co.uk/events/christmas-york/">Little Vikings</source>
-</item>
-<item>
-<title>Christmas in York 2026 – The best things to do with kids</title>
-<link>https://little-vikings.co.uk/events/christmas-york/</link>
-<guid>https://little-vikings.co.uk/events/christmas-york/</guid>
-<description>Christmas in York is full of family adventures, from magical Santa experiences and festive shows to Christmas markets, ice skating and sparkling days out. Discover the very best things to do in York with kids this Christmas in our hand-picked guide. 👉 Take a look at the Little Vikings guide to the very best things to d</description>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<ify:start>2027-01-01</ify:start>
-<ify:end>2027-01-01</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Experiences</category>
-<category>Food &amp; Drink</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Little Vikings</dc:creator>
-<source url="https://little-vikings.co.uk/events/christmas-york/">Little Vikings</source>
-</item>
-<item>
 <title>What's on in Doncaster</title>
-<link>https://www.visitdoncaster.com/whats-on/2026-12-25/2027-12-25/p2</link>
-<guid>https://www.visitdoncaster.com/whats-on/2026-12-25/2027-12-25/p2</guid>
+<link>https://www.visitdoncaster.com/whats-on/2026-12-26/2027-12-26/p2</link>
+<guid>https://www.visitdoncaster.com/whats-on/2026-12-26/2027-12-26/p2</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Fri, 08 Jan 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-01-08T00:00:00</ify:start>
@@ -384,7 +256,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/2026-12-25/2027-12-25/p2">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/2026-12-26/2027-12-26/p2">Visit Doncaster</source>
 </item>
 <item>
 <title>Bantams in the Courtyard FanZone</title>
@@ -453,8 +325,8 @@
 </item>
 <item>
 <title>Family Friendly</title>
-<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-25/2027-12-25/p2</link>
-<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-25/2027-12-25/p2</guid>
+<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-26/2027-12-26/p2</link>
+<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-26/2027-12-26/p2</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Sat, 16 Jan 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-01-16</ify:start>
@@ -467,7 +339,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-25/2027-12-25/p2">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-26/2027-12-26/p2">Visit Doncaster</source>
 </item>
 <item>
 <title>Live Music: Eli Oldcorn</title>
@@ -487,8 +359,8 @@
 </item>
 <item>
 <title>What's on in Doncaster</title>
-<link>https://www.visitdoncaster.com/whats-on/2026-12-25/2027-12-25/p3</link>
-<guid>https://www.visitdoncaster.com/whats-on/2026-12-25/2027-12-25/p3</guid>
+<link>https://www.visitdoncaster.com/whats-on/2026-12-26/2027-12-26/p3</link>
+<guid>https://www.visitdoncaster.com/whats-on/2026-12-26/2027-12-26/p3</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Thu, 21 Jan 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-01-21T00:00:00</ify:start>
@@ -501,7 +373,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/2026-12-25/2027-12-25/p3">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/2026-12-26/2027-12-26/p3">Visit Doncaster</source>
 </item>
 <item>
 <title>Whistle Stop Opera: Don Giovanni</title>
@@ -672,8 +544,8 @@
 </item>
 <item>
 <title>Family Friendly</title>
-<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-25/2027-12-25/p3</link>
-<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-25/2027-12-25/p3</guid>
+<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-26/2027-12-26/p3</link>
+<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-26/2027-12-26/p3</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Sat, 13 Feb 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-02-13T00:00:00</ify:start>
@@ -686,7 +558,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-25/2027-12-25/p3">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-26/2027-12-26/p3">Visit Doncaster</source>
 </item>
 <item>
 <title>Jon Boden: A Folk Song A Day</title>
@@ -723,8 +595,8 @@
 </item>
 <item>
 <title>Sports &amp; Outdoors</title>
-<link>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-25/2027-12-25/p2</link>
-<guid>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-25/2027-12-25/p2</guid>
+<link>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-26/2027-12-26/p2</link>
+<guid>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-26/2027-12-26/p2</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Wed, 24 Feb 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-02-24</ify:start>
@@ -737,7 +609,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-25/2027-12-25/p2">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-26/2027-12-26/p2">Visit Doncaster</source>
 </item>
 <item>
 <title>Secret Screenings with Beau Miles</title>
@@ -789,8 +661,8 @@
 </item>
 <item>
 <title>Family Friendly</title>
-<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-25/2027-12-25/p5</link>
-<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-25/2027-12-25/p5</guid>
+<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-26/2027-12-26/p5</link>
+<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-26/2027-12-26/p5</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Sat, 01 May 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-05-01T00:00:00</ify:start>
@@ -803,7 +675,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-25/2027-12-25/p5">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-26/2027-12-26/p5">Visit Doncaster</source>
 </item>
 <item>
 <title>Suki Waterhouse</title>
@@ -910,8 +782,8 @@
 </item>
 <item>
 <title>What's on in Doncaster</title>
-<link>https://www.visitdoncaster.com/whats-on/2026-12-25/2027-12-25/p13</link>
-<guid>https://www.visitdoncaster.com/whats-on/2026-12-25/2027-12-25/p13</guid>
+<link>https://www.visitdoncaster.com/whats-on/2026-12-26/2027-12-26/p13</link>
+<guid>https://www.visitdoncaster.com/whats-on/2026-12-26/2027-12-26/p13</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Sat, 02 Oct 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-10-02</ify:start>
@@ -924,12 +796,13 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/2026-12-25/2027-12-25/p13">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/2026-12-26/2027-12-26/p13">Visit Doncaster</source>
 </item>
 <item>
 <title>Sheffield Food Festival</title>
 <link>https://whatsoninyorkshire.co.uk/events/sheffield-food-festival/</link>
 <guid>https://whatsoninyorkshire.co.uk/events/sheffield-food-festival/</guid>
+<description>Sorry, no records were found. Please adjust your search criteria and try again.</description>
 <pubDate>Fri, 05 Nov 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-11-05T00:00:00</ify:start>
 <ify:end>2028-01-05T00:00:00</ify:end>
