@@ -5,7 +5,7 @@
 <link>https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml</link>
 <description>Live Yorkshire events aggregated from approved sources.</description>
 <language>en-gb</language>
-<lastBuildDate>Sun, 27 Dec 2026 02:19:19 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 05:32:38 +0000</lastBuildDate>
 <generator>I’m From Yorkshire Events Aggregator</generator>
 <atom:link href="https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml" rel="self" type="application/rss+xml" />
 <item>
@@ -54,6 +54,8 @@
 <ify:start>2025-11-12</ify:start>
 <ify:end>2027-02-10</ify:end>
 <ify:allDay>true</ify:allDay>
+<location>Leeds LS7 2QU</location>
+<ify:location>Leeds LS7 2QU</ify:location>
 <category>Food &amp; Drink</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/real-markets-at-wellington-place-2025-11-12/">Visit Leeds</source>
@@ -81,6 +83,8 @@
 <ify:start>2026-01-31</ify:start>
 <ify:end>2027-01-10</ify:end>
 <ify:allDay>true</ify:allDay>
+<location>Leeds LS7 2QU</location>
+<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/some-steel-sculpture-and-steel-in-britain-1960-90/">Visit Leeds</source>
@@ -93,6 +97,8 @@
 <ify:start>2026-02-28</ify:start>
 <ify:end>2026-12-31</ify:end>
 <ify:allDay>true</ify:allDay>
+<location>Leeds LS7 2QU</location>
+<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/in-the-picture-objects-in-focus/">Visit Leeds</source>
@@ -281,24 +287,6 @@
 <source url="https://www.visitdoncaster.com/whats-on/sports-and-outdoors/club-and-activity-guide-for-adults">Visit Doncaster</source>
 </item>
 <item>
-<title>Free Events</title>
-<link>https://www.visitdoncaster.com/whats-on/free-events/</link>
-<guid>https://www.visitdoncaster.com/whats-on/free-events/</guid>
-<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
-<pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-05-07T00:00:00</ify:start>
-<ify:end>2026-12-31T00:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
-<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Food &amp; Drink</category>
-<category>Sport</category>
-<category>Family Days Out</category>
-<dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/free-events/">Visit Doncaster</source>
-</item>
-<item>
 <title>Heritage</title>
 <link>https://www.visitdoncaster.com/whats-on/heritage/</link>
 <guid>https://www.visitdoncaster.com/whats-on/heritage/</guid>
@@ -316,6 +304,24 @@
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
 <source url="https://www.visitdoncaster.com/whats-on/heritage/">Visit Doncaster</source>
+</item>
+<item>
+<title>Free Events</title>
+<link>https://www.visitdoncaster.com/whats-on/free-events/</link>
+<guid>https://www.visitdoncaster.com/whats-on/free-events/</guid>
+<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
+<pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-05-07T00:00:00</ify:start>
+<ify:end>2026-12-31T00:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
+<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Food &amp; Drink</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Visit Doncaster</dc:creator>
+<source url="https://www.visitdoncaster.com/whats-on/free-events/">Visit Doncaster</source>
 </item>
 <item>
 <title>Music &amp; Nightlife</title>
@@ -389,6 +395,8 @@
 <ify:start>2026-06-25</ify:start>
 <ify:end>2026-12-31</ify:end>
 <ify:allDay>true</ify:allDay>
+<location>Leeds LS7 2QU</location>
+<ify:location>Leeds LS7 2QU</ify:location>
 <category>Food &amp; Drink</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/open-mic-night-at-the-northern-market/">Visit Leeds</source>
@@ -439,6 +447,8 @@
 <ify:start>2026-07-18</ify:start>
 <ify:end>2027-01-03</ify:end>
 <ify:allDay>true</ify:allDay>
+<location>Leeds LS7 2QU</location>
+<ify:location>Leeds LS7 2QU</ify:location>
 <category>Theatre &amp; Arts</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/exhibition-where-magic-grows/">Visit Leeds</source>
@@ -464,8 +474,6 @@
 <ify:start>2026-08-15</ify:start>
 <ify:end>2027-08-07</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/northern-monk-brewery-tours-at-refectory-leeds/">Visit Leeds</source>
@@ -579,8 +587,6 @@
 <ify:start>2026-10-07</ify:start>
 <ify:end>2027-04-14</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/leeds-lunchtime-chamber-series/">Visit Leeds</source>
@@ -678,6 +684,8 @@
 <ify:start>2026-11-02</ify:start>
 <ify:end>2027-01-04</ify:end>
 <ify:allDay>true</ify:allDay>
+<location>Leeds LS7 2QU</location>
+<ify:location>Leeds LS7 2QU</ify:location>
 <category>Theatre &amp; Arts</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/small-wonders-at-the-sculpture-gallery-2026-11-02/">Visit Leeds</source>
@@ -847,6 +855,8 @@
 <ify:start>2026-11-19</ify:start>
 <ify:end>2027-01-16</ify:end>
 <ify:allDay>true</ify:allDay>
+<location>Leeds LS7 2QU</location>
+<ify:location>Leeds LS7 2QU</ify:location>
 <category>Theatre &amp; Arts</category>
 <category>Seasonal</category>
 <dc:creator>Visit Leeds</dc:creator>
@@ -928,8 +938,6 @@
 <ify:start>2026-11-27</ify:start>
 <ify:end>2027-01-10</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/rapunzel-the-rock-n-roll-panto-2026-11-27/">Visit Leeds</source>
@@ -984,18 +992,6 @@
 <category>Theatre &amp; Arts</category>
 <dc:creator>York Museums Trust</dc:creator>
 <source url="https://yorkmuseumstrust.org.uk/whats-on/events/object-encounter-ice-skates/">York Museums Trust</source>
-</item>
-<item>
-<title>Elf Trail</title>
-<link>https://www.visitleeds.co.uk/whats-on/all-events/elf-trail-2026-12-01/</link>
-<guid>https://www.visitleeds.co.uk/whats-on/all-events/elf-trail-2026-12-01/</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-01</ify:start>
-<ify:end>2026-12-31</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Experiences</category>
-<dc:creator>Visit Leeds</dc:creator>
-<source url="https://www.visitleeds.co.uk/whats-on/all-events/elf-trail-2026-12-01/">Visit Leeds</source>
 </item>
 <item>
 <title>Elf Trail</title>
@@ -3546,6 +3542,20 @@
 <source url="https://www.visitbradford.com/whats-on/under-18s-open-mic-night-p2731851">Visit Bradford</source>
 </item>
 <item>
+<title>A Tribute to Sting &amp; The Police</title>
+<link>https://experiencewakefield.co.uk/event/a-tribute-to-sting-the-police/</link>
+<guid>https://experiencewakefield.co.uk/event/a-tribute-to-sting-the-police/</guid>
+<pubDate>Fri, 15 Jan 2027 19:30:00 +0000</pubDate>
+<ify:start>2027-01-15T19:30:00</ify:start>
+<ify:end>2027-01-15T22:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Fri 15 Jan - Fri 15 Jan 2027 19:30 - 22:30 Theatre Royal Wakefield</location>
+<ify:location>Fri 15 Jan - Fri 15 Jan 2027 19:30 - 22:30 Theatre Royal Wakefield</ify:location>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/a-tribute-to-sting-the-police/">Experience Wakefield</source>
+</item>
+<item>
 <title>Vienna-Inspired New Year Concert</title>
 <link>https://www.visitbradford.com/whats-on/vienna-inspired-new-year-concert-p2719381</link>
 <guid>https://www.visitbradford.com/whats-on/vienna-inspired-new-year-concert-p2719381</guid>
@@ -3634,21 +3644,6 @@
 <category>Food &amp; Drink</category>
 <dc:creator>Visit Bradford</dc:creator>
 <source url="https://www.visitbradford.com/whats-on/live-music-eli-oldcorn-p2721561">Visit Bradford</source>
-</item>
-<item>
-<title>Bird ID, Song &amp; Optics Workshop</title>
-<link>https://experiencewakefield.co.uk/event/bird-id-song-optics-workshop/</link>
-<guid>https://experiencewakefield.co.uk/event/bird-id-song-optics-workshop/</guid>
-<description>Activity Outdoor Walk Workshop</description>
-<pubDate>Sun, 17 Jan 2027 09:00:00 +0000</pubDate>
-<ify:start>2027-01-17T09:00:00</ify:start>
-<ify:end>2027-02-28T11:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Sun 17 Jan - Sun 28 Feb 2027 09:00 - 11:00 RSPB Fairburn Ings</location>
-<ify:location>Sun 17 Jan - Sun 28 Feb 2027 09:00 - 11:00 RSPB Fairburn Ings</ify:location>
-<category>Experiences</category>
-<dc:creator>Experience Wakefield</dc:creator>
-<source url="https://experiencewakefield.co.uk/event/bird-id-song-optics-workshop/">Experience Wakefield</source>
 </item>
 <item>
 <title>The Education of Jane Cumming</title>

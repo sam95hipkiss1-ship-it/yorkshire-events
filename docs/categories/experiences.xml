@@ -5,7 +5,7 @@
 <link>https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/experiences.xml</link>
 <description>Upcoming Yorkshire events in the Experiences category.</description>
 <language>en-gb</language>
-<lastBuildDate>Sun, 27 Dec 2026 02:19:19 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 05:32:38 +0000</lastBuildDate>
 <generator>I’m From Yorkshire Events Aggregator</generator>
 <atom:link href="https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/experiences.xml" rel="self" type="application/rss+xml" />
 <item>
@@ -54,6 +54,8 @@
 <ify:start>2026-01-31</ify:start>
 <ify:end>2027-01-10</ify:end>
 <ify:allDay>true</ify:allDay>
+<location>Leeds LS7 2QU</location>
+<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/some-steel-sculpture-and-steel-in-britain-1960-90/">Visit Leeds</source>
@@ -66,6 +68,8 @@
 <ify:start>2026-02-28</ify:start>
 <ify:end>2026-12-31</ify:end>
 <ify:allDay>true</ify:allDay>
+<location>Leeds LS7 2QU</location>
+<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/in-the-picture-objects-in-focus/">Visit Leeds</source>
@@ -204,8 +208,6 @@
 <ify:start>2026-08-15</ify:start>
 <ify:end>2027-08-07</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/northern-monk-brewery-tours-at-refectory-leeds/">Visit Leeds</source>
@@ -242,8 +244,6 @@
 <ify:start>2026-10-07</ify:start>
 <ify:end>2027-04-14</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/leeds-lunchtime-chamber-series/">Visit Leeds</source>
@@ -445,23 +445,9 @@
 <ify:start>2026-11-27</ify:start>
 <ify:end>2027-01-10</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/rapunzel-the-rock-n-roll-panto-2026-11-27/">Visit Leeds</source>
-</item>
-<item>
-<title>Elf Trail</title>
-<link>https://www.visitleeds.co.uk/whats-on/all-events/elf-trail-2026-12-01/</link>
-<guid>https://www.visitleeds.co.uk/whats-on/all-events/elf-trail-2026-12-01/</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-01</ify:start>
-<ify:end>2026-12-31</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Experiences</category>
-<dc:creator>Visit Leeds</dc:creator>
-<source url="https://www.visitleeds.co.uk/whats-on/all-events/elf-trail-2026-12-01/">Visit Leeds</source>
 </item>
 <item>
 <title>Elf Trail</title>
@@ -1642,6 +1628,20 @@
 <source url="https://www.visitbradford.com/whats-on/the-celine-experience-p2601971">Visit Bradford</source>
 </item>
 <item>
+<title>A Tribute to Sting &amp; The Police</title>
+<link>https://experiencewakefield.co.uk/event/a-tribute-to-sting-the-police/</link>
+<guid>https://experiencewakefield.co.uk/event/a-tribute-to-sting-the-police/</guid>
+<pubDate>Fri, 15 Jan 2027 19:30:00 +0000</pubDate>
+<ify:start>2027-01-15T19:30:00</ify:start>
+<ify:end>2027-01-15T22:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Fri 15 Jan - Fri 15 Jan 2027 19:30 - 22:30 Theatre Royal Wakefield</location>
+<ify:location>Fri 15 Jan - Fri 15 Jan 2027 19:30 - 22:30 Theatre Royal Wakefield</ify:location>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/a-tribute-to-sting-the-police/">Experience Wakefield</source>
+</item>
+<item>
 <title>Have a Dabble Masterclass: Willow Weaving</title>
 <link>https://experiencewakefield.co.uk/event/have-a-dabble-masterclass-willow-weaving/</link>
 <guid>https://experiencewakefield.co.uk/event/have-a-dabble-masterclass-willow-weaving/</guid>
@@ -1656,21 +1656,6 @@
 <category>Experiences</category>
 <dc:creator>Experience Wakefield</dc:creator>
 <source url="https://experiencewakefield.co.uk/event/have-a-dabble-masterclass-willow-weaving/">Experience Wakefield</source>
-</item>
-<item>
-<title>Bird ID, Song &amp; Optics Workshop</title>
-<link>https://experiencewakefield.co.uk/event/bird-id-song-optics-workshop/</link>
-<guid>https://experiencewakefield.co.uk/event/bird-id-song-optics-workshop/</guid>
-<description>Activity Outdoor Walk Workshop</description>
-<pubDate>Sun, 17 Jan 2027 09:00:00 +0000</pubDate>
-<ify:start>2027-01-17T09:00:00</ify:start>
-<ify:end>2027-02-28T11:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Sun 17 Jan - Sun 28 Feb 2027 09:00 - 11:00 RSPB Fairburn Ings</location>
-<ify:location>Sun 17 Jan - Sun 28 Feb 2027 09:00 - 11:00 RSPB Fairburn Ings</ify:location>
-<category>Experiences</category>
-<dc:creator>Experience Wakefield</dc:creator>
-<source url="https://experiencewakefield.co.uk/event/bird-id-song-optics-workshop/">Experience Wakefield</source>
 </item>
 <item>
 <title>Behind the Curtain History Tours</title>
