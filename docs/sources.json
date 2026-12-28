@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "generated_at": "2026-12-28T02:44:37.230249+00:00",
+  "generated_at": "2026-12-28T06:04:55.196660+00:00",
   "master_feed": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml",
-  "active_source_count": 15,
+  "active_source_count": 16,
   "registered_source_count": 61,
-  "event_count": 311,
+  "event_count": 313,
   "active_feeds": [
     {
       "name": "English Heritage Yorkshire",
@@ -181,6 +181,18 @@
       "item_count": 1,
       "category_counts": {
         "Seasonal": 1
+      },
+      "status": "active"
+    },
+    {
+      "name": "What's On in Yorkshire",
+      "slug": "what-s-on-in-yorkshire",
+      "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/what-s-on-in-yorkshire.xml",
+      "item_count": 2,
+      "category_counts": {
+        "Experiences": 1,
+        "Festivals": 1,
+        "Food & Drink": 1
       },
       "status": "active"
     },
@@ -668,11 +680,11 @@
     {
       "name": "What's On in Yorkshire",
       "domain": "whatsoninyorkshire.co.uk",
-      "status": "empty",
+      "status": "active",
       "notes": "Handled by dedicated expansion source adapter",
-      "item_count": 0,
+      "item_count": 2,
       "slug": "what-s-on-in-yorkshire",
-      "feed_url": ""
+      "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/what-s-on-in-yorkshire.xml"
     },
     {
       "name": "WhereCanWeGo",
@@ -782,7 +794,7 @@
       "name": "Festivals",
       "slug": "festivals",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/festivals.xml",
-      "item_count": 26
+      "item_count": 27
     },
     {
       "name": "Comedy",
@@ -800,13 +812,13 @@
       "name": "Experiences",
       "slug": "experiences",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/experiences.xml",
-      "item_count": 132
+      "item_count": 133
     },
     {
       "name": "Food & Drink",
       "slug": "food-drink",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/food-drink.xml",
-      "item_count": 45
+      "item_count": 46
     },
     {
       "name": "Sport",
