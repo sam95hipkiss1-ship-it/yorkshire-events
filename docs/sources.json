@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-29T06:59:10.937584+00:00",
+  "generated_at": "2026-12-29T14:52:37.495640+00:00",
   "master_feed": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml",
   "active_source_count": 16,
   "registered_source_count": 61,
@@ -36,9 +36,8 @@
       "category_counts": {
         "Experiences": 24,
         "Food & Drink": 1,
-        "Theatre & Arts": 5,
-        "Seasonal": 1,
-        "Family Days Out": 1
+        "Theatre & Arts": 4,
+        "Seasonal": 1
       },
       "status": "active"
     },
@@ -62,10 +61,10 @@
       "item_count": 8,
       "category_counts": {
         "Sport": 2,
-        "Experiences": 5,
-        "Family Days Out": 1,
-        "Seasonal": 6,
-        "Theatre & Arts": 1,
+        "Experiences": 4,
+        "Family Days Out": 2,
+        "Seasonal": 5,
+        "Theatre & Arts": 2,
         "Food & Drink": 1
       },
       "status": "active"
@@ -813,7 +812,7 @@
       "name": "Experiences",
       "slug": "experiences",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/experiences.xml",
-      "item_count": 133
+      "item_count": 132
     },
     {
       "name": "Food & Drink",
@@ -837,7 +836,7 @@
       "name": "Seasonal",
       "slug": "seasonal",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/seasonal.xml",
-      "item_count": 44
+      "item_count": 43
     }
   ]
 }
