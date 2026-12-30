@@ -5,7 +5,7 @@
 <link>https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/theatre-arts.xml</link>
 <description>Upcoming Yorkshire events in the Theatre &amp; Arts category.</description>
 <language>en-gb</language>
-<lastBuildDate>Tue, 29 Dec 2026 14:52:37 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 03:17:59 +0000</lastBuildDate>
 <generator>I’m From Yorkshire Events Aggregator</generator>
 <atom:link href="https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/theatre-arts.xml" rel="self" type="application/rss+xml" />
 <item>
@@ -118,9 +118,9 @@
 <source url="https://www.visitdoncaster.com/whats-on/arts-and-culture/club-and-activity-guide-for-adults">Visit Doncaster</source>
 </item>
 <item>
-<title>Heritage</title>
-<link>https://www.visitdoncaster.com/whats-on/heritage/</link>
-<guid>https://www.visitdoncaster.com/whats-on/heritage/</guid>
+<title>Music &amp; Nightlife</title>
+<link>https://www.visitdoncaster.com/whats-on/music-and-nightlife/</link>
+<guid>https://www.visitdoncaster.com/whats-on/music-and-nightlife/</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
 <ify:start>2026-05-07T00:00:00</ify:start>
@@ -128,13 +128,13 @@
 <ify:allDay>false</ify:allDay>
 <location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
 <ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
+<category>Clubs</category>
 <category>Theatre &amp; Arts</category>
-<category>Experiences</category>
 <category>Food &amp; Drink</category>
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/heritage/">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/music-and-nightlife/">Visit Doncaster</source>
 </item>
 <item>
 <title>Free Events</title>
@@ -155,9 +155,9 @@
 <source url="https://www.visitdoncaster.com/whats-on/free-events/">Visit Doncaster</source>
 </item>
 <item>
-<title>Music &amp; Nightlife</title>
-<link>https://www.visitdoncaster.com/whats-on/music-and-nightlife/</link>
-<guid>https://www.visitdoncaster.com/whats-on/music-and-nightlife/</guid>
+<title>Heritage</title>
+<link>https://www.visitdoncaster.com/whats-on/heritage/</link>
+<guid>https://www.visitdoncaster.com/whats-on/heritage/</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
 <ify:start>2026-05-07T00:00:00</ify:start>
@@ -165,13 +165,13 @@
 <ify:allDay>false</ify:allDay>
 <location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
 <ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
-<category>Clubs</category>
 <category>Theatre &amp; Arts</category>
+<category>Experiences</category>
 <category>Food &amp; Drink</category>
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/music-and-nightlife/">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/heritage/">Visit Doncaster</source>
 </item>
 <item>
 <title>Setting The Stage: 70 Years Of The Eurovision Song Contest</title>
@@ -393,8 +393,6 @@
 <ify:start>2026-11-02</ify:start>
 <ify:end>2027-01-04</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Theatre &amp; Arts</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/small-wonders-at-the-sculpture-gallery-2026-11-02/">Visit Leeds</source>
@@ -825,6 +823,8 @@
 <ify:start>2026-12-27T11:30:00</ify:start>
 <ify:end>2026-12-31T14:30:00</ify:end>
 <ify:allDay>false</ify:allDay>
+<location>York Museums Trust York Art Gallery York Castle Museum York St Mary’s Yorkshire Museum York Venues</location>
+<ify:location>York Museums Trust York Art Gallery York Castle Museum York St Mary’s Yorkshire Museum York Venues</ify:location>
 <category>Theatre &amp; Arts</category>
 <category>Experiences</category>
 <dc:creator>York Museums Trust</dc:creator>
@@ -839,25 +839,12 @@
 <ify:start>2026-12-27T11:30:00</ify:start>
 <ify:end>2026-12-31T14:00:00</ify:end>
 <ify:allDay>false</ify:allDay>
+<location>York Museums Trust York Art Gallery York Castle Museum York St Mary’s Yorkshire Museum York Venues</location>
+<ify:location>York Museums Trust York Art Gallery York Castle Museum York St Mary’s Yorkshire Museum York Venues</ify:location>
 <category>Theatre &amp; Arts</category>
 <category>Experiences</category>
 <dc:creator>York Museums Trust</dc:creator>
 <source url="https://yorkmuseumstrust.org.uk/whats-on/events/kirkgate-talks-10/">York Museums Trust</source>
-</item>
-<item>
-<title>Street Busker – Tue 29 Dec 2026</title>
-<link>https://yorkmuseumstrust.org.uk/whats-on/events/street-busker-2/</link>
-<guid>https://yorkmuseumstrust.org.uk/whats-on/events/street-busker-2/</guid>
-<description>Date: Tuesday 29 December 2026, 10:00 am-4:30 pm Venue: York Castle Museum</description>
-<pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
-<ify:start>2026-12-28T10:00:00</ify:start>
-<ify:end>2026-12-30T16:30:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>York Castle Museum Street Busker Tuesday 29 December 2026 | Performances throughout the day Included in general admission |</location>
-<ify:location>York Castle Museum Street Busker Tuesday 29 December 2026 | Performances throughout the day Included in general admission |</ify:location>
-<category>Theatre &amp; Arts</category>
-<dc:creator>York Museums Trust</dc:creator>
-<source url="https://yorkmuseumstrust.org.uk/whats-on/events/street-busker-2/">York Museums Trust</source>
 </item>
 <item>
 <title>Street Busker – Wed 30 Dec 2026</title>
@@ -873,116 +860,6 @@
 <category>Theatre &amp; Arts</category>
 <dc:creator>York Museums Trust</dc:creator>
 <source url="https://yorkmuseumstrust.org.uk/whats-on/events/street-busker-3/">York Museums Trust</source>
-</item>
-<item>
-<title>29 Dec 2026 Winter Family Raceday Winter Raceday ft Paddington Find out more</title>
-<link>https://www.visitdoncaster.com/whats-on/arts-and-culture/winter-family-raceday-winter-raceday-ft-paddington</link>
-<guid>https://www.visitdoncaster.com/whats-on/arts-and-culture/winter-family-raceday-winter-raceday-ft-paddington</guid>
-<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-29</ify:start>
-<ify:end>2026-12-29</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Theatre &amp; Arts</category>
-<category>Sport</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/arts-and-culture/winter-family-raceday-winter-raceday-ft-paddington">Visit Doncaster</source>
-</item>
-<item>
-<title>Teenage Sex and Death at Camp Miasma</title>
-<link>https://www.ourfaveplaces.co.uk/whats-on/teenage-sex-and-death-at-camp-miasma/</link>
-<guid>https://www.ourfaveplaces.co.uk/whats-on/teenage-sex-and-death-at-camp-miasma/</guid>
-<description>A young director is hired to revive the Camp Miasma slasher franchise. When she tracks down the reclusive actress who played the film's "final girl," obsession, fear, desire and blood-soaked chaos ensues. Part of the Showroom's best of 2026 series.</description>
-<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-29</ify:start>
-<ify:end>2026-12-29</ify:end>
-<ify:allDay>true</ify:allDay>
-<location>Tue. 29 December 2026</location>
-<ify:location>Tue. 29 December 2026</ify:location>
-<category>Theatre &amp; Arts</category>
-<dc:creator>Our Favourite Places</dc:creator>
-<source url="https://www.ourfaveplaces.co.uk/whats-on/teenage-sex-and-death-at-camp-miasma/">Our Favourite Places</source>
-</item>
-<item>
-<title>The History of Concrete [Preview]</title>
-<link>https://www.ourfaveplaces.co.uk/whats-on/the-history-of-concrete-preview/</link>
-<guid>https://www.ourfaveplaces.co.uk/whats-on/the-history-of-concrete-preview/</guid>
-<description>Following the finale of his TV series, filmmaker John Wilson (How To with John Wilson) looks to the bedrock of his beloved New York City for inspiration and structure.</description>
-<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-29</ify:start>
-<ify:end>2026-12-29</ify:end>
-<ify:allDay>true</ify:allDay>
-<location>Tue. 29 December 2026</location>
-<ify:location>Tue. 29 December 2026</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Experiences</category>
-<dc:creator>Our Favourite Places</dc:creator>
-<source url="https://www.ourfaveplaces.co.uk/whats-on/the-history-of-concrete-preview/">Our Favourite Places</source>
-</item>
-<item>
-<title>Modern Art and Modern Life: Highlights from Wakefield’s 20th Century Collection</title>
-<link>https://experiencewakefield.co.uk/event/modern-art-and-modern-life-highlights-from-wakefields-20th-century-collection/</link>
-<guid>https://experiencewakefield.co.uk/event/modern-art-and-modern-life-highlights-from-wakefields-20th-century-collection/</guid>
-<pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
-<ify:start>2026-12-29T10:00:00</ify:start>
-<ify:end>2027-03-31T17:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Now - Wed 31 Mar 2027 10:00 - 17:00 The Hepworth Wakefield</location>
-<ify:location>Now - Wed 31 Mar 2027 10:00 - 17:00 The Hepworth Wakefield</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Experiences</category>
-<dc:creator>Experience Wakefield</dc:creator>
-<source url="https://experiencewakefield.co.uk/event/modern-art-and-modern-life-highlights-from-wakefields-20th-century-collection/">Experience Wakefield</source>
-</item>
-<item>
-<title>Rhythm, Dance and Everything: The Body and Performance from Hepworth to Now</title>
-<link>https://experiencewakefield.co.uk/event/rhythm-dance-and-everything/</link>
-<guid>https://experiencewakefield.co.uk/event/rhythm-dance-and-everything/</guid>
-<pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
-<ify:start>2026-12-29T10:00:00</ify:start>
-<ify:end>2027-03-31T17:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Now - Wed 31 Mar 2027 10:00 - 17:00 The Hepworth Wakefield</location>
-<ify:location>Now - Wed 31 Mar 2027 10:00 - 17:00 The Hepworth Wakefield</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Experiences</category>
-<dc:creator>Experience Wakefield</dc:creator>
-<source url="https://experiencewakefield.co.uk/event/rhythm-dance-and-everything/">Experience Wakefield</source>
-</item>
-<item>
-<title>Winter Wonders Advent Trail</title>
-<link>https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/b137b4b8-a787-4a34-80c1-7e9bc48802cd</link>
-<guid>https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/b137b4b8-a787-4a34-80c1-7e9bc48802cd</guid>
-<description>What does the festive season mean to you? Follow an advent trail through Wentworth Castle Gardens and discover new artwork each week, created by local communities. Explore their reflections on nature, community spirit, and the changing seasons.</description>
-<pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
-<ify:start>2026-12-29T10:00:00</ify:start>
-<ify:end>2027-01-03T15:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Wentworth Castle Gardens, Barnsley, South Yorkshire</location>
-<ify:location>Wentworth Castle Gardens, Barnsley, South Yorkshire</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Experiences</category>
-<category>Food &amp; Drink</category>
-<category>Seasonal</category>
-<dc:creator>National Trust Yorkshire</dc:creator>
-<source url="https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/b137b4b8-a787-4a34-80c1-7e9bc48802cd">National Trust Yorkshire</source>
-</item>
-<item>
-<title>Traditional games</title>
-<link>https://www.nationaltrust.org.uk/visit/yorkshire/fountains-abbey-and-studley-royal-water-garden/events/d4328780-6d64-4737-aa5e-63e0ae1fa55a</link>
-<guid>https://www.nationaltrust.org.uk/visit/yorkshire/fountains-abbey-and-studley-royal-water-garden/events/d4328780-6d64-4737-aa5e-63e0ae1fa55a</guid>
-<description>Head to Swanley Grange and find a collection of traditional games for all ages, ready for you to pick up and play.</description>
-<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
-<ify:start>2026-12-29T11:00:00</ify:start>
-<ify:end>2027-01-03T15:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Fountains Abbey and Studley Royal Water Garden, Ripon, North Yorkshire</location>
-<ify:location>Fountains Abbey and Studley Royal Water Garden, Ripon, North Yorkshire</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Family Days Out</category>
-<dc:creator>National Trust Yorkshire</dc:creator>
-<source url="https://www.nationaltrust.org.uk/visit/yorkshire/fountains-abbey-and-studley-royal-water-garden/events/d4328780-6d64-4737-aa5e-63e0ae1fa55a">National Trust Yorkshire</source>
 </item>
 <item>
 <title>30 Dec 2026 Wolf Country Find out more</title>
@@ -1023,6 +900,54 @@
 <category>Theatre &amp; Arts</category>
 <dc:creator>Our Favourite Places</dc:creator>
 <source url="https://www.ourfaveplaces.co.uk/whats-on/coward-preview-1/">Our Favourite Places</source>
+</item>
+<item>
+<title>Modern Art and Modern Life: Highlights from Wakefield’s 20th Century Collection</title>
+<link>https://experiencewakefield.co.uk/event/modern-art-and-modern-life-highlights-from-wakefields-20th-century-collection/</link>
+<guid>https://experiencewakefield.co.uk/event/modern-art-and-modern-life-highlights-from-wakefields-20th-century-collection/</guid>
+<pubDate>Wed, 30 Dec 2026 10:00:00 +0000</pubDate>
+<ify:start>2026-12-30T10:00:00</ify:start>
+<ify:end>2027-03-31T17:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Wed 31 Mar 2027 10:00 - 17:00 The Hepworth Wakefield</location>
+<ify:location>Now - Wed 31 Mar 2027 10:00 - 17:00 The Hepworth Wakefield</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/modern-art-and-modern-life-highlights-from-wakefields-20th-century-collection/">Experience Wakefield</source>
+</item>
+<item>
+<title>Rhythm, Dance and Everything: The Body and Performance from Hepworth to Now</title>
+<link>https://experiencewakefield.co.uk/event/rhythm-dance-and-everything/</link>
+<guid>https://experiencewakefield.co.uk/event/rhythm-dance-and-everything/</guid>
+<pubDate>Wed, 30 Dec 2026 10:00:00 +0000</pubDate>
+<ify:start>2026-12-30T10:00:00</ify:start>
+<ify:end>2027-03-31T17:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Now - Wed 31 Mar 2027 10:00 - 17:00 The Hepworth Wakefield</location>
+<ify:location>Now - Wed 31 Mar 2027 10:00 - 17:00 The Hepworth Wakefield</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/rhythm-dance-and-everything/">Experience Wakefield</source>
+</item>
+<item>
+<title>Winter Wonders Advent Trail</title>
+<link>https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/b137b4b8-a787-4a34-80c1-7e9bc48802cd</link>
+<guid>https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/b137b4b8-a787-4a34-80c1-7e9bc48802cd</guid>
+<description>What does the festive season mean to you? Follow an advent trail through Wentworth Castle Gardens and discover new artwork each week, created by local communities. Explore their reflections on nature, community spirit, and the changing seasons.</description>
+<pubDate>Wed, 30 Dec 2026 10:00:00 +0000</pubDate>
+<ify:start>2026-12-30T10:00:00</ify:start>
+<ify:end>2027-01-03T15:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Wentworth Castle Gardens, Barnsley, South Yorkshire</location>
+<ify:location>Wentworth Castle Gardens, Barnsley, South Yorkshire</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<category>Food &amp; Drink</category>
+<category>Seasonal</category>
+<dc:creator>National Trust Yorkshire</dc:creator>
+<source url="https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/b137b4b8-a787-4a34-80c1-7e9bc48802cd">National Trust Yorkshire</source>
 </item>
 <item>
 <title>Abba New Year's Eve Party</title>
@@ -1071,6 +996,19 @@
 <category>Experiences</category>
 <dc:creator>Leeds Museums and Galleries</dc:creator>
 <source url="https://museumsandgalleries.leeds.gov.uk/whats-on/the-wallaby-experience-58bn">Leeds Museums and Galleries</source>
+</item>
+<item>
+<title>31 Dec 2026 Jamaican New Year's Eve Party Find out more</title>
+<link>https://www.visitdoncaster.com/whats-on/music-and-nightlife/jamaican-new-year-s-eve-party</link>
+<guid>https://www.visitdoncaster.com/whats-on/music-and-nightlife/jamaican-new-year-s-eve-party</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-31</ify:start>
+<ify:end>2026-12-31</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Seasonal</category>
+<dc:creator>Visit Doncaster</dc:creator>
+<source url="https://www.visitdoncaster.com/whats-on/music-and-nightlife/jamaican-new-year-s-eve-party">Visit Doncaster</source>
 </item>
 <item>
 <title>2 Jan 2027 Kids Music Groups Find out more</title>
@@ -1128,6 +1066,20 @@
 <source url="https://www.ourfaveplaces.co.uk/whats-on/blue-sundays/">Our Favourite Places</source>
 </item>
 <item>
+<title>Cells Talks – Sat 2 Jan 2027</title>
+<link>https://yorkmuseumstrust.org.uk/whats-on/events/cells-talks-13/</link>
+<guid>https://yorkmuseumstrust.org.uk/whats-on/events/cells-talks-13/</guid>
+<description>Dates: Saturday 2 January 2027–Monday 4 January 2027, 11:30 am-2:30 pm Venue: York Castle Museum</description>
+<pubDate>Sat, 02 Jan 2027 11:30:00 +0000</pubDate>
+<ify:start>2027-01-02T11:30:00</ify:start>
+<ify:end>2027-01-04T14:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<dc:creator>York Museums Trust</dc:creator>
+<source url="https://yorkmuseumstrust.org.uk/whats-on/events/cells-talks-13/">York Museums Trust</source>
+</item>
+<item>
 <title>Open Mic Night at Utopia Theatre</title>
 <link>https://www.ourfaveplaces.co.uk/whats-on/open-mic-night-at-utopia-theatre/</link>
 <guid>https://www.ourfaveplaces.co.uk/whats-on/open-mic-night-at-utopia-theatre/</guid>
@@ -1162,9 +1114,21 @@
 <source url="https://www.ourfaveplaces.co.uk/whats-on/pitchblack-playback-david-bowie-low/">Our Favourite Places</source>
 </item>
 <item>
+<title>8 Jan 2027 Freddie Mercury Tribute Night Find out more</title>
+<link>https://www.visitdoncaster.com/whats-on/arts-and-culture/freddie-mercury-tribute-night</link>
+<guid>https://www.visitdoncaster.com/whats-on/arts-and-culture/freddie-mercury-tribute-night</guid>
+<pubDate>Fri, 08 Jan 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-01-08</ify:start>
+<ify:end>2027-01-08</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<dc:creator>Visit Doncaster</dc:creator>
+<source url="https://www.visitdoncaster.com/whats-on/arts-and-culture/freddie-mercury-tribute-night">Visit Doncaster</source>
+</item>
+<item>
 <title>What's on in Doncaster</title>
-<link>https://www.visitdoncaster.com/whats-on/2026-12-29/2027-12-29/p2</link>
-<guid>https://www.visitdoncaster.com/whats-on/2026-12-29/2027-12-29/p2</guid>
+<link>https://www.visitdoncaster.com/whats-on/2026-12-30/2027-12-30/p2</link>
+<guid>https://www.visitdoncaster.com/whats-on/2026-12-30/2027-12-30/p2</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Fri, 08 Jan 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-01-08T00:00:00</ify:start>
@@ -1177,7 +1141,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/2026-12-29/2027-12-29/p2">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/2026-12-30/2027-12-30/p2">Visit Doncaster</source>
 </item>
 <item>
 <title>Chapter 1: Introducing Practice</title>
@@ -1280,24 +1244,6 @@
 <source url="https://www.visitbradford.com/whats-on/jatp-jazz-zoe-gilby-quartet-p2733131">Visit Bradford</source>
 </item>
 <item>
-<title>Family Friendly</title>
-<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-29/2027-12-29/p2</link>
-<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-29/2027-12-29/p2</guid>
-<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
-<pubDate>Sat, 16 Jan 2027 00:00:00 +0000</pubDate>
-<ify:start>2027-01-16</ify:start>
-<ify:end>2027-01-16</ify:end>
-<ify:allDay>true</ify:allDay>
-<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
-<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Food &amp; Drink</category>
-<category>Sport</category>
-<category>Family Days Out</category>
-<dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-29/2027-12-29/p2">Visit Doncaster</source>
-</item>
-<item>
 <title>Have a Dabble Masterclass: Willow Weaving</title>
 <link>https://experiencewakefield.co.uk/event/have-a-dabble-masterclass-willow-weaving/</link>
 <guid>https://experiencewakefield.co.uk/event/have-a-dabble-masterclass-willow-weaving/</guid>
@@ -1379,8 +1325,8 @@
 </item>
 <item>
 <title>What's on in Doncaster</title>
-<link>https://www.visitdoncaster.com/whats-on/2026-12-29/2027-12-29/p3</link>
-<guid>https://www.visitdoncaster.com/whats-on/2026-12-29/2027-12-29/p3</guid>
+<link>https://www.visitdoncaster.com/whats-on/2026-12-30/2027-12-30/p3</link>
+<guid>https://www.visitdoncaster.com/whats-on/2026-12-30/2027-12-30/p3</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Thu, 21 Jan 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-01-21T00:00:00</ify:start>
@@ -1393,7 +1339,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/2026-12-29/2027-12-29/p3">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/2026-12-30/2027-12-30/p3">Visit Doncaster</source>
 </item>
 <item>
 <title>Whistle Stop Opera: Don Giovanni</title>
@@ -1788,8 +1734,8 @@
 </item>
 <item>
 <title>Family Friendly</title>
-<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-29/2027-12-29/p3</link>
-<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-29/2027-12-29/p3</guid>
+<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-30/2027-12-30/p2</link>
+<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-30/2027-12-30/p2</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Sat, 13 Feb 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-02-13T00:00:00</ify:start>
@@ -1802,7 +1748,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-29/2027-12-29/p3">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-30/2027-12-30/p2">Visit Doncaster</source>
 </item>
 <item>
 <title>Wild Traditions: Gemma Khawaja</title>
@@ -1947,24 +1893,6 @@
 <source url="https://www.ourfaveplaces.co.uk/whats-on/farewell-leicester-square/">Our Favourite Places</source>
 </item>
 <item>
-<title>Sports &amp; Outdoors</title>
-<link>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-29/2027-12-29/p2</link>
-<guid>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-29/2027-12-29/p2</guid>
-<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
-<pubDate>Wed, 24 Feb 2027 00:00:00 +0000</pubDate>
-<ify:start>2027-02-24</ify:start>
-<ify:end>2027-02-24</ify:end>
-<ify:allDay>true</ify:allDay>
-<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
-<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Food &amp; Drink</category>
-<category>Sport</category>
-<category>Family Days Out</category>
-<dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-29/2027-12-29/p2">Visit Doncaster</source>
-</item>
-<item>
 <title>To Respite</title>
 <link>https://www.ourfaveplaces.co.uk/whats-on/to-respite/</link>
 <guid>https://www.ourfaveplaces.co.uk/whats-on/to-respite/</guid>
@@ -2107,6 +2035,24 @@
 <category>Experiences</category>
 <dc:creator>Our Favourite Places</dc:creator>
 <source url="https://www.ourfaveplaces.co.uk/whats-on/sheffield-adventure-film-festival/">Our Favourite Places</source>
+</item>
+<item>
+<title>Sports &amp; Outdoors</title>
+<link>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-30/2027-12-30/p2</link>
+<guid>https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-30/2027-12-30/p2</guid>
+<description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
+<pubDate>Sat, 20 Mar 2027 00:00:00 +0000</pubDate>
+<ify:start>2027-03-20</ify:start>
+<ify:end>2027-03-20</ify:end>
+<ify:allDay>true</ify:allDay>
+<location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</location>
+<ify:location>coming back for more. Doncaster really does have it all! Tourist Information Centre 1 Priory Place Doncaster DN1 1BL</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Food &amp; Drink</category>
+<category>Sport</category>
+<category>Family Days Out</category>
+<dc:creator>Visit Doncaster</dc:creator>
+<source url="https://www.visitdoncaster.com/whats-on/sports-and-outdoors/2026-12-30/2027-12-30/p2">Visit Doncaster</source>
 </item>
 <item>
 <title>Easter at Stockeld</title>
@@ -2440,8 +2386,8 @@
 </item>
 <item>
 <title>What's on in Doncaster</title>
-<link>https://www.visitdoncaster.com/whats-on/2026-12-29/2027-12-29/p12</link>
-<guid>https://www.visitdoncaster.com/whats-on/2026-12-29/2027-12-29/p12</guid>
+<link>https://www.visitdoncaster.com/whats-on/2026-12-30/2027-12-30/p12</link>
+<guid>https://www.visitdoncaster.com/whats-on/2026-12-30/2027-12-30/p12</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Sun, 11 Jul 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-07-11T00:00:00</ify:start>
@@ -2454,12 +2400,12 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/2026-12-29/2027-12-29/p12">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/2026-12-30/2027-12-30/p12">Visit Doncaster</source>
 </item>
 <item>
 <title>Family Friendly</title>
-<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-29/2027-12-29/p5</link>
-<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-29/2027-12-29/p5</guid>
+<link>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-30/2027-12-30/p5</link>
+<guid>https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-30/2027-12-30/p5</guid>
 <description>We’ve put together a busy schedule of events for all ages, covering arts and culture, live events in Doncaster, sport, shopping, eating, and drinking.</description>
 <pubDate>Sun, 11 Jul 2027 00:00:00 +0000</pubDate>
 <ify:start>2027-07-11T00:00:00</ify:start>
@@ -2472,7 +2418,7 @@
 <category>Sport</category>
 <category>Family Days Out</category>
 <dc:creator>Visit Doncaster</dc:creator>
-<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-29/2027-12-29/p5">Visit Doncaster</source>
+<source url="https://www.visitdoncaster.com/whats-on/family-friendly/2026-12-30/2027-12-30/p5">Visit Doncaster</source>
 </item>
 <item>
 <title>Summer at Stockeld</title>

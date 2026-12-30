@@ -5,7 +5,7 @@
 <link>https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/york-museums-trust.xml</link>
 <description>Upcoming Yorkshire events from York Museums Trust.</description>
 <language>en-gb</language>
-<lastBuildDate>Tue, 29 Dec 2026 14:52:37 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 03:17:59 +0000</lastBuildDate>
 <generator>I’m From Yorkshire Events Aggregator</generator>
 <atom:link href="https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/york-museums-trust.xml" rel="self" type="application/rss+xml" />
 <item>
@@ -152,6 +152,8 @@
 <ify:start>2026-12-27T11:30:00</ify:start>
 <ify:end>2026-12-31T14:30:00</ify:end>
 <ify:allDay>false</ify:allDay>
+<location>York Museums Trust York Art Gallery York Castle Museum York St Mary’s Yorkshire Museum York Venues</location>
+<ify:location>York Museums Trust York Art Gallery York Castle Museum York St Mary’s Yorkshire Museum York Venues</ify:location>
 <category>Theatre &amp; Arts</category>
 <category>Experiences</category>
 <dc:creator>York Museums Trust</dc:creator>
@@ -166,25 +168,12 @@
 <ify:start>2026-12-27T11:30:00</ify:start>
 <ify:end>2026-12-31T14:00:00</ify:end>
 <ify:allDay>false</ify:allDay>
+<location>York Museums Trust York Art Gallery York Castle Museum York St Mary’s Yorkshire Museum York Venues</location>
+<ify:location>York Museums Trust York Art Gallery York Castle Museum York St Mary’s Yorkshire Museum York Venues</ify:location>
 <category>Theatre &amp; Arts</category>
 <category>Experiences</category>
 <dc:creator>York Museums Trust</dc:creator>
 <source url="https://yorkmuseumstrust.org.uk/whats-on/events/kirkgate-talks-10/">York Museums Trust</source>
-</item>
-<item>
-<title>Street Busker – Tue 29 Dec 2026</title>
-<link>https://yorkmuseumstrust.org.uk/whats-on/events/street-busker-2/</link>
-<guid>https://yorkmuseumstrust.org.uk/whats-on/events/street-busker-2/</guid>
-<description>Date: Tuesday 29 December 2026, 10:00 am-4:30 pm Venue: York Castle Museum</description>
-<pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
-<ify:start>2026-12-28T10:00:00</ify:start>
-<ify:end>2026-12-30T16:30:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>York Castle Museum Street Busker Tuesday 29 December 2026 | Performances throughout the day Included in general admission |</location>
-<ify:location>York Castle Museum Street Busker Tuesday 29 December 2026 | Performances throughout the day Included in general admission |</ify:location>
-<category>Theatre &amp; Arts</category>
-<dc:creator>York Museums Trust</dc:creator>
-<source url="https://yorkmuseumstrust.org.uk/whats-on/events/street-busker-2/">York Museums Trust</source>
 </item>
 <item>
 <title>Street Busker – Wed 30 Dec 2026</title>
@@ -200,6 +189,20 @@
 <category>Theatre &amp; Arts</category>
 <dc:creator>York Museums Trust</dc:creator>
 <source url="https://yorkmuseumstrust.org.uk/whats-on/events/street-busker-3/">York Museums Trust</source>
+</item>
+<item>
+<title>Cells Talks – Sat 2 Jan 2027</title>
+<link>https://yorkmuseumstrust.org.uk/whats-on/events/cells-talks-13/</link>
+<guid>https://yorkmuseumstrust.org.uk/whats-on/events/cells-talks-13/</guid>
+<description>Dates: Saturday 2 January 2027–Monday 4 January 2027, 11:30 am-2:30 pm Venue: York Castle Museum</description>
+<pubDate>Sat, 02 Jan 2027 11:30:00 +0000</pubDate>
+<ify:start>2027-01-02T11:30:00</ify:start>
+<ify:end>2027-01-04T14:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<dc:creator>York Museums Trust</dc:creator>
+<source url="https://yorkmuseumstrust.org.uk/whats-on/events/cells-talks-13/">York Museums Trust</source>
 </item>
 </channel>
 </rss>
