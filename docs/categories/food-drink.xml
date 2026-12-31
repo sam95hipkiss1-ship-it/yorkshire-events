@@ -1,11 +1,11 @@
-<?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ify="https://imfromyorkshire.uk.com/ns/events/1.0" version="2.0">
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ify="https://imfromyorkshire.uk.com/ns/events/1.0">
 <channel>
 <title>Yorkshire Food &amp; Drink Events</title>
 <link>https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/food-drink.xml</link>
 <description>Upcoming Yorkshire events in the Food &amp; Drink category.</description>
 <language>en-gb</language>
-<lastBuildDate>Thu, 31 Dec 2026 03:29:03 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 06:04:49 +0000</lastBuildDate>
 <generator>I’m From Yorkshire Events Aggregator</generator>
 <atom:link href="https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/food-drink.xml" rel="self" type="application/rss+xml" />
 <item>
@@ -65,8 +65,6 @@
 <ify:start>2026-06-25</ify:start>
 <ify:end>2026-12-31</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Food &amp; Drink</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/open-mic-night-at-the-northern-market/">Visit Leeds</source>
@@ -121,22 +119,6 @@
 <source url="https://www.visitbradford.com/whats-on/nye-prosecco-and-popcorn-the-great-gatsby-12a-p2712311">Visit Bradford</source>
 </item>
 <item>
-<title>Christmas in York 2026 – The best things to do with kids</title>
-<link>https://little-vikings.co.uk/events/christmas-york/</link>
-<guid>https://little-vikings.co.uk/events/christmas-york/</guid>
-<description>Christmas in York is full of family adventures, from magical Santa experiences and festive shows to Christmas markets, ice skating and sparkling days out. Discover the very best things to do in York with kids this Christmas in our hand-picked guide. 👉 Take a look at the Little Vikings guide to the very best things to d</description>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<ify:start>2027-01-01</ify:start>
-<ify:end>2027-01-01</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Experiences</category>
-<category>Food &amp; Drink</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Little Vikings</dc:creator>
-<source url="https://little-vikings.co.uk/events/christmas-york/">Little Vikings</source>
-</item>
-<item>
 <title>Andy Welland: IMAGINED TERRITORIES</title>
 <link>https://experiencewakefield.co.uk/event/andy-welland-imagined-territories/</link>
 <guid>https://experiencewakefield.co.uk/event/andy-welland-imagined-territories/</guid>
@@ -168,22 +150,6 @@
 <category>Seasonal</category>
 <dc:creator>National Trust Yorkshire</dc:creator>
 <source url="https://www.nationaltrust.org.uk/visit/yorkshire/wentworth-castle-gardens/events/b137b4b8-a787-4a34-80c1-7e9bc48802cd">National Trust Yorkshire</source>
-</item>
-<item>
-<title>Christmas in York 2026 – The best things to do with kids</title>
-<link>https://little-vikings.co.uk/events/christmas-york/</link>
-<guid>https://little-vikings.co.uk/events/christmas-york/</guid>
-<description>Christmas in York is full of family adventures, from magical Santa experiences and festive shows to Christmas markets, ice skating and sparkling days out. Discover the very best things to do in York with kids this Christmas in our hand-picked guide. 👉 Take a look at the Little Vikings guide to the very best things to d</description>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<ify:start>2027-01-01</ify:start>
-<ify:end>2027-01-01</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Experiences</category>
-<category>Food &amp; Drink</category>
-<category>Family Days Out</category>
-<category>Seasonal</category>
-<dc:creator>Little Vikings</dc:creator>
-<source url="https://little-vikings.co.uk/events/christmas-york/">Little Vikings</source>
 </item>
 <item>
 <title>What's on in Doncaster</title>
