@@ -5,7 +5,7 @@
 <link>https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/experiences.xml</link>
 <description>Upcoming Yorkshire events in the Experiences category.</description>
 <language>en-gb</language>
-<lastBuildDate>Thu, 31 Dec 2026 06:04:49 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 14:15:03 +0000</lastBuildDate>
 <generator>I’m From Yorkshire Events Aggregator</generator>
 <atom:link href="https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/experiences.xml" rel="self" type="application/rss+xml" />
 <item>
@@ -28,6 +28,8 @@
 <ify:start>2025-01-10</ify:start>
 <ify:end>2027-01-03</ify:end>
 <ify:allDay>true</ify:allDay>
+<location>Leeds LS7 2QU</location>
+<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/leeds-ghost-tour/">Visit Leeds</source>
@@ -52,8 +54,6 @@
 <ify:start>2026-01-31</ify:start>
 <ify:end>2027-01-10</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/some-steel-sculpture-and-steel-in-britain-1960-90/">Visit Leeds</source>
@@ -94,8 +94,6 @@
 <ify:start>2026-03-17</ify:start>
 <ify:end>2028-12-31</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/murder-mystery-trail-leeds-2026-03-17/">Visit Leeds</source>
@@ -132,6 +130,8 @@
 <ify:start>2026-05-22</ify:start>
 <ify:end>2027-06-05</ify:end>
 <ify:allDay>true</ify:allDay>
+<location>Leeds LS7 2QU</location>
+<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/untangled/">Visit Leeds</source>
@@ -281,8 +281,6 @@
 <ify:start>2026-11-08</ify:start>
 <ify:end>2027-06-11</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/flo-joan-with-feeling-2026-11-08/">Visit Leeds</source>
@@ -362,8 +360,6 @@
 <ify:start>2026-11-20</ify:start>
 <ify:end>2027-05-22</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/housemates-2026-11-20/">Visit Leeds</source>
@@ -409,18 +405,6 @@
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/rapunzel-the-rock-n-roll-panto-2026-11-27/">Visit Leeds</source>
 </item>
 <item>
-<title>Elf Trail</title>
-<link>https://www.visitleeds.co.uk/whats-on/all-events/elf-trail-2026-12-01/</link>
-<guid>https://www.visitleeds.co.uk/whats-on/all-events/elf-trail-2026-12-01/</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-01</ify:start>
-<ify:end>2026-12-31</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Experiences</category>
-<dc:creator>Visit Leeds</dc:creator>
-<source url="https://www.visitleeds.co.uk/whats-on/all-events/elf-trail-2026-12-01/">Visit Leeds</source>
-</item>
-<item>
 <title>People of Leeds</title>
 <link>https://www.visitleeds.co.uk/whats-on/all-events/people-of-leeds-2026-12-01/</link>
 <guid>https://www.visitleeds.co.uk/whats-on/all-events/people-of-leeds-2026-12-01/</guid>
@@ -431,6 +415,18 @@
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/people-of-leeds-2026-12-01/">Visit Leeds</source>
+</item>
+<item>
+<title>Elf Trail</title>
+<link>https://www.visitleeds.co.uk/whats-on/all-events/elf-trail-2026-12-01/</link>
+<guid>https://www.visitleeds.co.uk/whats-on/all-events/elf-trail-2026-12-01/</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-01</ify:start>
+<ify:end>2026-12-31</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Experiences</category>
+<dc:creator>Visit Leeds</dc:creator>
+<source url="https://www.visitleeds.co.uk/whats-on/all-events/elf-trail-2026-12-01/">Visit Leeds</source>
 </item>
 <item>
 <title>Elf Trail</title>
@@ -557,35 +553,6 @@
 <category>Experiences</category>
 <dc:creator>York Museums Trust</dc:creator>
 <source url="https://yorkmuseumstrust.org.uk/whats-on/events/cells-talks-11/">York Museums Trust</source>
-</item>
-<item>
-<title>Kirkgate Talks – Sun 27 Dec 2026</title>
-<link>https://yorkmuseumstrust.org.uk/whats-on/events/kirkgate-talks-10/</link>
-<guid>https://yorkmuseumstrust.org.uk/whats-on/events/kirkgate-talks-10/</guid>
-<description>Dates: Sunday 27 December 2026–Thursday 31 December 2026, 11:30 am-2:00 pm Venue: York Castle Museum</description>
-<pubDate>Sun, 27 Dec 2026 11:30:00 +0000</pubDate>
-<ify:start>2026-12-27T11:30:00</ify:start>
-<ify:end>2026-12-31T14:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<category>Theatre &amp; Arts</category>
-<category>Experiences</category>
-<dc:creator>York Museums Trust</dc:creator>
-<source url="https://yorkmuseumstrust.org.uk/whats-on/events/kirkgate-talks-10/">York Museums Trust</source>
-</item>
-<item>
-<title>The Wallaby Experience</title>
-<link>https://museumsandgalleries.leeds.gov.uk/whats-on/the-wallaby-experience-58bn</link>
-<guid>https://museumsandgalleries.leeds.gov.uk/whats-on/the-wallaby-experience-58bn</guid>
-<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-12-31</ify:start>
-<ify:end>2027-02-28</ify:end>
-<ify:allDay>true</ify:allDay>
-<location>Lotherton</location>
-<ify:location>Lotherton</ify:location>
-<category>Theatre &amp; Arts</category>
-<category>Experiences</category>
-<dc:creator>Leeds Museums and Galleries</dc:creator>
-<source url="https://museumsandgalleries.leeds.gov.uk/whats-on/the-wallaby-experience-58bn">Leeds Museums and Galleries</source>
 </item>
 <item>
 <title>THE POLAR EXPRESS™ Train Ride Wensleydale – 31 December 2026</title>
@@ -718,21 +685,6 @@
 <category>Experiences</category>
 <dc:creator>Experience Wakefield</dc:creator>
 <source url="https://experiencewakefield.co.uk/event/villagers-sculpting-the-community/">Experience Wakefield</source>
-</item>
-<item>
-<title>Roots and Rocks: Wood-fired Sauna</title>
-<link>https://www.nationaltrust.org.uk/visit/yorkshire/hardcastle-crags/events/40f10f51-6af8-4969-b458-6db278b9932f</link>
-<guid>https://www.nationaltrust.org.uk/visit/yorkshire/hardcastle-crags/events/40f10f51-6af8-4969-b458-6db278b9932f</guid>
-<description>Set beside the iconic Gibson Mill, you'll sauna surrounded by ancient woodland.</description>
-<pubDate>Thu, 31 Dec 2026 10:00:00 +0000</pubDate>
-<ify:start>2026-12-31T10:00:00</ify:start>
-<ify:end>2027-01-02T14:00:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Hardcastle Crags, Hebden Bridge, West Yorkshire</location>
-<ify:location>Hardcastle Crags, Hebden Bridge, West Yorkshire</ify:location>
-<category>Experiences</category>
-<dc:creator>National Trust Yorkshire</dc:creator>
-<source url="https://www.nationaltrust.org.uk/visit/yorkshire/hardcastle-crags/events/40f10f51-6af8-4969-b458-6db278b9932f">National Trust Yorkshire</source>
 </item>
 <item>
 <title>Winter Wonders Advent Trail</title>
@@ -985,20 +937,6 @@
 <source url="https://www.visitbradford.com/whats-on/the-celine-experience-p2601971">Visit Bradford</source>
 </item>
 <item>
-<title>A Tribute to Sting &amp; The Police</title>
-<link>https://experiencewakefield.co.uk/event/a-tribute-to-sting-the-police/</link>
-<guid>https://experiencewakefield.co.uk/event/a-tribute-to-sting-the-police/</guid>
-<pubDate>Fri, 15 Jan 2027 19:30:00 +0000</pubDate>
-<ify:start>2027-01-15T19:30:00</ify:start>
-<ify:end>2027-01-15T22:30:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Fri 15 Jan - Fri 15 Jan 2027 19:30 - 22:30 Theatre Royal Wakefield</location>
-<ify:location>Fri 15 Jan - Fri 15 Jan 2027 19:30 - 22:30 Theatre Royal Wakefield</ify:location>
-<category>Experiences</category>
-<dc:creator>Experience Wakefield</dc:creator>
-<source url="https://experiencewakefield.co.uk/event/a-tribute-to-sting-the-police/">Experience Wakefield</source>
-</item>
-<item>
 <title>Have a Dabble Masterclass: Willow Weaving</title>
 <link>https://experiencewakefield.co.uk/event/have-a-dabble-masterclass-willow-weaving/</link>
 <guid>https://experiencewakefield.co.uk/event/have-a-dabble-masterclass-willow-weaving/</guid>
@@ -1155,6 +1093,20 @@
 <category>Experiences</category>
 <dc:creator>Visit Bradford</dc:creator>
 <source url="https://www.visitbradford.com/whats-on/dirty-dancing-p2476461">Visit Bradford</source>
+</item>
+<item>
+<title>Nashville Live</title>
+<link>https://experiencewakefield.co.uk/event/nashville-live/</link>
+<guid>https://experiencewakefield.co.uk/event/nashville-live/</guid>
+<pubDate>Wed, 27 Jan 2027 19:30:00 +0000</pubDate>
+<ify:start>2027-01-27T19:30:00</ify:start>
+<ify:end>2027-01-27T22:30:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Wed 27 Jan - Wed 27 Jan 2027 19:30 - 22:30 Theatre Royal Wakefield</location>
+<ify:location>Wed 27 Jan - Wed 27 Jan 2027 19:30 - 22:30 Theatre Royal Wakefield</ify:location>
+<category>Experiences</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/nashville-live/">Experience Wakefield</source>
 </item>
 <item>
 <title>We Feed The UK</title>
@@ -1599,20 +1551,6 @@
 <source url="https://www.ourfaveplaces.co.uk/whats-on/sheffield-beer-week/">Our Favourite Places</source>
 </item>
 <item>
-<title>Wonders of Our Universe</title>
-<link>https://experiencewakefield.co.uk/event/wonders-of-our-universe/</link>
-<guid>https://experiencewakefield.co.uk/event/wonders-of-our-universe/</guid>
-<pubDate>Wed, 17 Mar 2027 19:30:00 +0000</pubDate>
-<ify:start>2027-03-17T19:30:00</ify:start>
-<ify:end>2027-03-17T21:40:00</ify:end>
-<ify:allDay>false</ify:allDay>
-<location>Wed 17 Mar - Wed 17 Mar 2027 19:30 - 21:40 Theatre Royal Wakefield</location>
-<ify:location>Wed 17 Mar - Wed 17 Mar 2027 19:30 - 21:40 Theatre Royal Wakefield</ify:location>
-<category>Experiences</category>
-<dc:creator>Experience Wakefield</dc:creator>
-<source url="https://experiencewakefield.co.uk/event/wonders-of-our-universe/">Experience Wakefield</source>
-</item>
-<item>
 <title>Sheffield Adventure Film Festival</title>
 <link>https://www.ourfaveplaces.co.uk/whats-on/sheffield-adventure-film-festival/</link>
 <guid>https://www.ourfaveplaces.co.uk/whats-on/sheffield-adventure-film-festival/</guid>
@@ -1628,6 +1566,23 @@
 <category>Experiences</category>
 <dc:creator>Our Favourite Places</dc:creator>
 <source url="https://www.ourfaveplaces.co.uk/whats-on/sheffield-adventure-film-festival/">Our Favourite Places</source>
+</item>
+<item>
+<title>Nick Cope – I’ve Lost My Bobble Hat…Again!</title>
+<link>https://experiencewakefield.co.uk/event/nick-cope-ive-lost-my-bobble-hat-again/</link>
+<guid>https://experiencewakefield.co.uk/event/nick-cope-ive-lost-my-bobble-hat-again/</guid>
+<description>Families Music Performance Theatre</description>
+<pubDate>Sat, 20 Mar 2027 14:00:00 +0000</pubDate>
+<ify:start>2027-03-20T14:00:00</ify:start>
+<ify:end>2027-03-20T15:00:00</ify:end>
+<ify:allDay>false</ify:allDay>
+<location>Sat 20 Mar - Sat 20 Mar 2027 14:00 - 15:00 Theatre Royal Wakefield</location>
+<ify:location>Sat 20 Mar - Sat 20 Mar 2027 14:00 - 15:00 Theatre Royal Wakefield</ify:location>
+<category>Theatre &amp; Arts</category>
+<category>Experiences</category>
+<category>Family Days Out</category>
+<dc:creator>Experience Wakefield</dc:creator>
+<source url="https://experiencewakefield.co.uk/event/nick-cope-ive-lost-my-bobble-hat-again/">Experience Wakefield</source>
 </item>
 <item>
 <title>Easter at Stockeld</title>
