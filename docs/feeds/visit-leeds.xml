@@ -5,7 +5,7 @@
 <link>https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-leeds.xml</link>
 <description>Upcoming Yorkshire events from Visit Leeds.</description>
 <language>en-gb</language>
-<lastBuildDate>Wed, 30 Dec 2026 13:59:38 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 03:29:03 +0000</lastBuildDate>
 <generator>I’m From Yorkshire Events Aggregator</generator>
 <atom:link href="https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/visit-leeds.xml" rel="self" type="application/rss+xml" />
 <item>
@@ -16,8 +16,6 @@
 <ify:start>2021-05-15</ify:start>
 <ify:end>2028-02-26</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/leeds-walking-tours/">Visit Leeds</source>
@@ -129,6 +127,8 @@
 <ify:start>2026-05-22</ify:start>
 <ify:end>2027-06-05</ify:end>
 <ify:allDay>true</ify:allDay>
+<location>Leeds LS7 2QU</location>
+<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/untangled/">Visit Leeds</source>
@@ -142,6 +142,8 @@
 <ify:start>2026-06-25</ify:start>
 <ify:end>2026-12-31</ify:end>
 <ify:allDay>true</ify:allDay>
+<location>Leeds LS7 2QU</location>
+<ify:location>Leeds LS7 2QU</ify:location>
 <category>Food &amp; Drink</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/open-mic-night-at-the-northern-market/">Visit Leeds</source>
@@ -166,23 +168,9 @@
 <ify:start>2026-07-18</ify:start>
 <ify:end>2027-01-03</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Theatre &amp; Arts</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/exhibition-where-magic-grows/">Visit Leeds</source>
-</item>
-<item>
-<title>Anything Could Happen @Seven Arts!</title>
-<link>https://www.visitleeds.co.uk/whats-on/all-events/anything-could-happen-seven-arts-2026-07-22/</link>
-<guid>https://www.visitleeds.co.uk/whats-on/all-events/anything-could-happen-seven-arts-2026-07-22/</guid>
-<pubDate>Wed, 22 Jul 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-07-22</ify:start>
-<ify:end>2026-12-30</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Theatre &amp; Arts</category>
-<dc:creator>Visit Leeds</dc:creator>
-<source url="https://www.visitleeds.co.uk/whats-on/all-events/anything-could-happen-seven-arts-2026-07-22/">Visit Leeds</source>
 </item>
 <item>
 <title>Northern Monk Brewery Tours at Refectory Leeds</title>
@@ -231,8 +219,6 @@
 <ify:start>2026-10-07</ify:start>
 <ify:end>2027-04-14</ify:end>
 <ify:allDay>true</ify:allDay>
-<location>Leeds LS7 2QU</location>
-<ify:location>Leeds LS7 2QU</ify:location>
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/leeds-lunchtime-chamber-series/">Visit Leeds</source>
@@ -311,18 +297,6 @@
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/dr-seusss-how-the-grinch-stole-christmas-the-musical-2026-11-19/">Visit Leeds</source>
 </item>
 <item>
-<title>Jack and the Beanstalk</title>
-<link>https://www.visitleeds.co.uk/whats-on/all-events/jack-and-the-beanstalk/</link>
-<guid>https://www.visitleeds.co.uk/whats-on/all-events/jack-and-the-beanstalk/</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-<ify:start>2026-11-20</ify:start>
-<ify:end>2027-01-03</ify:end>
-<ify:allDay>true</ify:allDay>
-<category>Experiences</category>
-<dc:creator>Visit Leeds</dc:creator>
-<source url="https://www.visitleeds.co.uk/whats-on/all-events/jack-and-the-beanstalk/">Visit Leeds</source>
-</item>
-<item>
 <title>Housemates</title>
 <link>https://www.visitleeds.co.uk/whats-on/all-events/housemates-2026-11-20/</link>
 <guid>https://www.visitleeds.co.uk/whats-on/all-events/housemates-2026-11-20/</guid>
@@ -333,6 +307,20 @@
 <category>Experiences</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/housemates-2026-11-20/">Visit Leeds</source>
+</item>
+<item>
+<title>Jack and the Beanstalk</title>
+<link>https://www.visitleeds.co.uk/whats-on/all-events/jack-and-the-beanstalk/</link>
+<guid>https://www.visitleeds.co.uk/whats-on/all-events/jack-and-the-beanstalk/</guid>
+<pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-11-20</ify:start>
+<ify:end>2027-01-03</ify:end>
+<ify:allDay>true</ify:allDay>
+<location>Leeds LS7 2QU</location>
+<ify:location>Leeds LS7 2QU</ify:location>
+<category>Experiences</category>
+<dc:creator>Visit Leeds</dc:creator>
+<source url="https://www.visitleeds.co.uk/whats-on/all-events/jack-and-the-beanstalk/">Visit Leeds</source>
 </item>
 <item>
 <title>Exhibition by Chapel Allerton and Roundhay Artists</title>
@@ -381,6 +369,30 @@
 <category>Seasonal</category>
 <dc:creator>Visit Leeds</dc:creator>
 <source url="https://www.visitleeds.co.uk/whats-on/all-events/a-very-pom-pom-christmas-2026-12-01/">Visit Leeds</source>
+</item>
+<item>
+<title>People of Leeds</title>
+<link>https://www.visitleeds.co.uk/whats-on/all-events/people-of-leeds-2026-12-01/</link>
+<guid>https://www.visitleeds.co.uk/whats-on/all-events/people-of-leeds-2026-12-01/</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-01</ify:start>
+<ify:end>2027-04-18</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Experiences</category>
+<dc:creator>Visit Leeds</dc:creator>
+<source url="https://www.visitleeds.co.uk/whats-on/all-events/people-of-leeds-2026-12-01/">Visit Leeds</source>
+</item>
+<item>
+<title>Sorry, Christmas Is Cancelled… Katie Saves The Day</title>
+<link>https://www.visitleeds.co.uk/whats-on/all-events/sorry-christmas-is-cancelled-katie-saves-the-day-2026-12-12/</link>
+<guid>https://www.visitleeds.co.uk/whats-on/all-events/sorry-christmas-is-cancelled-katie-saves-the-day-2026-12-12/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<ify:start>2026-12-12</ify:start>
+<ify:end>2026-12-31</ify:end>
+<ify:allDay>true</ify:allDay>
+<category>Seasonal</category>
+<dc:creator>Visit Leeds</dc:creator>
+<source url="https://www.visitleeds.co.uk/whats-on/all-events/sorry-christmas-is-cancelled-katie-saves-the-day-2026-12-12/">Visit Leeds</source>
 </item>
 </channel>
 </rss>
