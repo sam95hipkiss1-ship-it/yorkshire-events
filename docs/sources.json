@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "generated_at": "2027-01-01T03:35:24.388447+00:00",
+  "generated_at": "2027-01-01T06:38:48.712571+00:00",
   "master_feed": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml",
-  "active_source_count": 17,
+  "active_source_count": 18,
   "registered_source_count": 61,
-  "event_count": 558,
+  "event_count": 566,
   "active_feeds": [
     {
       "name": "English Heritage Yorkshire",
@@ -69,6 +69,21 @@
         "Festivals": 7,
         "Experiences": 77,
         "Seasonal": 12,
+        "Food & Drink": 1
+      },
+      "status": "active"
+    },
+    {
+      "name": "National Trust Yorkshire",
+      "slug": "national-trust-yorkshire",
+      "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/national-trust-yorkshire.xml",
+      "item_count": 8,
+      "category_counts": {
+        "Sport": 2,
+        "Experiences": 5,
+        "Family Days Out": 1,
+        "Seasonal": 5,
+        "Theatre & Arts": 1,
         "Food & Drink": 1
       },
       "status": "active"
@@ -483,11 +498,11 @@
     {
       "name": "National Trust Yorkshire",
       "domain": "nationaltrust.org.uk",
-      "status": "empty",
+      "status": "active",
       "notes": "Handled by source-specific listing adapter",
-      "item_count": 0,
+      "item_count": 8,
       "slug": "national-trust-yorkshire",
-      "feed_url": ""
+      "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/national-trust-yorkshire.xml"
     },
     {
       "name": "North Leeds Mumbler",
@@ -825,37 +840,37 @@
       "name": "Theatre & Arts",
       "slug": "theatre-arts",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/theatre-arts.xml",
-      "item_count": 240
+      "item_count": 241
     },
     {
       "name": "Experiences",
       "slug": "experiences",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/experiences.xml",
-      "item_count": 214
+      "item_count": 219
     },
     {
       "name": "Food & Drink",
       "slug": "food-drink",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/food-drink.xml",
-      "item_count": 45
+      "item_count": 46
     },
     {
       "name": "Sport",
       "slug": "sport",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/sport.xml",
-      "item_count": 94
+      "item_count": 96
     },
     {
       "name": "Family Days Out",
       "slug": "family-days-out",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/family-days-out.xml",
-      "item_count": 272
+      "item_count": 273
     },
     {
       "name": "Seasonal",
       "slug": "seasonal",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/seasonal.xml",
-      "item_count": 41
+      "item_count": 46
     }
   ]
 }
