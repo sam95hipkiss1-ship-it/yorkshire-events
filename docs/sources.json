@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "generated_at": "2027-01-01T06:38:48.712571+00:00",
+  "generated_at": "2027-01-01T14:49:40.589709+00:00",
   "master_feed": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feed.xml",
   "active_source_count": 18,
   "registered_source_count": 61,
-  "event_count": 566,
+  "event_count": 564,
   "active_feeds": [
     {
       "name": "English Heritage Yorkshire",
@@ -46,9 +46,9 @@
       "name": "Leeds Museums and Galleries",
       "slug": "leeds-museums-and-galleries",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/leeds-museums-and-galleries.xml",
-      "item_count": 56,
+      "item_count": 55,
       "category_counts": {
-        "Theatre & Arts": 56,
+        "Theatre & Arts": 55,
         "Experiences": 9,
         "Seasonal": 4,
         "Family Days Out": 2,
@@ -61,14 +61,14 @@
       "name": "Little Vikings",
       "slug": "little-vikings",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/little-vikings.xml",
-      "item_count": 211,
+      "item_count": 210,
       "category_counts": {
         "Theatre & Arts": 41,
         "Sport": 62,
-        "Family Days Out": 211,
+        "Family Days Out": 210,
         "Festivals": 7,
-        "Experiences": 77,
-        "Seasonal": 12,
+        "Experiences": 76,
+        "Seasonal": 11,
         "Food & Drink": 1
       },
       "status": "active"
@@ -80,10 +80,10 @@
       "item_count": 8,
       "category_counts": {
         "Sport": 2,
-        "Experiences": 5,
-        "Family Days Out": 1,
+        "Experiences": 4,
+        "Family Days Out": 2,
         "Seasonal": 5,
-        "Theatre & Arts": 1,
+        "Theatre & Arts": 2,
         "Food & Drink": 1
       },
       "status": "active"
@@ -455,7 +455,7 @@
       "domain": "museumsandgalleries.leeds.gov.uk",
       "status": "active",
       "notes": "Handled by dedicated regional source adapter",
-      "item_count": 56,
+      "item_count": 55,
       "slug": "leeds-museums-and-galleries",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/leeds-museums-and-galleries.xml"
     },
@@ -473,7 +473,7 @@
       "domain": "little-vikings.co.uk",
       "status": "active",
       "notes": "Handled by dedicated family source adapter",
-      "item_count": 211,
+      "item_count": 210,
       "slug": "little-vikings",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/feeds/little-vikings.xml"
     },
@@ -846,7 +846,7 @@
       "name": "Experiences",
       "slug": "experiences",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/experiences.xml",
-      "item_count": 219
+      "item_count": 217
     },
     {
       "name": "Food & Drink",
@@ -870,7 +870,7 @@
       "name": "Seasonal",
       "slug": "seasonal",
       "feed_url": "https://sam95hipkiss1-ship-it.github.io/yorkshire-events/categories/seasonal.xml",
-      "item_count": 46
+      "item_count": 45
     }
   ]
 }
